@@ -1,4 +1,4 @@
-# G-Seven
+# se7en
 
 Welcome to the bounswe2018group7 wiki!
 
