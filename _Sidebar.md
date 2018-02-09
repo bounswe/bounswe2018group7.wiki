@@ -1,4 +1,4 @@
-# G-Seven
+# se7en
 
 ## Group Members
 
