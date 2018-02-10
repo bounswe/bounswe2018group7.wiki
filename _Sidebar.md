@@ -3,13 +3,13 @@
 ## Group Members
 
 * [SERDAR ADA](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
-* RAMAZAN ARSLAN
-* [CEMAL BURAK AYGÜN](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Ayg%C3%BCn)
-* FERHAT MELİH DAL
-* FAİK EMRE DERİN
-* DİLRUBA REYYAN KILIÇ (Communicator)
-* ENES KOŞAR
-* NEVAL TÜLLÜK
+* [RAMAZAN ARSLAN](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
+* [CEMAL BURAK AYGÜN](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
+* [FERHAT MELİH DAL](https://github.com/bounswe/bounswe2018group7/wiki/Ferhat-Melih-Dal)
+* [FAİK EMRE DERİN](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
+* [DİLRUBA REYYAN KILIÇ](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç) (Communicator)
+* [ENES KOŞAR](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
+* [NEVAL TÜLLÜK](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
 
 ## Meeting Notes
