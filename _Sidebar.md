@@ -4,7 +4,7 @@
 
 * SERDAR ADA
 * RAMAZAN ARSLAN
-* CEMAL BURAK AYGÜN
+* [CEMAL BURAK AYGÜN](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Ayg%C3%BCn)
 * FERHAT MELİH DAL
 * FAİK EMRE DERİN
 * DİLRUBA REYYAN KILIÇ (Communicator)
