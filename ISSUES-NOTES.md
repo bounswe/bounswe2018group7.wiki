@@ -37,6 +37,7 @@ Detailed information about **Issues** can be found [here](https://guides.github.
 * `status:completed` Assignees of the Issue solved it. This is generally shows that the Issue should be closed.
 * `status:invalid` The Issue is not related to anyting about the project or the repository. (e.g. _It was opened as a mistake._)
 * `status:duplicate` Another Issue for the purpose of this one has already been opened (and maybe has been closed).
+* `status:wontfix` The assignee of the Issue refuses to fix the specified bug/error.
 
 #### Lifecycle of an Issue
 * When a new Issue is opened, it should be given `status:not-started` label.
