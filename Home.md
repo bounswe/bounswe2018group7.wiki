@@ -6,14 +6,14 @@ This is the main project repository for Boğaziçi University Cmpe352-Cmpe451.
 
 ## Group Members
 
-* SERDAR ADA
-* RAMAZAN ARSLAN
-* CEMAL BURAK AYGÜN
-* FERHAT MELİH DAL
-* FAİK EMRE DERİN
-* DİLRUBA REYYAN KILIÇ (Communicator)
-* ENES KOŞAR
-* NEVAL TÜLLÜK
+* [SERDAR ADA](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
+* [RAMAZAN ARSLAN](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
+* [CEMAL BURAK AYGÜN](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
+* [FERHAT MELİH DAL](https://github.com/bounswe/bounswe2018group7/wiki/Ferhat-Melih-Dal)
+* [FAİK EMRE DERİN](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
+* [DİLRUBA REYYAN KILIÇ](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç) (Communicator)
+* [ENES KOŞAR](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
+* [NEVAL TÜLLÜK](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
 ## Schedule
 
