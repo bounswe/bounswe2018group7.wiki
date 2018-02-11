@@ -1,5 +1,3 @@
-This is the assignment #1 for group se7en.
-
 # A Brief Introduction to **GIT** Platform
  
 ## Basic Commands
