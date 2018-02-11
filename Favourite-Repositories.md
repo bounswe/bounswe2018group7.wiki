@@ -57,3 +57,9 @@ I find this repo to be very graphic and simple to understand. It is not stuffed 
 <img width="954" alt="screen shot 2018-02-11 at 4 20 24 pm" src="https://user-images.githubusercontent.com/20578853/36073806-8e4e36a2-0f47-11e8-8580-26afd8f0b881.png">
 
 By Ferhat Melih Dal
+
+### [Awesome-Cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) 
+
+In this repo you'll find awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file. I really find it useful to have some cheatsheets down while working on something important. This repository will help you while trying to improve your skills on a programming language , framework etc. Most of the content is coming from official documentations by the way.
+
+By Faik Emre Derin
