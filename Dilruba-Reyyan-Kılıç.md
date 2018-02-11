@@ -2,10 +2,12 @@
 
 `Hello World!`  
 
-It all started with this phrase..
-Now I'm a **Junior Computer Engineering Student** in Boğaziçi University. Always interested in _design & order_. That's why I immediately volunteered to be the _note-taker_ of my team [**se7en**](https://github.com/bounswe/bounswe2018group7). Hope to do my best for this project! 
+It all started with this little phrase..
+Now I'm a **Junior Student in Computer Engineering** at  :mortar_board:  Boğaziçi University.  Always interested in _design & order_ :heavy_check_mark:. That's why I immediately volunteered to be the _note-taker_ of my team [**se7en**](https://github.com/bounswe/bounswe2018group7) :innocent:. 
 
-See ya'll.
+Hope to do my best for this project! See ya'll.
+
+:wave: :raised_hand: :wave: :raised_hand: :wave:
 
 ##  :telephone_receiver: Contact 
 
