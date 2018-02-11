@@ -17,6 +17,8 @@ Detailed information about **Issues** can be found [here](https://guides.github.
 * `priortiy:medium`
 * `priortiy:low`
 
+***
+
 ### Relation Labels
 
 #### Project Related
@@ -30,6 +32,8 @@ Detailed information about **Issues** can be found [here](https://guides.github.
 #### Non-Project Related
 * `relation:wiki` The Issue is related to the Wiki section of the repository.
 
+***
+
 ### Status Labels
 * `status:not-started` No action has been taken for the Issue yet.
 * `status:in-progress` Assignees of the Issue started to work on it.
@@ -41,10 +45,14 @@ Detailed information about **Issues** can be found [here](https://guides.github.
 
 #### Lifecycle of an Issue
 * When a new Issue is opened, it should be given `status:not-started` label.
-* When an assignee of the Issue starts to work on it, (s)he should update the Issue with `status:in-progress`. This step might be unnecessary if the working on the Issue will take a short time. However, if the working on the Issue will take a long time, updating the Issue with this label will automatically tell other group members that the assignee started to work on the Issue.
+* When an assignee of the Issue starts to work on it, (s)he should update the Issue with `status:in-progress`. This step might be unnecessary if the working on the Issue will take a short time. However, if the working on the Issue will take a long time, updating the Issue with this label will be an indication for other group members that the assignee started to work on the Issue.
 * When an Issue is closed, it should be updated with one of `status:completed`, `status:invalid`, `status:duplicate` or `status:wontfix`.
 
 **NOTE:** There should **NOT** be more than one `status` label at any time on an Issue.
+
+**NOTE:** Try to avoid closing a **project-related** Issue by hand, if it is **NOT** one of `invalid`, `duplicate` and `wontfix`. Instead, refer to the Issue in your commit message with the keyword `Fix`. (Read the section titled **References** [here](https://guides.github.com/features/issues/#notifications).) Doing so will automatically close the Issue **when** your commit is merged into `master` branch. After you solved the Issue on a separate branch, don't forget to update the Issue with label `status:completed`.
+
+***
 
 ### Type Labels
 * `type:bug` There is a bug in the specified part(s) of the project.
