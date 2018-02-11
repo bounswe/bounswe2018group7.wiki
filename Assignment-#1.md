@@ -1,6 +1,6 @@
 This is the assignment #1 for group se7en.
 
-# A Brief Introduction to **git** platform. 
+# A Brief Introduction to **GIT** Platform. 
 `git config --global user.name "Melih Dal"`
 
 `git config --global user.email melih.dal@boun.edu.tr`
@@ -58,11 +58,15 @@ This is the assignment #1 for group se7en.
 
 # Basic Concepts to know  
 
-*every commit is unique
+* every commit is unique
 
-*commits can never change
+* commits can never change
 
-*Commit ID is a hash of User, Date, Log, Previous ID
+* Commit ID is a hash of User, Date, Log, Previous ID
 
-*Basic Git workflow
+* Basic Git workflow
+
+isolate ->   
+    work -> update -> work -> update ...
+share ->
 
