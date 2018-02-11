@@ -4,7 +4,7 @@ Welcome to the bounswe2018group7 wiki!
 
 This is the main project repository for Boğaziçi University Cmpe352-Cmpe451.
 
-## Group Members
+## :busts_in_silhouette: Group Members
 
 * [SERDAR ADA](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
 * [RAMAZAN ARSLAN](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
@@ -15,21 +15,22 @@ This is the main project repository for Boğaziçi University Cmpe352-Cmpe451.
 * [ENES KOŞAR](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
 * [NEVAL TÜLLÜK](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
-## Schedule
+## :calendar: Schedule
 
-TBD
+Regular face-to-face Meetings are on Mondays between 15:00 - 16:00.
+Location TBA.
 
-## Meeting Notes
-
-* Meeting #1
-
-## Research
-
-* [Assignment #1](https://github.com/bounswe/bounswe2018group7/wiki/Assignment-%231)
-* [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
-
-## Means of Communication
+## :computer: Means of Communication
 
 * Slack
 * Trello
 * GitHub
+
+## :memo: Meeting Notes
+
+* [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231)
+
+## :open_file_folder: Research
+
+* [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
+* [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
