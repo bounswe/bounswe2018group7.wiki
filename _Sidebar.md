@@ -12,7 +12,7 @@
 
 
 ## Guide
-* [Issues Notes](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
+* [Issues & Tags Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
 * [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
 
 
