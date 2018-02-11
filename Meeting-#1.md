@@ -4,6 +4,17 @@
 | ---      | ---       | ---           |
 | North Campus Study | Feb 9th 2018 | 10:00 - 11:00 |
 
+## :calendar: Agenda
+
+- [x] Meet up and get to know each other.
+- [x] Learn about team members' skills & past experiences.
+- [x] Determine a group name.
+- [x] Discuss GitHub & Wiki knowledge and share useful guides.
+- [x] Discuss about the issue tags.
+- [ ] Arrange a regular meeting slot.
+- [x] Discuss favorite repositories & git study research.
+- [x] Discuss Homework1 and assign tasks to members.
+
 ## :busts_in_silhouette: Contribution
 
  #### Attended: :thumbsup:
@@ -21,14 +32,6 @@
 <p align="left">
 <a><img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "50%" height = "50%"/></a>
 </p>
-
-## :calendar: Agenda
-
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
-- [x] list syntax required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
-
 
 ## :speech_balloon: Discussions 
 
