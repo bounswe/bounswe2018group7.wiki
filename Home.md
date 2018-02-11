@@ -1,4 +1,4 @@
-# se7en
+![](https://github.com/bounswe/bounswe2018group7/blob/master/Docs/g4150.png)
 
 Welcome to the bounswe2018group7 wiki!
 
