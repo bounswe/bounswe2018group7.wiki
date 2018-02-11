@@ -16,6 +16,7 @@
 
 * Meeting #1 (09.02.2018)
 
-## Homework Notes
 
-* Homework #1
+## Assignments
+
+* [Assignment #1](https://github.com/bounswe/bounswe2018group7/wiki/Assignment-%231)
