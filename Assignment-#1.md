@@ -1,6 +1,8 @@
 This is the assignment #1 for group se7en.
 
-# A Brief Introduction to **GIT** Platform. 
+# A Brief Introduction to **GIT** Platform
+ 
+## Basic Commands
 `git config --global user.name "Melih_Dal"`
 
 `git config --global user.email melih.dal@boun.edu.tr`
