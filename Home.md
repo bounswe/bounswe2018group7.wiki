@@ -29,11 +29,13 @@ Stay tuned!
   * GitHub
   
   ### General Structure
-  * [Issues](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
+  * [Issues & Tags Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
 
 ## :memo: Meeting Notes
 
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231)
+* [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232)
+
 
 ## :open_file_folder: Research
 
