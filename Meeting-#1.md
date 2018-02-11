@@ -17,6 +17,10 @@
 
 ## :busts_in_silhouette: Contribution
 
+<p align="left">
+<a><img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "100%" height = "100%"/></a>
+</p>
+
  #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
   * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
@@ -29,11 +33,7 @@
  #### Excused: :point_up:
   * [Faik Emre Derin](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
 
-<p align="left">
-<a><img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "100%" height = "100%"/></a>
-</p>
-
-## :speech_balloon: Discussions 
+## :speech_balloon: Discussions & Outcomes
 
 * Shared earlier experiences & knowledge between team members to orient and get to know each other. We found out that our team consists of irregular, regular and even graduate students which is great in terms of diversity. 
 * Discussed about Wiki and shared some [useful links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links#using-wiki-on-github).
