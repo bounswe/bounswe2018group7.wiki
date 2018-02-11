@@ -13,6 +13,8 @@
 
 ## :busts_in_silhouette: Contribution
 
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "50%" align="right">
+
  #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
   * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
@@ -24,10 +26,6 @@
   * [Faik Emre Derin](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
  #### Excused: :point_up:
   * [Hope Nobody](https://github.com/bounswe/bounswe2018group7/wiki/)
-
-<p align="left">
-<a><img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/g4150.png" alt="Meeting #1 Photo" border="0" width = "100%" height = "100%"/></a>
-</p>
 
 ## :speech_balloon: Discussions 
 
