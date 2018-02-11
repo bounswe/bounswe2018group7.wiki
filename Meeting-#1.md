@@ -1,12 +1,12 @@
-## Details
+## :book: Details
 
 | **Location** | **Date** | **Time** |
 | ---      | ---       | ---           |
 | North Campus Study | Feb 9th 2018 | 10:00 - 11:00 |
 
-## Contribution
+## :busts_in_silhouette: Contribution
 
- #### Attended:
+ #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
   * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
   * [Cemal Burak Aygün](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
@@ -15,14 +15,14 @@
   * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
   * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
- #### Excused:
+ #### Excused: :point_up:
   * [Faik Emre Derin](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
 
 <p align="left">
 <a><img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "50%" height = "50%"/></a>
 </p>
 
-## Agenda :calendar:
+## :calendar: Agenda
 
 - [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
 - [x] list syntax required (any unordered or ordered list supported)
@@ -30,18 +30,18 @@
 - [ ] this is an incomplete item
 
 
-## Discussions 
+## :speech_balloon: Discussions 
 
 * Item 1
 * Item 2
 * Item 3
 
-## Assignments
+## :black_nib: Assignments
 
-| **Assignee**  :boy: :girl: | **Assignment** :heavy_check_mark: | **Deadline**  :skull: |
+| **Assignee**  :busts_in_silhouette: | **Assignment** :heavy_check_mark: | **Deadline**   :skull: |
 | ---      | ---       | ---           |
-| **All Members** | Describe Favorite GitHub Repositories under the related Issue | Feb 10th (Saturday) 23:59 |
-| **All Members** | Study Git | Feb 11th (Sunday) 23:59 |
+| **_All Members_** | Describe Favorite GitHub Repositories under the related Issue | Feb 10th (Saturday) 23:59 |
+| **_All Members_** | Study Git | Feb 11th (Sunday) 23:59 |
 | **All Members** | Create own Personal Wiki Pages to view on Homepage | Feb 11th (Sunday) 23:59 |
 | **All Members** | Fill Personal Logs & Send Link to the Administrators | Feb 11th (Sunday) 23:59 |
 |   :zap:    |    :zap:  |    :zap:     |
