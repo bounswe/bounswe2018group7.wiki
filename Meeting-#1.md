@@ -10,7 +10,7 @@
 - [x] Learn about team members' skills & past experiences.
 - [x] Determine a group name.
 - [x] Discuss GitHub & Wiki knowledge and share useful guides.
-- [x] Discuss about the issue tags.
+- [x] Discuss about the issue labels.
 - [ ] Arrange a regular meeting slot.
 - [x] Discuss favorite repositories & git study research.
 - [x] Discuss Homework1 and assign tasks to members.
@@ -36,13 +36,13 @@
 * Shared earlier experiences & knowledge between team members to orient and get to know each other. We found out that our team consists of irregular, regular and even graduate students which is great in terms of diversity. 
 * Discussed about Wiki and shared some [useful links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links#using-wiki-on-github).
 * Discussed about issues and decided to store, follow and assign tasks from there. 
-* The tag structures which are going to be used on the issues are discussed. Used some guide [resources](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63) and determined 4 main types for the tags as: 
+* The label structures which are going to be used on the issues are discussed. Used some guide [resources](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63) and determined 4 main types for the labels as: 
   * Priority Labels
   * Relation Labels
   * Status Labels
   * Type Labels
 
-  More information can be found on our [Tags & Labels Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes).
+  More information can be found on our [Issues & Labels Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes).
 * Comunication tools will be reduced in time, decided on the team's natural tendency.
 * A [Doodle](https://doodle.com/poll/4w5yrapiyps7wykc) will be created to arrange a regular meeting slot once in a week. 
 * Decided to create personal wiki pages in order to get a more formal structure.
@@ -52,16 +52,16 @@
 
 | Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
 | :---:      | :---:       | :---:           |
-| **All Members** | Describe Favorite GitHub Repositories under the related Issue | Feb 10th (Saturday) 23:59 |
+| **All Members** | Describe Favorite GitHub Repositories Under the Related Issue | Feb 10th (Saturday) 23:59 |
 | **All Members** | Study Git | Feb 11th (Sunday) 23:59 |
-| **All Members** | Create own Personal Wiki Pages to view on Homepage | Feb 11th (Sunday) 23:59 |
+| **All Members** | Create Own Personal Wiki Pages to View on Homepage | Feb 11th (Sunday) 23:59 |
 | **All Members** | Fill Personal Logs & Send Link to the Administrators | Feb 11th (Sunday) 23:59 |
 |   :zap:    |    :zap:  |    :zap:     |
 | Dilruba Reyyan Kılıç | Create Meeting Template + Fill Meeting #1 Notes | Feb 11th (Sunday) 23:59 |
-| Neval Tüllük | Customize the Read.me page | Feb 11th (Sunday) 23:59 |
+| Neval Tüllük | Customize README.md File | Feb 11th (Sunday) 23:59 |
 | Serdar Ada | Create & Customize Wiki Homepage | Feb 10th (Saturday) 23:59 |
-| Ramazan Arslan | Assign determined Tasks as issues on GitHub | Feb 10th (Saturday) 23:59 |
-| Cemal Burak Aygün | Create Labels&Tags for issues + Create a Manual Page for it| Feb 11th (Sunday) 23:59 |
+| Ramazan Arslan | Assign Determined Tasks as Issues on GitHub | Feb 10th (Saturday) 23:59 |
+| Cemal Burak Aygün | Create Labels for Issues + Create a Manual Page for It| Feb 11th (Sunday) 23:59 |
 | Faik Emre Derin | Create a Doodle for Determining a Suitable Slot for Regular Team Meetings | Feb 10th (Saturday) 23:59 |
 | Enes Koşar | Gather Favorite Repositories Research on a Wiki Page | Feb 11th (Sunday) 23:59 |
 | Ferhat Melih Dal | Create a Wiki Page that Studies Git as a Version Management System | Feb 11th (Sunday) 23:59 |
