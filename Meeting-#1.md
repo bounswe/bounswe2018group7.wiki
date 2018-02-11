@@ -17,9 +17,7 @@
 
 ## :busts_in_silhouette: Contribution
 
-<p align="left">
-<a><img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "100%" height = "100%"/></a>
-</p>
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "50%" align="right">
 
  #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
