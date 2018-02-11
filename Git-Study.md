@@ -1,9 +1,9 @@
 # A Brief Introduction to **GIT** Platform
  
 ## Basic Commands
-`git config --global user.name "Melih_Dal"`
+`git config --global user.name "John_Appleseed"`
 
-`git config --global user.email melih.dal@boun.edu.tr`
+`git config --global user.email john.appleseed@boun.edu.tr`
 
 //tell git who you are
 
