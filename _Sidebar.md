@@ -10,8 +10,9 @@
 * [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
 
 
-## General Notes
+## General
 * [Issues Notes](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
+* [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
 
 
 ## Group Members
