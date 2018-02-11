@@ -56,7 +56,7 @@ This is the assignment #1 for group se7en.
 
 
 
-# Basic Concepts to know  
+## Basic Concepts to know  
 
 * every commit is unique
 
