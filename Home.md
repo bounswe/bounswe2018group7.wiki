@@ -17,16 +17,16 @@ Stay tuned!
 * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
 * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
-## :calendar: Schedule
+## Workflow
 
-* Regular _face-to-face_ Meetings are on `Mondays` between `15:00 - 16:00`
-* Location `TBA`
+  ### :calendar: Schedule
+  * Regular _face-to-face_ Meetings are on `Mondays` between `15:00 - 16:00`
+  * Location `TBA`
 
-## :computer: Means of Communication
-
-* Slack
-* Trello
-* GitHub
+  ### :computer: Means of Communication
+  * Slack
+  * Trello
+  * GitHub
 
 ## :memo: Meeting Notes
 
