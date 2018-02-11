@@ -42,7 +42,7 @@ Detailed information about **Issues** can be found [here](https://guides.github.
 #### Lifecycle of an Issue
 * When a new Issue is opened, it should be given `status:not-started` label.
 * When an assignee of the Issue starts to work on it, (s)he should update the Issue with `status:in-progress`. This step might be unnecessary if the working on the Issue will take a short time. However, if the working on the Issue will take a long time, updating the Issue with this label will automatically tell other group members that the assignee started to work on the Issue.
-* When an Issue is closed, it should be updated with one of `status:completed`, `status:invalid` or `status:duplicate`.
+* When an Issue is closed, it should be updated with one of `status:completed`, `status:invalid`, `status:duplicate` or `status:wontfix`.
 
 **NOTE:** There should **NOT** be more than one `status` label at any time on an Issue.
 
