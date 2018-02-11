@@ -4,9 +4,9 @@
 
 * It is different from other previous version control systems in mainly by enabling versioning in local repository. 
 
-* every commit is unique
+* Every commit is unique
 
-* commits can never change
+* Commits can never change
 
 * Commit ID is a hash of User, Date, Log, Previous ID
 
