@@ -1,6 +1,6 @@
 ## :book: Details
 
-| **Location** | **Date** | **Time** |
+| Location | Date | Time |
 | ---      | ---       | ---           |
 | Boun CmpE Student Lounge | February 12th, 2018 | 15:00 - 16:00 |
 
@@ -8,6 +8,9 @@
 
 - [ ] Discuss about online meetings & communication tools after some experience.
 - [ ] Discuss about the overall structure of the wiki pages.
+- [ ] Discuss Github Milestone system.
+- [ ] Discuss non-project file upload convention.
+- [ ] Discuss commit message convention.
 - [x] Completed task.
 - [ ] Incomplete task.
 
@@ -36,8 +39,8 @@
 
 ## :black_nib: Assignments
 
-| **Assignee**  :busts_in_silhouette: | **Assignment** :heavy_check_mark: | **Deadline**   :skull: |
-| ---      | ---       | ---           |
+| Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
+| :---:      | :---:       | :---:           |
 | **All Members** | Some assignments | Feb 16th (Friday) 23:59 |
 |   :zap:    |    :zap:  |    :zap:     |
 | Dilruba Reyyan Kılıç | Some assignments | Feb 16th (Friday) 23:59 |
