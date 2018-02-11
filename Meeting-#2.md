@@ -12,6 +12,7 @@
 - [ ] Discuss non-project file upload convention.
 - [ ] Discuss commit message convention.
 - [ ] Determine the state of the `priority` tag when the issue is `status:completed`.
+- [ ] HW2 discussion.
 - [x] Completed task.
 - [ ] Incomplete task.
 
