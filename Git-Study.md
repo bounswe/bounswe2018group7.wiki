@@ -1,5 +1,22 @@
 # A Brief Introduction to **GIT** Platform
- 
+ ## Basic Concepts to know  
+* **git** is a distributed version control system. 
+
+* It is different from other previous version control systems in mainly by enabling versioning in local repository. 
+
+* every commit is unique
+
+* commits can never change
+
+* Commit ID is a hash of User, Date, Log, Previous ID
+
+* Basic Git workflow
+
+isolate ->   
+    work -> update -> work -> update ...
+
+share ->
+
 ## Basic Commands
 `git config --global user.name "John_Appleseed"`
 
@@ -56,18 +73,5 @@
 
 
 
-## Basic Concepts to know  
 
-* every commit is unique
-
-* commits can never change
-
-* Commit ID is a hash of User, Date, Log, Previous ID
-
-* Basic Git workflow
-
-isolate ->   
-    work -> update -> work -> update ...
-
-share ->
 
