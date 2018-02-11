@@ -30,7 +30,7 @@
   * [Faik Emre Derin](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
 
 <p align="left">
-<a><img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "80%" height = "80%"/></a>
+<a><img src="https://github.com/bounswe/bounswe2018group7/blob/master/Docs/meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "100%" height = "100%"/></a>
 </p>
 
 ## :speech_balloon: Discussions 
@@ -45,9 +45,10 @@
   * Type Labels
 
   More information can be found on our [Tags & Labels Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes).
-* Comunication tools will be reduced in time decided on the team's natural tendency.
+* Comunication tools will be reduced in time, decided on the team's natural tendency.
 * A [Doodle](https://doodle.com/poll/4w5yrapiyps7wykc) will be created to arrange a regular meeting slot once in a week. 
 * Decided to create personal wiki pages in order to get a more formal structure.
+* Discussed Homework #1 materials and assigned tasks to each member in order to fulfill the course's needs and this week's assignment. 
 
 ## :black_nib: Assignments
 
