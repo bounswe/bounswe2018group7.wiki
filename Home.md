@@ -23,7 +23,7 @@ TBD
 
 * Meeting #1
 
-## Assignments
+## Research
 
 * [Assignment #1](https://github.com/bounswe/bounswe2018group7/wiki/Assignment-%231)
 
