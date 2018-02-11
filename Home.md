@@ -23,9 +23,9 @@ TBD
 
 * Meeting #1
 
-## Homework Notes
+## Assignments
 
-* Homework #1
+* [Assignment #1](https://github.com/bounswe/bounswe2018group7/wiki/Assignment-%231)
 
 ## Means of Communication
 
