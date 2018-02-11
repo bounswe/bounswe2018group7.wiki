@@ -26,6 +26,7 @@ TBD
 ## Research
 
 * [Assignment #1](https://github.com/bounswe/bounswe2018group7/wiki/Assignment-%231)
+* [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
 
 ## Means of Communication
 
