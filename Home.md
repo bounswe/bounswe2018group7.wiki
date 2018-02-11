@@ -29,7 +29,6 @@ TBD
 
 ## Means of Communication
 
-* WhatsApp
 * Slack
 * Trello
 * GitHub
