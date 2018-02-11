@@ -1,7 +1,7 @@
 # se7en
 
 ## Meeting Notes
-* [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231)(Feb 9th 2018)
+* [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (Feb 9th 2018)
 
 ## Research
 * [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
