@@ -6,7 +6,11 @@ You can reach some useful resources we have found & used throughout this project
 * [from help.github.com](https://help.github.com/articles/about-github-wikis/)
 * [from coderesort.com](https://www.coderesort.com/about/wiki/HowTo/5MinutesWikiMarkup)
 * [from wikizero.info](http://www.wikizero.info/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvSGVscDpDaGVhdHNoZWV0)
+* [from guides.github.com ](https://guides.github.com/features/mastering-markdown/)
 
 ### About Tags & Labels
 
 * [from medium.com](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
+
+### Emoji Cheatsheet :star:
+* [from webpagefx.com](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
