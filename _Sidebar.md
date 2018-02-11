@@ -6,16 +6,6 @@
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (Feb 9th, 2018)
 * [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232) (Feb 12th, 2018)
 
-## Research
-* [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
-* [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
-
-
-## Guide
-* [Issues & Tags Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
-* [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
-
-
 ## Group Members
 * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
 * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
@@ -25,3 +15,12 @@
 * [Dilruba Reyyan Kılıç](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç) (Communicator)
 * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
 * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
+
+## Research
+* [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
+* [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
+
+
+## Guide
+* [Issues & Tags Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
+* [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
