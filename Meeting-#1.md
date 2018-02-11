@@ -1,6 +1,6 @@
 ## :book: Details
 
-| **Location** | **Date** | **Time** |
+| Location | Date | Time |
 | ---      | ---       | ---           |
 | North Campus Study | Feb 9th 2018 | 10:00 - 11:00 |
 
@@ -50,10 +50,10 @@
 
 ## :black_nib: Assignments
 
-| **Assignee**  :busts_in_silhouette: | **Assignment** :heavy_check_mark: | **Deadline**   :skull: |
-| ---      | ---       | ---           |
-| **_All Members_** | Describe Favorite GitHub Repositories under the related Issue | Feb 10th (Saturday) 23:59 |
-| **_All Members_** | Study Git | Feb 11th (Sunday) 23:59 |
+| Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
+| :---:      | :---:       | :---:           |
+| **All Members** | Describe Favorite GitHub Repositories under the related Issue | Feb 10th (Saturday) 23:59 |
+| **All Members** | Study Git | Feb 11th (Sunday) 23:59 |
 | **All Members** | Create own Personal Wiki Pages to view on Homepage | Feb 11th (Sunday) 23:59 |
 | **All Members** | Fill Personal Logs & Send Link to the Administrators | Feb 11th (Sunday) 23:59 |
 |   :zap:    |    :zap:  |    :zap:     |
@@ -64,4 +64,4 @@
 | Cemal Burak Aygün | Create Labels&Tags for issues + Create a Manual Page for it| Feb 11th (Sunday) 23:59 |
 | Faik Emre Derin | Create a Doodle for Determining a Suitable Slot for Regular Team Meetings | Feb 10th (Saturday) 23:59 |
 | Enes Koşar | Gather Favorite Repositories Research on a Wiki Page | Feb 11th (Sunday) 23:59 |
-| Ferhat Melih Dal | Create a Wiki Page that Studies Git as a Version Manangment System | Feb 11th (Sunday) 23:59 |
+| Ferhat Melih Dal | Create a Wiki Page that Studies Git as a Version Management System | Feb 11th (Sunday) 23:59 |
