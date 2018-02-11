@@ -1,3 +1,6 @@
+Hi! :raised_hand: 
+
+You can reach some useful resources we have found & used throughout this project, the topics are given as sections below. 
 ### Using Wiki on GitHub
 
 * [from help.github.com](https://help.github.com/articles/about-github-wikis/)
