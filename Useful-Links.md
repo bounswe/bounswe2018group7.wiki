@@ -14,3 +14,6 @@ You can reach some useful resources we have found & used throughout this project
 
 ### Emoji Cheatsheet :star:
 * [from webpagefx.com](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
+
+### Sample Page for Requirements
+* [from bounswe2016group6](https://github.com/bounswe/bounswe2016group6/wiki/Requirements)
