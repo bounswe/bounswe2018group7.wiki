@@ -75,6 +75,7 @@ I find this repo to be very graphic and simple to understand. It is not stuffed 
 <img width="954" alt="screen shot 2018-02-11 at 4 20 24 pm" src="https://user-images.githubusercontent.com/20578853/36073806-8e4e36a2-0f47-11e8-8580-26afd8f0b881.png">
 
 ***
+
 ### [Awesome-Cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) 
 **Author:** [Faik Emre Derin](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
 
