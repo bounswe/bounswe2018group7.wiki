@@ -50,7 +50,8 @@ Detailed information about **Issues** can be found [here](https://guides.github.
 
 **NOTE:** There should **NOT** be more than one `status` label at any time on an Issue.
 
-**NOTE:** Try to avoid closing a **project-related** Issue by hand, if it is **NOT** one of `invalid`, `duplicate` and `wontfix`. Instead, refer to the Issue in your commit message with the keyword `Fix`. (Read the section titled **References** [here](https://guides.github.com/features/issues/#notifications).) Doing so will automatically close the Issue **when** your commit is merged into `master` branch. After you solved the Issue on a separate branch, don't forget to update the Issue with label `status:completed`.
+#### Closing an Issue with a Commit
+Try to avoid closing a **project-related** Issue by hand, if it is **NOT** one of `invalid`, `duplicate` and `wontfix`. Instead, refer to the Issue in your commit message with the keyword `Fix`. (Read the section titled **References** [here](https://guides.github.com/features/issues/#notifications).) Doing so will automatically close the Issue **when** your commit is merged into `master` branch. After you solved the Issue on a separate branch, don't forget to update the Issue with label `status:completed`.
 
 ***
 
@@ -58,6 +59,7 @@ Detailed information about **Issues** can be found [here](https://guides.github.
 * `type:bug` There is a bug in the specified part(s) of the project.
 * `type:enhancement` Some enhancement needs to be (or will be) done to the specified part(s) of the project.
 * `type:new-feature` A new feature needs to be (or will be) designed/implemented in the project.
+* `type:project-task` A task which is related to the project but isn't suitable for `type` labels above.
 * `type:question` A question about the project or the repository related part(s).
 * `type:suggestion` A suggestion about the project or the repository related part(s).
-* `type:non-project-task` A task which is not related to the project. (e.g. _Opening a Wiki page_)
+* `type:non-project-task` A task which is not related to the project. (e.g. _Opening a Wiki page for a meeting note_)
