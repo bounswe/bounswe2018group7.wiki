@@ -28,11 +28,16 @@
 * Can Tunca
 
 ## Communication Platforms
-* Slack
-* Skype
-* GitHub
-* Piazza
-* Phone
-* BM Lounge / Meeting
+:small_blue_diamond: Slack
+
+:small_blue_diamond: Skype
+
+:small_blue_diamond: GitHub
+
+:small_blue_diamond: Piazza
+
+:small_blue_diamond: Phone
+
+:small_blue_diamond: BM Lounge / Meeting
 
 
