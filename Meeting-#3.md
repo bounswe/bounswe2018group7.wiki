@@ -2,7 +2,7 @@
 
 | Location | Date | Time |
 | ---      | ---       | ---           |
-| Boun CmpE Student Lounge | February 12th, 2018 | 15:00 - 16:00 |
+| Boun CmpE Student Lounge | February 19th, 2018 | 15:00 - 16:00 |
 
 ## :calendar: Agenda
 
