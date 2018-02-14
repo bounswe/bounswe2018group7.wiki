@@ -1,4 +1,4 @@
-![](https://github.com/bounswe/bounswe2018group7/blob/master/Docs/g4150.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/Docs/banner.png)
 
 **Welcome to the bounswe2018group7 wiki!** :hand:
 
