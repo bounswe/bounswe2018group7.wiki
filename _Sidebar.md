@@ -1,5 +1,3 @@
-# se7en
-
 ## :house: [Home](https://github.com/bounswe/bounswe2018group7/wiki) 
 
 ## Meeting Notes
