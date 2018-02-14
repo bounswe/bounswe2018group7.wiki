@@ -3,6 +3,8 @@
 ## Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (Feb 9th, 2018)
 * [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232) (Feb 12th, 2018)
+* [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233) (Feb 19th, 2018)
+
 
 ## Group Members
 * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
