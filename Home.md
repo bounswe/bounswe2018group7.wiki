@@ -1,8 +1,8 @@
 ![](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/Docs/banner.png)
 
-**Welcome to the bounswe2018group7 wiki!** :hand:
+**Welcome to the bounswe2018group7 wiki!**
 
-You can follow our _soon-to-be-announced_ :mega:  project and find information about us from this page. 
+> You can follow our _soon-to-be-announced_ :mega:  project and find information about us from this page. 
 We are here to serve our best as team **se7en**. 
 Stay tuned!
 
@@ -17,27 +17,21 @@ Stay tuned!
 * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
 * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
-## :office: Workflow
+## :memo: Workflow
 
   ### Schedule
   * Regular _face-to-face_ Meetings are on `Mondays` between `15:00 - 16:00`
   * Location `TBA`
 
-  ### Means of Communication
-  * Slack
-  * Trello
-  * GitHub
-  
   ### General Structure
   * [Issues & Tags Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
+  * [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
 
-## :memo: Meeting Notes
+  ### Meeting Notes
+  * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231)
+  * [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232)
+  * [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233)
 
-* [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231)
-* [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232)
-
-
-## :open_file_folder: Research
-
-* [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
-* [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
+  ### Research
+  * [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
+  * [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
