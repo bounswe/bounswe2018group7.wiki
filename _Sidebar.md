@@ -1,11 +1,5 @@
 ## :house: [Home](https://github.com/bounswe/bounswe2018group7/wiki) 
 
-## Meeting Notes
-* [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (Feb 9th, 2018)
-* [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232) (Feb 12th, 2018)
-* [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233) (Feb 19th, 2018)
-
-
 ## Group Members
 * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
 * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
@@ -16,11 +10,19 @@
 * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
 * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
+## Meeting Notes
+#### Regular Meetings
+* [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (Feb 9th, 2018)
+* [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232) (Feb 12th, 2018)
+* [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233) (Feb 19th, 2018)
+#### Additional Meetings
+* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231) (Feb 15th, 2018)
+
 ## Research
 * [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
 * [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
 
-
 ## Guide
+* [Commit Manual](https://github.com/bounswe/bounswe2018group7/wiki/Commit-Notes)
 * [Issues & Labels Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
 * [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
