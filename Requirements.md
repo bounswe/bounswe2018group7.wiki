@@ -1,5 +1,22 @@
 # Requirements
 
+## Glossary
+
+**Home Page:** The main page shown to a user after the user signs in.
+
+**Memory Item:** The main kind of post that contains description, time and location. 
+ 
+**Profile:** The users main page which contains the memory items user posted, liked, commented and annotated. 
+
+**Recommendation:** Displaying the memory items which are based on the memory items that user liked, shared, commented, posted and annotated.
+
+**Story:** The description of a memory item.
+
+**Tag:** The titles that catagorizes the memory items according to the main subjects of the stories.
+
+**User:** The registered members of our application.
+
+
 ## 1. Functional Requirements
 
 ### 1.1 User Type Requirements
@@ -9,7 +26,7 @@
     > Already registered users can **_Sign In_** by their given valid information (username, e-mail, phone etc.).
 
   * #### 1.1.2. Profile
-    > Users should have profile pages so that they can see & manage their previously shared & liked posts.
+    > Users should have profile pages so that they can see & manage their previously shared & liked memory items.
 
   * #### 1.1.3. Creating Memory Items
     > Memory Items will have **locations**, **publish times** and **stories**. Stories are often related to a given **time**, **people**, and **location**. 
@@ -40,7 +57,7 @@
 ### 1.2. Home Page Requirements
   * #### 1.2.1. Design
     > Users shall encounter with a map showing posted memory items' locations after logging in. 
-    > 
+    > Users shall see the recommended or top rated memory items under the map after logging in.
 
 ### 1.3. System Type Requirements
   * #### 1.3.1. Recommendation
@@ -52,11 +69,11 @@
 ### 2.1 Security Requirements
   * #### 2.1.1. User Information Security
      > Users' passwords should be kept encrypted in the database.
-     > Users' profile can be viewed by only registered users.
+     > Users' profile can be viewed only by users.
 
 ### 2.2. Compatibility
   * #### 2.2.1. Annotation
-    > The W3C Web Annotation Data Model shall be used. JSON-LD should be used for annotation rep- resentation as described in the W3C documentation.  
+    > The W3C Web Annotation Data Model shall be used. JSON-LD should be used for annotation representation as described in the W3C documentation.  
   * #### 2.2.2. Environments
     > The application is expected to have a web client.
 
