@@ -18,11 +18,8 @@
 #### Additional Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)
 
-## Research
-* [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
-* [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
-
 ## Guide
+* [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
 * [Commit Manual](https://github.com/bounswe/bounswe2018group7/wiki/Commit-Notes)
 * [Issues & Labels Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
 * [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
