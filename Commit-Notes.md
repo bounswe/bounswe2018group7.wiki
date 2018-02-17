@@ -1,7 +1,55 @@
 ## Commit Message Convention
-Here are the things to remember while writing a commit message for a coherent commit (message) history.
-* _Will be updated._
-* _Will be updated._
+A commit message basically consists of 2 parts: **subject** and **body**.
+
+Subject (or title) is a concise summary in a single line. It should clearly state **what** you have done and it may state **why** you have done something.
+
+Body part is optional. It contains some additional information or details about the commit. It can be several lines.
+
+### Commit Message Template
+```
+<subject_in_a_single_line>
+<single_blank_line>
+<optional_multiline_body_part>
+<single_blank_line>
+<optional_issue_fix_line>
+```
+
+#### Here are the things to remember while writing a commit message for a coherent commit (message) history:
+* Use imperative present tense. (e.g. `Add support for location` instead of `Added support for location` or `Adds support for location`)
+* Capitalize each line.
+* Do not end _subject line_ with a dot (`.`).
+* Leave a single empty line between the subject and the body parts.
+* If the commit solves some Issues, write `Fix #<IssueID1>, Fix #<IssueID2>, ...` in `<optional_issue_fix_line>`. (See [Closing Issues via Commit Messages](#closing-issues-via-commit-messages))
+* If the body part mentions about several actions, prefer to list those actions (an action at a line) using `*`.
+* Use following keywords as appropriate:
+  * `Create` to state that you created some new files or directories. (e.g. `Create 'docs' directory to store non-project files`)
+  * `Update` to state that you updated the content of some files. (e.g. `Update my_file.txt for this reason`)
+  * `Rename` to state that you renamed some files or directories. (e.g. `Rename old_file_name.cpp to new_file_name.cpp`
+  * `Delete` to state that you deleted some files or directories. (e.g. `Delete 'temp' directory and all the files in it`)
+  * `Add` to state that you added some new sections to some files. (e.g. `Add 'Project Description' section to README.md`)
+  * `Add` to state that you added some new features/functionalities to the project. (e.g. `Add support for location to memory posts`)
+  * `Implement` to state you implemented some new code. (e.g. `Implement method 'findGeoCoordinates' in location.cpp`)
+  * `Revise` to state that you reimplemented some existing code. (e.g. `Revise 'findGeoCoordinates' method for better performance`)
+  * `Fix` to state that you fixed some bugs/errors in some existing code. (e.g. `Fix string concatenation error in 'findGeoCoordinates' method`)
+  * `Format` to state that you reformatted the text of some files (no functionality change). (e.g. `Format my_file.java and add some blank lines for readability`)
+* If your commit contains different types of actions, state the most important ones in _subject line_ and the others in the _body_ part. Also, don't state the actions that are implicitly implied by other ones. (See the following example scenario.)
+
+### An Example Commit Scenario
+Suppose there is an Issue with ID `8` which is about adding location support to memory items.
+Suppose you implemented a method/function named `findLocation` in the existing file `post.py` to add support for location to memory posts. In this scenario implementing the method implicitly implies that the `post.py` is updated. So, there is no need to write `Update post.py`. The important action here is adding the support for location. Implementing some code is the detail of this action. So, corresponding commit message should be something like:
+
+```
+Add support for location to memory posts.
+
+* Implement 'findLocation' method in post.py using Google GeoCode service.
+* Integrate that method with Post models.
+
+Fix #8
+```
+
+Note the empty lines **after** the _subject line_ and **before** `Fix #8`.
+
+***
 
 ## Closing Issues via Commit Messages
 Including one of the following keywords with `#<issue_id>` in a commit message (either in the title or the description) will automatically close the issue **_when_** the commit is merged into the default branch (which is `master` in our repo).
