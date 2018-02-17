@@ -50,8 +50,8 @@ Detailed information about **Issues** can be found [here](https://guides.github.
 
 **NOTE:** There should **NOT** be more than one `status` label at any time on an Issue.
 
-#### Closing an Issue with a Commit
-Try to avoid closing a **project-related** Issue by hand, if it is **NOT** one of `invalid`, `duplicate` and `wontfix`. Instead, refer to the Issue in your commit message with the keyword `Fix`. (Read the section titled **References** [here](https://guides.github.com/features/issues/#notifications).) Doing so will automatically close the Issue **when** your commit is merged into `master` branch. After you solved the Issue on a separate branch, don't forget to update the Issue with label `status:completed`.
+#### Closing Issues via a Commit Message
+Try to avoid closing a **project-related** Issue by hand, if it is **NOT** one of `invalid`, `duplicate` and `wontfix`. Instead, refer to the Issue in your commit message with the keyword `Fix`. (See [Closing Issues via Commit Messages](../Commit-Notes#closing-issues-via-commit-messages)) Doing so will automatically close the Issue **when** your commit is merged into `master` branch. After you solved the Issue on a separate branch, don't forget to update the Issue with label `status:completed`.
 
 ***
 
