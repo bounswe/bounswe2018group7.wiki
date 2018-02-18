@@ -1,5 +1,5 @@
 ## :busts_in_silhouette: Contribution
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/customer_meet1.jpeg" alt="Meeting #1 Photo" border="0" width = "60%" align="right">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/meeting/customer_meeting_1.jpeg" alt="Meeting #1 Photo" border="0" width = "60%" align="right">
 
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
   * [Dilruba Reyyan Kılıç](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç) (Communicator)
