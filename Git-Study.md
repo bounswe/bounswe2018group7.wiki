@@ -12,7 +12,7 @@
 
 * Basic Git workflow
 
-![Git Work Flow](https://github.com/bounswe/bounswe2018group7/blob/master/Docs/git_work_flow.png)
+![Git Work Flow](https://github.com/bounswe/bounswe2018group7/blob/master/docs/git_work_flow.png)
 
 ## Basic Commands
 > tell git who you are
