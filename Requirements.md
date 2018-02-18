@@ -2,29 +2,29 @@
 
 ## Glossary
 
-**System:** The interaction platform of the whole Web and Android users.
+* **System:** The interaction platform of the whole Web and Android users.
 
-**User:** The registered members of our application.
+* **User:** The registered members of our application.
 
-**Guest:** Unregistered visitors to the site / application.
+* **Guest:** Unregistered visitors to the site / application.
 
-**Home Page:** The main page shown to a user after the user signs in.
+* **Home Page:** The main page shown to a user after the user signs in.
 
-**Memory Item:** The main kind of post that contains description, time and location. 
+* **Memory Item:** The main kind of post that contains description, time and location. 
  
-**Profile:** The users main page which contains the memory items user posted, liked, commented and annotated. 
+* **Profile:** The users main page which contains the memory items user posted, liked, commented and annotated. 
 
-**Recommendation:** Displaying the memory items which are based on the memory items that user liked, shared, commented, posted and annotated.
+* **Recommendation:** Displaying the memory items which are based on the memory items that user liked, shared, commented, posted and annotated.
 
-**Annotation:** Explanation attached to any point avaliable.
+* **Annotation:** Explanation attached to any point avaliable.
 
-**Story:** The description of a memory item.
+* **Story:** The description of a memory item.
 
-**Location:** The place of the described memory.
+* **Location:** The place of the described memory.
 
-**Comment:** The area which users can leave comments to the post.
+* **Comment:** The area which users can leave comments to the post.
 
-**Tag:** The titles that catagorizes the memory items according to the main subjects of the stories.
+* **Tag:** The titles that catagorizes the memory items according to the main subjects of the stories.
 
 
 ## 1. Functional Requirements
@@ -59,15 +59,13 @@
     > Users shall be able to search and find the desired memory items.
     > Users can search memory items by descriptions and filter them by tags.
 
-### 1.2. Home Page Requirements
-  * #### 1.2.1. Design
-    > Users shall encounter with a map showing posted memory items' locations after logging in. 
-    > Users shall see the recommended or top rated memory items under the map after logging in.
-
-### 1.3. System Type Requirements
-  * #### 1.3.1. Recommendation
+### 1.2. System Type Requirements
+  * #### 1.2.1. Recommendation
     > The application shall provide recommendations to users. 
     > It can be based on users' likes, comments, memory items or location.
+  * #### 1.2.2. Home Page Design
+    > Users shall encounter with a map showing posted memory items' locations after logging in. 
+    > Users shall see the recommended or top rated memory items under the map after logging in.
 
 ## 2. Non-functional Requirements
 
