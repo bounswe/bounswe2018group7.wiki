@@ -19,7 +19,6 @@
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)
 
 ## Guide
-* [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
+* [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
 * [Commit Manual](https://github.com/bounswe/bounswe2018group7/wiki/Commit-Notes)
 * [Issues & Labels Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
-* [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
