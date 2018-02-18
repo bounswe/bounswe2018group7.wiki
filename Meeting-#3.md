@@ -6,6 +6,8 @@
 
 ## :calendar: Agenda
 
+- [ ] Go over Customer Meeting #1 & Requirements Draft
+- [ ] Discuss about project name
 - [x] Completed task.
 - [ ] Incomplete task.
 
