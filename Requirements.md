@@ -2,6 +2,12 @@
 
 ## Glossary
 
+**System:** The interaction platform of the whole Web and Android users.
+
+**User:** The registered members of our application.
+
+**Guest:** Unregistered visitors to the site / application.
+
 **Home Page:** The main page shown to a user after the user signs in.
 
 **Memory Item:** The main kind of post that contains description, time and location. 
@@ -10,11 +16,15 @@
 
 **Recommendation:** Displaying the memory items which are based on the memory items that user liked, shared, commented, posted and annotated.
 
+**Annotation:** Explanation attached to any point avaliable.
+
 **Story:** The description of a memory item.
 
-**Tag:** The titles that catagorizes the memory items according to the main subjects of the stories.
+**Location:** The place of the described memory.
 
-**User:** The registered members of our application.
+**Comment:** The area which users can leave comments to the post.
+
+**Tag:** The titles that catagorizes the memory items according to the main subjects of the stories.
 
 
 ## 1. Functional Requirements
@@ -44,11 +54,6 @@
 
   * #### 1.1.6. Annotate Memory Items
     > The W3C Web Annotation Data Model shall be used. JSON-LD should be used for annotation representation as described in the W3C documentation. 
-    * ##### 1.1.6.1. Elaborate
-    * ##### 1.1.6.1. Translate 
-    * ##### 1.1.6.1. Meta Information
-    * ##### 1.1.6.1. Ask Question
-    * ##### 1.1.6.1. Answer Questions
 
   * #### 1.1.7. Search Memory Items
     > Users shall be able to search and find the desired memory items.
