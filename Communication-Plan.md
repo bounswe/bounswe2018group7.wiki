@@ -2,7 +2,7 @@
 
 ## :bust_in_silhouette: :speech_balloon: :bust_in_silhouette:
 
-| Meeting Type | Subject | Audience | Place | Frequency | Channel |
+| Meeting Type | Purpose / Message | Audience | Where | Delivery Frequency | Delivery Method |
 | :---:      | :---:       | :---:           | :---:  |  :---:           | :---:  |
 | General | Everything | All Team Members | Slack | Anytime | Mobile/PC |
 | Project | Issue creation and tracking | All Team Members |	GitHub |	Anytime |	Mobile/PC  |
