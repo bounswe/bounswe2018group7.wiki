@@ -39,13 +39,13 @@
 
 | Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
 | :---:      | :---:       | :---:           |
-| **All Members** | Some assignments | Feb 16th (Friday) 23:59 |
+| **All Members** | Discuss About the Project Plan | Feb 24th (Saturday) 23:59 |
 |   :zap:    |    :zap:  |    :zap:     |
-| Dilruba Reyyan Kılıç | Some assignments | Feb 16th (Friday) 23:59 |
-| Neval Tüllük | Some assignments | Feb 16th (Friday) 23:59 |
-| Serdar Ada | Some assignments | Feb 16th (Friday) 23:59 |
-| Ramazan Arslan | Some assignments | Feb 16th (Friday) 23:59 |
-| Cemal Burak Aygün | Some assignments| Feb 16th (Friday) 23:59 |
-| Faik Emre Derin | Some assignments | Feb 16th (Friday) 23:59 |
-| Enes Koşar | Some assignments | Feb 16th (Friday) 23:59 |
-| Ferhat Melih Dal | Some assignments | Feb 16th (Friday) 23:59 |
+| Dilruba Reyyan Kılıç | Meeting 3 Notes | Feb 25th (Sunday) 23:59 |
+| Neval Tüllük | Create Diagrams for the Project Plan | Feb 25th (Sunday) 23:59 |
+| Serdar Ada | Setup Piazza and GitHub Bots on Slack | Feb 25th (Sunday) 23:59 |
+| Ramazan Arslan | Create Diagrams for the Project Plan | Feb 25th (Sunday) 23:59 |
+| Cemal Burak Aygün | Update Requirements Draft to Version 1 | Feb 25th (Sunday) 23:59 |
+| Faik Emre Derin | - | - |
+| Enes Koşar | Create a Wiki Page for the Project Plan | Feb 25th (Sunday) 23:59 |
+| Ferhat Melih Dal | Create a Wiki Page for the Project Plan | Feb 25th (Sunday) 23:59 |
