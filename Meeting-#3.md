@@ -8,6 +8,7 @@
 
 - [ ] Go over Customer Meeting #1 & Requirements Draft
 - [ ] Discuss about project name
+- [ ] Install GitHub bot to Slack.
 - [x] Completed task.
 - [ ] Incomplete task.
 
