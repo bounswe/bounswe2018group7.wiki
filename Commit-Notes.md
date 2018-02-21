@@ -28,6 +28,7 @@ Body part is optional. It contains some additional information or details about 
   * `Delete` to state that you deleted some files or directories. (e.g. `Delete 'temp' directory and all the files in it`)
   * `Add` to state that you added some new sections to some files. (e.g. `Add 'Project Description' section to README.md`)
   * `Add` to state that you added some new features/functionalities to the project. (e.g. `Add support for location to memory posts`)
+  * `Add` to state that you added some existing files. (e.g. `Add README.md`)
   * `Implement` to state you implemented some new code. (e.g. `Implement method 'findGeoCoordinates' in location.cpp`)
   * `Revise` to state that you reimplemented some existing code. (e.g. `Revise 'findGeoCoordinates' method for better performance`)
   * `Fix` to state that you fixed some bugs/errors in some existing code. (e.g. `Fix string concatenation error in 'findGeoCoordinates' method`)
