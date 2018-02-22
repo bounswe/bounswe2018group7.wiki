@@ -10,13 +10,20 @@
 * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
 * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
+## [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
+
 ## Meeting Notes
 #### Regular Meetings
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (Feb 9th, 2018)
 * [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232) (Feb 12th, 2018)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233) (Feb 19th, 2018)
+* [Meeting #4](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234) (Feb 16th, 2018)
+
 #### Additional Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)
+
+## Project
+  #### [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
 
 ## Guide
 * [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
