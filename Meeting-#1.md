@@ -24,7 +24,7 @@
   * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
   * [Cemal Burak Aygün](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
   * [Ferhat Melih Dal](https://github.com/bounswe/bounswe2018group7/wiki/Ferhat-Melih-Dal)
-  * [Dilruba Reyyan Kılıç](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç) (Communicator)
+  * [Dilruba Reyyan Kılıç](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç)
   * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
   * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
