@@ -1,3 +1,5 @@
+`version: 1`
+
 ## Glossary
 * **System:** The application on which people can create, view, search, comment, like and dislike **_memory posts_**.
 * **Registration:** Creating a unique account on the system for sign-in.
@@ -27,6 +29,8 @@
 * **Comment:** A content about a _memory_ written in the _comment section_ of a _memory post_.
 * **Comment Section:** A distinct area in a _memory post_ that contains _comments_ about the _memory_ stated in the _memory post_.
 * **Tag:** A keyword that categorizes a _memory post_.
+
+***
 
 ## 1. Functional Requirements
 
