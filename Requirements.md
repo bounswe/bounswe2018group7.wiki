@@ -163,6 +163,8 @@
 *  **1.2.12.2** Comments shall contain links.
 *  **1.2.12.3** Comments shall contain images.
 *  **1.2.12.4** Comments shall contain videos.
+*  **1.2.12.5** Comments shall not be editable.
+*  **1.2.12.6** Only admins shall be allowed to delete a comment.
 
 
 ## 2. Non-functional Requirements
