@@ -56,8 +56,6 @@
 #### 1.1.5 Memory Post
 *  **1.1.5.1** Visitors shall be able to view memory posts.
 *  **1.1.5.2** Users shall be able to create memory posts.
-    *  **1.1.5.2.1** Users shall be able to add memory items to memory posts.
-    *  **1.1.5.2.2** Users shall be able to create and add tags to memory posts.
 *  **1.1.5.3** Users shall be able to update any parts of a memory post that are created by them.
 *  **1.1.5.4** Users shall be able to delete any parts of a memory post that are created by them.
 *  **1.1.5.5** Admins shall be able to delete any memory posts in the system.
@@ -119,11 +117,16 @@
 #### 1.2.7 Memory Post
 *  **1.2.7.1** Memory posts shall have a `created time` attribute.
 *  **1.2.7.2** Memory posts shall have a `created by` attribute.
-*  **1.2.7.3** Memory post shall have a `like count` attribute.
-*  **1.2.7.4** Memory post shall have a `dislike count` attribute.
-*  **1.2.7.4** Memory post shall have a `comment count` attribute.
-*  **1.2.7.5** The system shall provide users with distinct input sections (a section for a memory item and a section for tags) on memory post creation.
-*  **1.2.7.6** The system shall provide users with distinct input sections (a section for a memory item and a section for tags) on memory post edit (update).
+*  **1.2.7.3** Memory posts shall have a `like count` attribute.
+*  **1.2.7.4** Memory posts shall have a `dislike count` attribute.
+*  **1.2.7.4** Memory posts shall have a `comment count` attribute.
+*  **1.2.7.5** Memory posts shall have memory items.
+*  **1.2.7.6** Memory posts shall have a memory map.
+*  **1.2.7.7** Memory posts shall have tags.
+  *  **1.2.7.7.1** The system shall allow users to create new tags in the system.
+  *  **1.2.7.7.2** The system should provide users with existing tags in the system.
+*  **1.2.7.8** The system shall provide users with distinct input sections (a section for a memory item and a section for tags) on memory post creation.
+*  **1.2.7.9** The system shall provide users with distinct input sections (a section for a memory item and a section for tags) on memory post update.
 
 #### 1.2.8 Memory Item
 *  **1.2.8.1** Description
