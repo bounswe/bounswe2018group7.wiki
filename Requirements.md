@@ -12,7 +12,7 @@
   * **Memory Location:** The location where a _memory_ took place or to which a _memory_ is related.
   * **Memory Media:** A collection of images, videos and audios that are related to a _memory_.
   * **Memory Period:** The period during which a _memory_ took place or to which a _memory_ is related.
-  * **Story:** A text which contains some information or a memory of a person about a _memory_.
+  * **Story:** A text which contains some information or experience about a _memory_.
 * **Memory Map:** A map which displays a _memory location_ in a _memory post_.
 * **Memory Post:** A post that contains the _memory items_ of a specific _memory_, a _memory map_, a _comment section_ and _tags_.
 * **Profile:** A user-specific page which contains available information (bio, username, email, etc.) about the _user_ and contains the _memory posts_ the user created, commented, annotated, liked and disliked.
