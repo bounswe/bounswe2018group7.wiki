@@ -1,6 +1,6 @@
 ## :house: [Home](https://github.com/bounswe/bounswe2018group7/wiki) 
 
-# Group Members
+## Group Members
 * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
 * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
 * [Cemal Burak Aygün](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
@@ -10,24 +10,22 @@
 * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
 * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 
-# Workflow
-* ## [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
+## [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
 
-* ## [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
-  #### Regular Meetings
-    * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (Feb 9th, 2018)
-    * [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232) (Feb 12th, 2018)
-    * [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233) (Feb 19th, 2018)
-    * [Meeting #4](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234) (Feb 26th, 2018)
+## Project
+* [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
+* [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
 
-  #### Additional Meetings
-    * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)
+## Meeting Notes
+* [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (09.02.18)
+* [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232) (12.02.18)
+* [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233) (19.02.18)
+  * [Meeting #3.1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233.1) (24.02.18)
+* [Meeting #4](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234) (26.02.18)
+***
+* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231) (15.02.18)
 
-# Project
-  * ### [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
-  * ### [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
-
-# Guide
+## Guides
 * [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
 * [Commit Manual](https://github.com/bounswe/bounswe2018group7/wiki/Commit-Notes)
 * [Issues & Labels Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
