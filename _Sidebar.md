@@ -1,4 +1,4 @@
-## :house: [Home](https://github.com/bounswe/bounswe2018group7/wiki) 
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/banner.png)
 
 ## Group Members
 * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
