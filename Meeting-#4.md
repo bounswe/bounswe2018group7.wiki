@@ -6,7 +6,7 @@
 
 ## :calendar: Agenda
 
-- [x] Completed task.
+- [ ] Revise Project Plan (draft).
 - [ ] Incomplete task.
 
 ## :busts_in_silhouette: Contribution
