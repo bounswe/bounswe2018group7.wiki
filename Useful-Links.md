@@ -17,3 +17,7 @@ You can reach some useful resources we have found & used throughout this project
 
 ### Sample Page for Requirements
 * [from bounswe2016group6](https://github.com/bounswe/bounswe2016group6/wiki/Requirements)
+
+### Persona, User Story and Acceptance Criteria
+* [from romanpichler.com](https://www.romanpichler.com/blog/personas-epics-user-stories/)
+* [from boost.co.nz](https://www.boost.co.nz/blog/2010/09/acceptance-criteria)
