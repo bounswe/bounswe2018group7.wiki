@@ -1,4 +1,4 @@
-<a href = "https://github.com/bounswe/bounswe2018group7/wiki"><img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/banner.png" alt="banner" border="0" width = "150%" height = "100%"/></a>
+## :house: [Home](https://github.com/bounswe/bounswe2018group7/wiki) 
 
 ## Group Members
 * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
