@@ -12,7 +12,7 @@
 
 ## :busts_in_silhouette: Contribution
 
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/meeting/meeting_4.jpeg" alt="Meeting #3 Photo" border="0" width = "50%" align="right">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/meeting/meeting_4.jpeg" alt="Meeting #3 Photo" border="0" width = "60%" align="right">
 
  #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
@@ -26,7 +26,7 @@
 
 ## :speech_balloon: Discussions 
 
-* Discussed about the Project Plan Draft. Concluded on using a different tool to implement. Determined to add some milestones.
+* Discussed about the Project Plan Draft. Concluded on using a different tool to implement. Determined to add some milestones & demonstrate the deliverables. 
 * Examined Homework #4,  clarified some points to each other.
 * Discussed about the agile user stories exercises. Determined some outlines including **Persona**, **User Story**, **Acceptance Criteria**.
   * Scenario for an administrator. He is nameless for now. But he visits the site from 17:00 to 19:00 everyday and checks for  inappropriate uses.
