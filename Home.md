@@ -2,25 +2,29 @@
 
 **Greetings from team `se7en` !  Welcome to our project `hiStory` 's wiki page.**
 
-> You can find information about us from this page and follow our project: `hiStory | A Living History` which is a crowdsourcing application for documenting stories of people about historical issues.
+> You can find information about us from this page and follow our project: 
+>
+> `hiStory | A Living History` which is a crowdsourcing application for documenting stories of people about historical issues.
 >  
 > We are here to serve our best as team **se7en**. 
 Stay tuned!
 
-# :desktop_computer: Project
-  * #### [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
-  * #### [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
-  * #### [Customer Meeting 1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)
+## :desktop_computer: Project
+  * Reach the project's **[Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)** (version 1.0).
+  * Follow the **[Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)**.
+  * Take a look at the notes of **[Customer Meeting 1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)**.
 
-# :memo: Workflow
-  * #### [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
-  * #### [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
+## :memo: Workflow
+  * View our **[Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)**.
+  * Take a look at our **[Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)** archive.
+  * See our **[Guidelines](https://github.com/bounswe/bounswe2018group7/wiki/Guides)** throughout this project.
 
-# :mag: Research
+## :mag: Research
   * [Git Study](https://github.com/bounswe/bounswe2018group7/wiki/Git-Study)
   * [Favourite Repositories](https://github.com/bounswe/bounswe2018group7/wiki/Favourite-Repositories)
+  * [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
 
-# :muscle: Team se7en
+## :muscle: Team se7en
 
 [![Enes Koşar](https://avatars3.githubusercontent.com/u/16897927?s=400&v=4)](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Ko%C5%9Far)  | 
 [![Dilruba Reyyan Kılıç](https://avatars2.githubusercontent.com/u/19238061?s=400&v=4)](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-K%C4%B1l%C4%B1%C3%A7)  | 
