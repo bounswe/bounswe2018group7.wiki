@@ -21,3 +21,4 @@ You can reach some useful resources we have found & used throughout this project
 ### Persona, User Story and Acceptance Criteria
 * [from romanpichler.com](https://www.romanpichler.com/blog/personas-epics-user-stories/)
 * [from boost.co.nz](https://www.boost.co.nz/blog/2010/09/acceptance-criteria)
+* [Creating persona's cartoons. ](https://www.cartoonify.de/)
