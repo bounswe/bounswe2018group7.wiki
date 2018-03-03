@@ -104,7 +104,7 @@
     * **1.3.1.1** Guests shall be required to verify their email address on sign-up.
 
   * **1.3.2 Sign-In**
-    * **1.3.2.1** Users should be redirected to the their profile after sign-in.
+    * **1.3.2.1** Users should be redirected to the homepage after sign-in.
     * **1.3.2.2** Users shall be blocked from sign-in for 10 minutes after 5 consecutive unsuccessful sign-in attempts.
       * **1.3.2.2.1** An informative email should be sent to the users after the fifth unsuccessful sign-in attempt.
 
