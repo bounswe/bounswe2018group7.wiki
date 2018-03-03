@@ -156,7 +156,7 @@
       * **1.3.8.2.2** Stories shall have at most 3000 characters.
 
     * **1.3.8.3 Memory Period**
-      * **1.3.8.3.1** Memory Periods should be selected from a calender.
+      * **1.3.8.3.1** Memory Periods should be selected from a calendar.
 
     * **1.3.8.4 Memory Location**
       * **1.3.8.4.1** Memory Locations should be selected from a map.
