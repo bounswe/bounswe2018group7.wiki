@@ -1,7 +1,7 @@
-### Admin
+# Admin
 ![david anderson](https://user-images.githubusercontent.com/14983171/36913805-21a362b0-1e5c-11e8-91c0-9300fa041b46.png)
 
-**PERSONA**
+### Persona
 
 David Anderson from UK.
 Age :23, Single.
@@ -17,27 +17,29 @@ He wants to build an IT company in a few years, so working with "hiStory" he aim
 
 He connects to the platform everyday between 5PM and 7PM.
 
-**USER STORIES**
+### User Stories
 
-- As an admin, David can start the system maintenance so that there will be minimal data loss on a server crash.
-- As an admin, David can delete some memory posts so that he can prevent spamming.
-- As an admin, David can delete some comments so that he can prevent irrelevant comments.
-- As an admin, David can delete some users (profiles) so that he can ban users who use offensive language.
+- As an admin, David can `start the system maintenance` so that there will be minimal data loss on a server crash.
+- As an admin, David can `delete some memory posts` so that he can prevent spamming.
+- As an admin, David can `delete some comments` so that he can prevent irrelevant comments.
+- As an admin, David can `delete some users` (profiles) so that he can ban users who use offensive language.
 
-**ACCEPTANCE CRITERIA**
+### Acceptnce Criteria
 
 * System shall provide deleting memory items.
 * System shall provide deleting comments.
 * System shall provide deleting users.
  
-### Registered User
+# Registered User
 
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/user.png.png" alt="" height= 200 width= 200>
  
 ### Persona 
-- Muzaffer YILMAZ is a retired man born in Sivas, but currently lives in İstanbul. Since he is not going to Sivas very often, he likes to tag every detail that reminds him his hometown, Sivas. Like all the old people, he likes to live in his memories and enjoys thinking about the past.
-- He has two kids and three grandkids. He is a great dog lover, knows lots of things about raising dogs and taking care of them. He has lots of photos of the old times of İstanbul which belongs to his teenagehood and older photos of Sivas from his childhood. 
-- Since he has a lot of free time, he likes to spend a lot of time online, or outside, taking photos and exploring new places and areas.
+Muzaffer YILMAZ is a retired man born in Sivas, but currently lives in İstanbul. Since he is not going to Sivas very often, he likes to tag every detail that reminds him his hometown, Sivas. Like all the old people, he likes to live in his memories and enjoys thinking about the past.
+
+He has two kids and three grandkids. He is a great dog lover, knows lots of things about raising dogs and taking care of them. He has lots of photos of the old times of İstanbul which belongs to his teenagehood and older photos of Sivas from his childhood. 
+
+Since he has a lot of free time, he likes to spend a lot of time online, or outside, taking photos and exploring new places and areas.
 
 ### User Stories
 
@@ -55,11 +57,11 @@ He connects to the platform everyday between 5PM and 7PM.
 * He wants to post new items.
 * He wants to comment, like, annotate new items.
 
-### Guest 
+# Guest 
 
 ![natalyasiminova1](https://user-images.githubusercontent.com/34097610/36917271-76b385e0-1e67-11e8-8a4f-edef50290132.png)
 
-**PERSONA**
+### Persona
 
 Natalya Siminova from Russia. 
 Age :27, Single.
@@ -73,14 +75,13 @@ She is cooperative, likes to be a part of the share of information.
 She likes to help abandoned animals. She also works voluntarily in PETA.
 She searches for different historical places in the platform everyday.
 
-**USER STORIES**
-As a guest;
+### User Stories
 
-- Natalya can make searches in the application so that she can see the desired posts.
+- Natalya can `make searches` in the application so that she can see the desired posts.
 - Natalya can benefit from system's recommendation service so that she will be informed about memory posts that she possibly interested in.
 - Natalya can sign up and become a registered user so that she will be able to share and like posts, make comments and create her own profile.
 
-**ACCEPTANCE CRITERIA**
+### Acceptance Criteria
 
 - She wants to be able to connect to the platform whenever she wants.
 - She doesn't want to see unrelated posts , advertisements etc.
