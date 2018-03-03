@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/temporary.jpg)
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/banner/temporary.jpg)
 
 **Greetings from team `se7en` !  Welcome to our project `hiStory` 's wiki page.**
 
