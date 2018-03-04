@@ -15,6 +15,9 @@
 ## Project
 * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
 * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
+* [User Stories](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)
+* Mock-ups
+  * [Web Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Web-Mockups)
 
 ## Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (09.02.18)
