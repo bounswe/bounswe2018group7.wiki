@@ -1,4 +1,4 @@
-### Guest Scenario
+### User Scenario
 
 Meet [Natalya Siminova](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories#guest). She is a yoga trainer from Russia. She is best friends with Zeynep, who is one of the Natalya's trainees. One day, after the yoga training hour, Natalya and Zeynep have a chat at a cafe. Zeynep mentions about her hometown, Üsküdar. She tells Natalya that Üsküdar was so nice once but nowadays there are construction sites everywhere and the neighbourhood is too crowded. Natalya becomes curious about the hometown of her best friend.
 
