@@ -1,9 +1,9 @@
 ### User Scenario
 
 Meet [Muzaffer YILMAZ](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories##registered-user). He is a retired man born in Sivas, but currently lives in İstanbul. He loves to write everything he's been traveling around. 
-One day, While Muzaffer was having breakfast with his grandchildren, Elif, his youngest granddaughter, tells his grandfather that she wants to go outside. Muzaffer can not stand too much and takes his grandkids out and travels out. They wander in Üsküdar to the Doğançılar.  After a tiring wanderer, Muzaffer opens the hiStory application to write information about the places he travels.
+One day, While Muzaffer was having breakfast with his grandchildren, Elif, his youngest granddaughter, tells his grandfather that she wants to go outside. Muzaffer can not stand too much and takes his grandkids out and travels out. They wander in Üsküdar to Doğancılar.  After a tiring wanderer, Muzaffer opens the hiStory application to write information about the places he travels.
 
-Muzaffer, after logging into the HiStory application from his mobile phone,
+After logging into the HiStory application from his mobile phone,
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_1.png"  width="300" height="569">
