@@ -1,14 +1,15 @@
 ### User Scenario
 
-Meet [Muzaffer YILMAZ](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories##registered-user). He is a retired man born in Sivas, but currently lives in İstanbul. Since he is not going to Sivas very often, he likes to tag every detail that reminds him his hometown, Sivas. He has two kids and three grandkids. One day, after having breakfast, his grandkids Ahmet and veli have a chat at a cafe. Zeynep mentions about her hometown, Üsküdar. She tells Natalya that Üsküdar was so nice once but nowadays there are construction sites everywhere and the neighbourhood is too crowded. Natalya becomes curious about the hometown of her best friend.
+Meet [Muzaffer YILMAZ](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories##registered-user). He is a retired man born in Sivas, but currently lives in İstanbul. He loves to write everything he's been traveling around. 
+One day, While Muzaffer was having breakfast with his grandchildren, Elif, his youngest granddaughter, tells his grandfather that she wants to go outside. Muzaffer can not stand too much and takes his grandkids out and travels out. They wander in Üsküdar to the Doğançılar.  After a tiring wanderer, Muzaffer opens the hiStory application to write information about the places he travels.
 
-Then, she opens her favourite browser on her laptop and visits hiStory website hoping to find some memories and stories of people living in Üsküdar.
-
-She is redirected to the homepage where she can see the most recently published memory posts and some recommended memory posts related to the her current location.
+Muzaffer, after logging into the HiStory application from his mobile phone,
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_1.png"  width="300" height="569">
 </p>
+
+
 
 To find memory posts about Üsküdar, she types "uskudar" in search bar while on homepage and clicks "Search" button. In Search Results page, she sees descriptions of all the memory posts in the system related to Üsküdar. She finds "The Maiden's Tower" interesting and clicks the arrow icon next to the description of that memory post to see some details.
 
