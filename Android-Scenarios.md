@@ -16,7 +16,7 @@ Muzaffer really like to post that wandered. The job that gives pleasure to him.
 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_4.png"  width="300" height="569">
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_2.png"  width="300" height="569">
 </p>
 
 
@@ -32,7 +32,7 @@ After reading the details, Muzaffer desired to add a comment to this post. And s
 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_2.png"  width="300" height="569">
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_4.png"  width="300" height="569">
 </p>
 
 ***
