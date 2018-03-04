@@ -9,6 +9,16 @@ After logging into the HiStory application from his mobile phone,
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_1.png"  width="300" height="569">
 </p>
 
+He opens the Create Memory Post screen, He writes briefly about his impressions of the Doğancılar.
+He also add some labels and add the current day before he send post. 
+Muzaffer really like to post that wandered. The job that gives pleasure to him.
+
+
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_4.png"  width="300" height="569">
+</p>
+
 
 
 To find memory posts about Üsküdar, she types "uskudar" in search bar while on homepage and clicks "Search" button. In Search Results page, she sees descriptions of all the memory posts in the system related to Üsküdar. She finds "The Maiden's Tower" interesting and clicks the arrow icon next to the description of that memory post to see some details.
@@ -21,10 +31,6 @@ In Memory Post page (of "The Maiden's Tower"), she sees a story about The Maiden
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_3.png"  width="300" height="569">
-</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_4.png"  width="300" height="569">
 </p>
 
 ***
