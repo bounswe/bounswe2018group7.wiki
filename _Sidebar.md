@@ -16,8 +16,9 @@
 * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
 * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
 * [User Stories](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)
-* Mock-ups
-  * [Web Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Web-Mockups)
+* User Scenarios (with Mock-ups)
+  * [Web Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
+  * [Android Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
 
 ## Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (09.02.18)
@@ -25,6 +26,7 @@
 * [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233) (19.02.18)
   * [Meeting #3.1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233.1) (24.02.18)
 * [Meeting #4](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234) (26.02.18)
+  * [Meeting #4.1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234.1) (02.03.18)
 ***
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231) (15.02.18)
 
