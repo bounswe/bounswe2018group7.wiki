@@ -41,11 +41,11 @@
 
 | Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
 | :---:      | :---:       | :---:           |
-| **All Members** | Examine HW 4 | March 4th (Sunday) 23:59 |
+| **All Members** | Examine HW 4 | March 2nd (Friday) 22:00 |
 |   :zap:    |    :zap:  |    :zap:     |
 | Dilruba Reyyan Kılıç | Meeting 4 Notes | March 4th (Sunday) 23:59 |
-| Neval Tüllük | User scenario for registered user | March 2nd (Friday) 23:59 |
-| Serdar Ada | User scenario for admin  | March 2nd (Friday) 23:59 |
-| Faik Emre Derin | User scenario for guest user  | March 2nd (Friday) 23:59 |
+| Neval Tüllük | User Persona & Story for registered user | March 2nd (Friday) 23:59 |
+| Serdar Ada | User Persona & Story for admin  | March 2nd (Friday) 23:59 |
+| Faik Emre Derin | User Persona & Story for guest user  | March 2nd (Friday) 23:59 |
 | Ramazan Arslan | Design a project logo | March 4th (Sunday) 23:59 |
 | Cemal Burak Aygün | Open issues for assignments | March 4th (Sunday) 23:59 |
