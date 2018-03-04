@@ -26,8 +26,8 @@ After sending the post, He demand to find recent post about Turkey. Therefore, H
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_3.png"  width="300" height="569">
 </p>
 
-As he scrolling through the page, he suddenly caught the attention of a post which in Kagithane about Horses.
-Kagithane also heard for the first time that Hasbahçe had horses.He clicked on the post to learn some more detail.
+As he scrolling through the page, he suddenly caught the attention of a post which saved in Kagithane about Horses.
+I heard for the first time that Hasbahçe had horses.He clicked on the post to learn some more detail.
 After reading the details, Muzaffer desired to add a comment to this post. And started to write " I did not know either Thanks."
 
 
