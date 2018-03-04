@@ -20,17 +20,16 @@ Muzaffer really like to post that wandered. The job that gives pleasure to him.
 </p>
 
 
-
-To find memory posts about Üsküdar, she types "uskudar" in search bar while on homepage and clicks "Search" button. In Search Results page, she sees descriptions of all the memory posts in the system related to Üsküdar. She finds "The Maiden's Tower" interesting and clicks the arrow icon next to the description of that memory post to see some details.
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_2.png"  width="300" height="569">
-</p>
-
-In Memory Post page (of "The Maiden's Tower"), she sees a story about The Maiden's Tower. She also sees a comment section where people share their opinions and knowledge about The Maiden's Tower.
+After sending the post, He demand to find recent post about Turkey. Therefore, He click the Search screen and examine the recent posts.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_3.png"  width="300" height="569">
+</p>
+
+
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_2.png"  width="300" height="569">
 </p>
 
 ***
