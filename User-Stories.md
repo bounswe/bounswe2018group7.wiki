@@ -32,7 +32,7 @@ He connects to the platform everyday between 5PM and 7PM.
  
 # Registered User
 
-<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/user.png.png" alt="" height= 200 width= 200>
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/user_story/muzaffer_yilmaz.png" alt="" height= 200 width= 200>
  
 ### Persona 
 Muzaffer YILMAZ is a retired man born in Sivas, but currently lives in İstanbul. Since he is not going to Sivas very often, he likes to tag every detail that reminds him his hometown, Sivas. Like all the old people, he likes to live in his memories and enjoys thinking about the past.
