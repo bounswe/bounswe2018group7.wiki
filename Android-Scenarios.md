@@ -36,5 +36,3 @@ After reading the details, Muzaffer desired to add a comment to this post. And s
 </p>
 
 ***
-
-### Admin Scenario
