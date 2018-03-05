@@ -24,7 +24,7 @@ He connects to the platform everyday between 5PM and 7PM.
 - As an admin, David can `delete some comments` so that he can prevent irrelevant comments.
 - As an admin, David can `delete some users` (profiles) so that he can ban users who use offensive language.
 
-### Acceptnce Criteria
+### Acceptance Criteria
 
 * System shall provide deleting memory items.
 * System shall provide deleting comments.
