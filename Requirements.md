@@ -46,7 +46,6 @@
     * **1.1.3.1.2** Users shall be able to see username of the other users on profile.
     * **1.1.3.1.3** Users shall be able to see profile picture of the other users on profile.
     * **1.1.3.1.4** Users shall be able to see the memory posts created by the other users on profile.
-    * **1.1.3.1.5** Users shall be able to see the memory posts liked by the other users on profile.
   * **1.1.3.2** Users shall be able to update their account information on their profile.
     * **1.1.3.2.1** Users shall be able to update their username on their profile.
     * **1.1.3.2.2** Users shall be able to update their real name on their profile.
@@ -71,15 +70,14 @@
     * **1.1.4.3.4** Users shall be able to update memory story of their memory posts.
     * **1.1.4.3.5** Users shall be able to update memory media of their memory posts.
     * **1.1.4.3.6** Users shall be able to update tags of their memory posts.
-  * **1.1.4.5** Users shall be able to delete their memory posts.
-  * **1.1.4.6** Users shall be able to add comments to the comment section of a memory post.
-  * **1.1.4.6** Users shall be able to delete any comments from their memory posts.
-  * **1.1.4.7** Users shall be able to like a memory post.
-  * **1.1.4.8** Users shall be able to dislike a memory post.
+  * **1.1.4.4** Users shall be able to delete their memory posts.
+  * **1.1.4.5** Users shall be able to like a memory post.
+  * **1.1.4.6** Users shall be able to dislike a memory post.
 
 * **1.1.5 Comment**
-  * **1.1.5.1** Users shall be able to delete their comments.
-  * **1.1.5.2** Users shall be able to delete any comments in their memory posts.
+  * **1.1.5.1** Users shall be able to add comments to the comment section of a memory post.
+  * **1.1.5.2** Users shall be able to delete their comments.
+  * **1.1.5.3** Users shall be able to delete any comments in their memory posts.
 
 * **1.1.6 Annotation**
   * **1.1.6.1** Users shall be able to view annotations.
@@ -89,6 +87,7 @@
     * **1.1.6.2.3** Users shall be able to annotate comments.
   * **1.1.6.3** Users shall be able to update their annotations.
   * **1.1.6.4** Users shall be able to delete their annotations.
+  * **1.1.6.5** Users shall be able to delete any annotations in their memory posts.
 
 * **1.1.7 Search**
   * **1.1.7.1** Users shall be able to search for memory posts using search bar.
@@ -178,8 +177,8 @@
       * **1.3.10.2.1** Memory Locations should be selected from a map.
       * **1.3.10.2.2** Memory Locations should support `points`.
       * **1.3.10.2.3** Memory Locations should support `regions`.
-      * **1.3.10.2.2** Memory Locations should support `paths`.
-      * **1.3.10.2.2** Memory Locations should support `geolocation names`.
+      * **1.3.10.2.4** Memory Locations should support `paths`.
+      * **1.3.10.2.5** Memory Locations should support `geolocation names`.
       
     * **1.3.10.3 Memory Time**
       * **1.3.8.3.1** Memory Times should be selected from a calendar.
@@ -239,8 +238,8 @@
 ### 2.2 Availability
 * **2.2.1** The system shall have a web application.
     * **2.2.1.1** 3 most recent main versions of Mozilla Firefox shall be supported.
-    * **2.2.1.1** 3 most recent main versions of Google Chrome shall be supported.
-    * **2.2.1.1** 3 most recent main versions of Opera shall be supported.
+    * **2.2.1.2** 3 most recent main versions of Google Chrome shall be supported.
+    * **2.2.1.3** 3 most recent main versions of Opera shall be supported.
 * **2.2.2** The system shall have an Android application.
     * **2.2.2.1** 3 most recent main versions of Android shall be supported.
 
