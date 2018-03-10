@@ -13,7 +13,7 @@
 
 ## :busts_in_silhouette: Contribution
 
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/meeting/meeting_5.jpeg" alt="Meeting #3 Photo" border="0" width = "60%" align="right">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/meeting/meeting_5.jpeg" alt="Meeting #3 Photo" border="0" width = "50%" align="right">
 
  #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
@@ -43,6 +43,8 @@
 
 | Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
 | :---:      | :---:       | :---:           |
+| **All Members** | Reviews and Feedbacks | March 11th (SUnday) 23:59 |
+|   :zap:    |    :zap:  |    :zap:     |
 | Dilruba Reyyan Kılıç | Meeting 4 Notes | March 10th (Saturday) 23:59 |
 | Neval Tüllük & Ramazan Arslan | Mock-up Templates | March 10th (Saturday) 23:59 |
 | Serdar Ada & Dilruba Reyyan Kılıç | Project Plan Revision | March 10th (Saturday) 23:59 |
