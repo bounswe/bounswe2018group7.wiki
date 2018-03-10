@@ -9,6 +9,7 @@ You can reach our `Meeting Notes Archive` from here.
 * #### [Meeting 4](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234) (Feb 26th, 2018)
   * ##### [Meeting 4.1 (Online)](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234.1) (March 2nd, 2018)
 * #### [Meeting 5](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%235) (March 5th, 2018)
+* #### [Meeting 6](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%236) (March 12th, 2018)
 
 
 ## Customer Meetings
