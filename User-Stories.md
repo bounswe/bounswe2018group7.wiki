@@ -77,11 +77,11 @@ She searches for different historical places in the platform everyday.
 
 ### User Stories
 
-- Natalya can `make searches` in the application so that she can see the desired posts.
-- Natalya can benefit from system's recommendation service so that she will be informed about memory posts that she possibly interested in.
+- Natalya can see the main map in the main page.
+- Natalya can see the selected memory posts in the main page.
 - Natalya can sign up and become a registered user so that she will be able to share and like posts, make comments and create her own profile.
 
 ### Acceptance Criteria
 
-- She wants to be able to connect to the platform whenever she wants.
-- She doesn't want to see unrelated posts , advertisements etc.
+- She wants to see the popular memory posts.
+- She wants to access some of the content without registering.
