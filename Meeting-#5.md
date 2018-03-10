@@ -13,7 +13,7 @@
 
 ## :busts_in_silhouette: Contribution
 
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/meeting/meeting_4.jpeg" alt="Meeting #3 Photo" border="0" width = "60%" align="right">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/meeting/meeting_5.jpeg" alt="Meeting #3 Photo" border="0" width = "60%" align="right">
 
  #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
@@ -27,17 +27,24 @@
 
 ## :speech_balloon: Discussions 
 
-* Discussions.
+* Overall status check.
+* Decided to open issues by the owners of the assignments.
+* Review of Requirements and discussion about some issues.
+  * Time can be a specific date or a time interval.
+  * Location can be a specific place or a path.
+  * Guest won't have recommendations.
+  * Guest will only see few posts.
+* Discussion about user-scenarios and mock-ups.
+  * Web and Android mock-ups should be consistent with each other.
+  * Functionality must be the first aim not the design or colors.
+
 
 ## :black_nib: Assignments
 
 | Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
 | :---:      | :---:       | :---:           |
-| **All Members** | Examine HW 4 | March 2nd (Friday) 22:00 |
-|   :zap:    |    :zap:  |    :zap:     |
-| Dilruba Reyyan Kılıç | Meeting 4 Notes | March 4th (Sunday) 23:59 |
-| Neval Tüllük | User Persona & Story for registered user | March 2nd (Friday) 22:00 |
-| Serdar Ada | User Persona & Story for admin  | March 2nd (Friday) 22:00 |
-| Faik Emre Derin | User Persona & Story for guest user  | March 2nd (Friday) 22:00 |
-| Ramazan Arslan | Design a project logo | March 4th (Sunday) 23:59 |
-| Cemal Burak Aygün | Open issues for assignments | March 4th (Sunday) 23:59 |
+| Dilruba Reyyan Kılıç | Meeting 4 Notes | March 10th (Saturday) 23:59 |
+| Neval Tüllük & Ramazan Arslan | Mock-up Templates | March 10th (Saturday) 23:59 |
+| Serdar Ada & Dilruba Reyyan Kılıç | Project Plan Revision | March 10th (Saturday) 23:59 |
+| Enes Koşar | Wiki Up-to-date & Scenarios Revision | March 10th (Saturday) 23:59 |
+| Cemal Burak Aygün | Requirements Revision | March 10th (Saturday) 23:59 |
