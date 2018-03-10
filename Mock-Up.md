@@ -1,1 +1,2 @@
-Mock-ups.
+- [Web Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
+- [Android Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
