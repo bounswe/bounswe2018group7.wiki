@@ -143,7 +143,7 @@
     * **1.3.5.1** Usernames shall contain letters and digits only.
     * **1.3.5.2** Usernames shall start with a letter.
     * **1.3.5.3** Usernames shall contain at least 2 characters.
-    * **1.3.5.4** Usernames shall contain at most 320 characters.
+    * **1.3.5.4** Usernames shall contain at most 32 characters.
 
   * **1.3.6 Password**
     * **1.3.6.1** Passwords shall contain at least 8 characters.
