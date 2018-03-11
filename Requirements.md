@@ -20,7 +20,7 @@
 * **Registration:** Creating a unique _account_ on the _system_ for sign-in.
 * **Search Bar:** A form which allows _users_ to search for _memory posts_ or _users_ in the _system_.
 * **System:** The application on which people can create, view, search, comment, like, dislike and annotate _memory posts_.
-* **Tag:** A keyword that categorizes a _memory post_.
+* **Memory Tag:** A keyword that categorizes a _memory post_.
 * **Username:** A sequence of alphanumeric characters which uniquely identifies a _user_ of the _system_.
 * **Visitor:** A human being or a computer bot/program that visits the _system_ (is online on the _system_).
   * **Guest:** A _visitor_ who is not signed-in to the _system_.
@@ -63,7 +63,7 @@
     * **1.1.4.2.4** Users shall be able to add a memory story to the memory post on creation.
     * **1.1.4.2.5** Users shall be able to add memory media items to the memory post on creation.
     * **1.1.4.2.6** Users shall be able to add tags to the memory post on creation.
-  * **1.1.4.3** Users shall be able to update any parts of their memory posts.
+  * **1.1.4.3** Users shall be able to update their memory posts.
     * **1.1.4.3.1** Users shall be able to update memory title of their memory posts.
     * **1.1.4.3.2** Users shall be able to update memory location of their memory posts.
     * **1.1.4.3.3** Users shall be able to update memory time of their memory posts.
@@ -71,8 +71,8 @@
     * **1.1.4.3.5** Users shall be able to update memory media of their memory posts.
     * **1.1.4.3.6** Users shall be able to update tags of their memory posts.
   * **1.1.4.4** Users shall be able to delete their memory posts.
-  * **1.1.4.5** Users shall be able to like a memory post.
-  * **1.1.4.6** Users shall be able to dislike a memory post.
+  * **1.1.4.5** Users shall be able to like memory posts.
+  * **1.1.4.6** Users shall be able to dislike memory posts.
 
 * **1.1.5 Comment**
   * **1.1.5.1** Users shall be able to add comments to the comment section of a memory post.
@@ -82,9 +82,10 @@
 * **1.1.6 Annotation**
   * **1.1.6.1** Users shall be able to view annotations.
   * **1.1.6.2** Users shall be able to create annotations.
-    * **1.1.6.2.1** Users shall be able to annotate memory stories.
-    * **1.1.6.2.2** Users shall be able to annotate memory media (images only).
-    * **1.1.6.2.3** Users shall be able to annotate comments.
+    * **1.1.6.2.1** Users shall be able to annotate memory title.
+    * **1.1.6.2.2** Users shall be able to annotate memory story.
+    * **1.1.6.2.3** Users shall be able to annotate memory media (images only).
+    * **1.1.6.2.4** Users shall be able to annotate comments.
   * **1.1.6.3** Users shall be able to update their annotations.
   * **1.1.6.4** Users shall be able to delete their annotations.
   * **1.1.6.5** Users shall be able to delete any annotations in their memory posts.
@@ -94,9 +95,7 @@
     * **1.1.7.1.1** Users shall be able to search for memory posts with keywords.
     * **1.1.7.1.2** Users shall be able to search for memory posts with tags.
   * **1.1.7.2** Users shall be able to search for memory posts on main map.
-  * **1.1.7.3** Users shall be able to search for other users.
-    * **1.1.7.3.1** Users shall be able to search for other users with usernames.
-    * **1.1.7.3.2** Users shall be able to search for other users with real names.
+  * **1.1.7.3** Users shall be able to search for other users with keywords.
 
 * **1.1.8 Admin**
   * **1.1.8.1** Admins shall have all the abilities users have.
@@ -114,9 +113,12 @@
 
   * **1.2.2 Memory Post**
     * **1.2.2.1** Guests shall be able to view all parts of a memory post.
+  
+  * **1.2.3 Comment**
+    * **1.2.3.1** Guests shall be able to view comments.
 
-  * **1.2.3 Annotation**
-    * **1.2.3.1** Guests shall be able to view annotations.
+  * **1.2.4 Annotation**
+    * **1.2.4.1** Guests shall be able to view annotations.
 
 ### 1.3 System Requirements
   * **1.3.1 Sign-Up**
@@ -141,7 +143,7 @@
     * **1.3.5.1** Usernames shall contain letters and digits only.
     * **1.3.5.2** Usernames shall start with a letter.
     * **1.3.5.3** Usernames shall contain at least 2 characters.
-    * **1.3.5.4** Usernames shall contain at most 20 characters.
+    * **1.3.5.4** Usernames shall contain at most 320 characters.
 
   * **1.3.6 Password**
     * **1.3.6.1** Passwords shall contain at least 8 characters.
@@ -157,7 +159,9 @@
   * **1.3.8 Homepage**
     * **1.3.8.1** Homepage shall contain main map.
     * **1.3.8.2** Homepage shall contain most recently created memory posts.
-    * **1.3.8.3** Homepage shall contain recommended memory posts for users.
+      * **1.3.8.2.1** The system shall allow users to see all the most recent memory posts.
+      * **1.3.8.2.2** The system shall allow guests to see the most recent 10 memory posts only.
+    * **1.3.8.3** Homepage shall contain recommended memory posts (for users only).
 
   * **1.3.9 Memory Post**
     * **1.3.9.1** Memory posts shall have a `created time` attribute.
@@ -166,12 +170,11 @@
     * **1.3.9.4** Memory posts shall have a `dislike count` attribute.
     * **1.3.9.5** Memory posts shall have a `comment count` attribute.
     * **1.3.9.6** Memory posts shall have a memory map.
+    * **1.3.9.7** Memory posts shall be required to have a memory title.
 
   * **1.3.10 Memory Item**
     * **1.3.10.1 Memory Title**
       * **1.3.10.1.1** Memory Titles shall contain plain text only.
-      * **1.3.10.1.2** Memory Titles shall contain at least 10 characters.
-      * **1.3.10.1.3** Memory Titles shall contain at most 200 characters.
       
     * **1.3.10.2 Memory Location**
       * **1.3.10.2.1** Memory Locations should be selected from a map.
@@ -193,8 +196,6 @@
 
     * **1.3.10.4 Memory Story**
       * **1.3.10.4.1** Memory Stories shall contain plain text only.
-      * **1.3.10.4.2** Memory Stories shall contain at least 500 characters.
-      * **1.3.10.4.3** Memory Stories shall contain at most 5000 characters.
 
     * **1.3.10.5 Memory Media**
       * **1.3.10.5.1** Image files shall be supported.
@@ -207,7 +208,7 @@
 
   * **1.3.12 Main Map**
     * **1.3.12.1** Main Map shall not be editable by anyone.
-    * **1.3.12.2** The system shall drive main map according to the memory posts in the system.
+    * **1.3.12.2** Main Map shall contain indicator of memory posts in the system over related memory locations.
 
   * **1.3.13 Annotation**
     * **1.3.13.1** Annotations shall be stored in the system.
@@ -224,11 +225,16 @@
 
   * **1.3.15 Comment**
     * **1.3.15.1** Comments shall contain plain text.
-    * **1.3.15.2** Comments shall contain links.
+    * **1.3.15.2** Comments should contain links.
     * **1.3.15.3** Comments shall not be editable.
     
   * **1.3.16 Tag**
     * **1.3.16.1** Tags shall contain alphanumeric characters only.
+    
+  * **1.3.17 Search**
+    * **1.3.17.1** When users search for memory posts with keywords, the system shall retrieve memory posts which contain specified keywords in memory title, memory story or memory location.
+    * **1.3.17.2** When users search for memory posts with tags, the system shall retrieve memory posts which have specified tags.
+    * **1.3.17.3** When users search for other users with keywords, the system shall retrieve accounts (profiles) which contain specified keywords in username or real name.
 
 ## 2. Non-functional Requirements
 
