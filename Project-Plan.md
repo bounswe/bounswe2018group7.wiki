@@ -46,7 +46,7 @@
     * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
 
   #### Milestone 4
-  * **Deadline:** 01.01.2018
+  * **Deadline:** 23.03.2018
   * **Design:**
     * Creating Personas, User Stories and Acceptance Criteria.
     * Creating Web & Android Mock-ups according to the scenarios.
