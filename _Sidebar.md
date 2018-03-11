@@ -12,7 +12,7 @@
 
 ## [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
 
-## Project
+## [Project](https://github.com/bounswe/bounswe2018group7/wiki#desktop_computer-project)
 * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
 * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
 * [User Stories](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)
@@ -20,7 +20,7 @@
   * [Web Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
   * [Android Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
 
-## Meeting Notes
+## [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (09.02.18)
 * [Meeting #2](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%232) (12.02.18)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%233) (19.02.18)
@@ -33,7 +33,7 @@
 ***
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231) (15.02.18)
 
-## Guides
+## [Guides](https://github.com/bounswe/bounswe2018group7/wiki/Guides)
 * [Useful Links](https://github.com/bounswe/bounswe2018group7/wiki/Useful-Links)
 * [Commit Manual](https://github.com/bounswe/bounswe2018group7/wiki/Commit-Notes)
 * [Issues & Labels Manual](https://github.com/bounswe/bounswe2018group7/wiki/Issues-Notes)
