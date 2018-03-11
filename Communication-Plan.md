@@ -9,7 +9,7 @@
   * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
   * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
 * ### Customers
-  * [Suzan ÜskÜdarlı](https://github.com/uskudarli)
+  * [Suzan Üsküdarlı](https://github.com/uskudarli)
   * [Can Tunca](https://github.com/cantunca)
 
 ## :speech_balloon: Communication Platforms
