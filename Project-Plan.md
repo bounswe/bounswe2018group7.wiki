@@ -48,28 +48,34 @@
   * **Design:**
     * Creating Personas, User Stories and Acceptance Criteria.
     * Creating Web & Android Mock-ups according to the scenarios.
+    * Creating Use Case, Class and Sequence Diagrams.
 
   * **Deliverables:**
     * [User Stories & Personas](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)
-    * [Web Scenario's Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
-    * [Android Scenario's Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
+    * [Web Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
+    * [Android Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
+    * [Use Case Diagrams]()
+    * [Class Diagrams]()
+    * [Sequence Diagrams]()
 
   #### Milestone 5
-  * **Deadline:** 01.01.2018
+  * **Deadline:** 22.12.2018
   * **Implementation:**
-    * stg
-    * stg
+    * Create the Code Design of database and API.
+    * The full-stack (back-end front-end) code implementation.
+    * Review the implemented code.
+
   * **Deliverables:**
-    * []()
-    * []()
-    * []()
+    * [Code Design]()
+    * [Web Service]()
+    * [Android Application]()
 
   #### Milestone 6
-  * **Deadline:** 01.01.2018
+  * **Deadline:** 05.01.2019
   * **Testing:**
-    * stg
-    * stg
+    * Testing the implemented code.
+    * Getting experiences and feedbacks from the customers.
+
   * **Deliverables:**
-    * []()
-    * []()
-    * []()
+    * [Unit Tests]()
+    * [Customer Reviews]()
