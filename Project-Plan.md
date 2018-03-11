@@ -14,14 +14,16 @@
     * Meet up and get to know each other. Find a team name.
     * Initialize gitHub repository, customize Read.me and create wiki home page.
     * Create personal wiki pages in order to give fundamental access information.
+    * Create a template for filling the meeting notes.
 
   * **Deliverables:**
+    * [Read.me]()
     * [wiki Home page]()
     * [Personal Wiki Pages]()
     * [Meeting Notes]()
   
 #### Milestone 2
-  * **Deadline:** 01.01.2018
+  * **Deadline:** 05.03.2018
   * **Analysis:**
     * Examine the project description and elicitate Requirements.
     * Revise Requirements Draft and introduce Requirements Version 1.0 
@@ -32,7 +34,7 @@
     * [Customer Meeting 1]()
 
   #### Milestone 3
-  * **Deadline:** 01.01.2018
+  * **Deadline:** 11.03.2018
   * **Planning:**
     * Define a Communication Plan in order to introduce the contributors and indicate the outlines of the team plan.
     * Create a Project Plan indicating the ..
