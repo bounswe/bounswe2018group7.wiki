@@ -1,6 +1,6 @@
 ## :house: [Home](https://github.com/bounswe/bounswe2018group7/wiki) 
 
-## Group Members
+## [Group Members](https://github.com/bounswe/bounswe2018group7/wiki/Team)
 * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
 * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
 * [Cemal Burak Aygün](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
