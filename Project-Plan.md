@@ -1,12 +1,12 @@
 [Project Plan](https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=)
 
 ## Milestones:
-  * [Milestone 1 - Initialization]()
-  * [Milestone 2 - Analysis]()
-  * [Milestone 3 - Planning]()
-  * [Milestone 4 - Design]()
-  * [Milestone 5 - Implementation]()
-  * [Milestone 6 - Testing]()
+  * [Milestone 1 - Initialization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-1)
+  * [Milestone 2 - Analysis](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-2)
+  * [Milestone 3 - Planning](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-3)
+  * [Milestone 4 - Design](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-4)
+  * [Milestone 5 - Implementation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-5)
+  * [Milestone 6 - Testing](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-6)
   
 #### Milestone 1
   * **Deadline:** 11.02.2018
@@ -17,10 +17,10 @@
     * Create a template for filling the meeting notes.
 
   * **Deliverables:**
-    * [Read.me]()
-    * [wiki Home page]()
-    * [Personal Wiki Pages]()
-    * [Meeting Notes]()
+    * [Read.me](https://github.com/bounswe/bounswe2018group7/blob/master/README.md)
+    * [wiki Home page](https://github.com/bounswe/bounswe2018group7/wiki)
+    * [Personal Wiki Pages](https://github.com/bounswe/bounswe2018group7/wiki)
+    * [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
   
 #### Milestone 2
   * **Deadline:** 05.03.2018
@@ -30,32 +30,33 @@
     * Make changes according to Customer Meetings and introduce Requirements 2.0 
 
   * **Deliverables:**
-    * [Requirements]()
-    * [Customer Meeting 1]()
+    * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
+    * [Customer Meeting 1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)
 
   #### Milestone 3
   * **Deadline:** 11.03.2018
   * **Planning:**
     * Define a Communication Plan in order to introduce the contributors and indicate the outlines of the team plan.
-    * Create a Project Plan indicating the ..
+    * Create a High-Level Project Plan that outlines the major activities and milestones.
 
   * **Deliverables:**
-    * [Communication Plan]()
-    * [Project Plan]()
+    * [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
+    * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
 
   #### Milestone 4
   * **Deadline:** 01.01.2018
-  * **Analysis:**
-    * stg
-    * stg
+  * **Design:**
+    * Creating Personas, User Stories and Acceptance Criteria.
+    * Creating Web & Android Mock-ups according to the scenarios.
+
   * **Deliverables:**
-    * []()
-    * []()
-    * []()
+    * [User Stories & Personas](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)
+    * [Web Scenario's Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
+    * [Android Scenario's Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
 
   #### Milestone 5
   * **Deadline:** 01.01.2018
-  * **Analysis:**
+  * **Implementation:**
     * stg
     * stg
   * **Deliverables:**
@@ -65,7 +66,7 @@
 
   #### Milestone 6
   * **Deadline:** 01.01.2018
-  * **Analysis:**
+  * **Testing:**
     * stg
     * stg
   * **Deliverables:**
