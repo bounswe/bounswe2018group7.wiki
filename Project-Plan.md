@@ -19,7 +19,7 @@
     * Create a template for filling the meeting notes.
 
   * **Deliverables:**
-    * [Read.me](https://github.com/bounswe/bounswe2018group7/blob/master/README.md)
+    * [README.md](https://github.com/bounswe/bounswe2018group7/blob/master/README.md)
     * [wiki Home page](https://github.com/bounswe/bounswe2018group7/wiki)
     * [Personal Wiki Pages](https://github.com/bounswe/bounswe2018group7/wiki/Team)
     * [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
