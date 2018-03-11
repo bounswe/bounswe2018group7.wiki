@@ -1,42 +1,72 @@
 [Project Plan](https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=)
 
 ## Milestones:
-  * Milestone 1 - Initialization
-  * Milestone 2 - Analysis
-  * Milestone 3 - Planning
-  * Milestone 4 - Design
-  * Milestone 5 - Implementation
-  * Milestone 6 - Testing
-  #### Milestone 1
-  * Deadline: 01.01.2018
-  * Initialization:
-    * Orientation
-    * Becoming a Team
-    * Initializing gitHub repository
-      * Read.me
-      * Homepage
-      * wiki Sidebar
-      * Personal wiki Pages
-      * Meeting Notes
-      * Guides
-      * Research
+  * [Milestone 1 - Initialization]()
+  * [Milestone 2 - Analysis]()
+  * [Milestone 3 - Planning]()
+  * [Milestone 4 - Design]()
+  * [Milestone 5 - Implementation]()
+  * [Milestone 6 - Testing]()
+  
+#### Milestone 1
+  * **Deadline:** 11.02.2018
+  * **Initialization:**
+    * Meet up and get to know each other. Find a team name.
+    * Initialize gitHub repository, customize Read.me and create wiki home page.
+    * Create personal wiki pages in order to give fundamental access information.
 
-  #### Milestone 2
-  * Deadline: 01.01.2018
-  * Analysis:
-    * Requirements Draft
-    * Requirements Version 1.0
+  * **Deliverables:**
+    * [wiki Home page]()
+    * [Personal Wiki Pages]()
+    * [Meeting Notes]()
+  
+#### Milestone 2
+  * **Deadline:** 01.01.2018
+  * **Analysis:**
+    * Examine the project description and elicitate Requirements.
+    * Revise Requirements Draft and introduce Requirements Version 1.0 
+    * Make changes according to Customer Meetings and introduce Requirements 2.0 
+
+  * **Deliverables:**
+    * [Requirements]()
+    * [Customer Meeting 1]()
 
   #### Milestone 3
-  * Deadline: 01.01.2018
-  * Planning:
-    * 
+  * **Deadline:** 01.01.2018
+  * **Planning:**
+    * Define a Communication Plan in order to introduce the contributors and indicate the outlines of the team plan.
+    * Create a Project Plan indicating the ..
+
+  * **Deliverables:**
+    * [Communication Plan]()
+    * [Project Plan]()
 
   #### Milestone 4
-  * Deadline: 01.01.2018
+  * **Deadline:** 01.01.2018
+  * **Analysis:**
+    * stg
+    * stg
+  * **Deliverables:**
+    * []()
+    * []()
+    * []()
 
   #### Milestone 5
-  * Deadline: 01.01.2018
+  * **Deadline:** 01.01.2018
+  * **Analysis:**
+    * stg
+    * stg
+  * **Deliverables:**
+    * []()
+    * []()
+    * []()
 
   #### Milestone 6
-  * Deadline: 01.01.2018
+  * **Deadline:** 01.01.2018
+  * **Analysis:**
+    * stg
+    * stg
+  * **Deliverables:**
+    * []()
+    * []()
+    * []()
