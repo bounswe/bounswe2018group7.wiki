@@ -1,4 +1,6 @@
-[Project Plan](https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=)
+## Reach the [Project Plan](https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=)
+
+<a href = "https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter="><img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/project_plan_ss.jpg" alt="banner" border="0" width = "100%" height = "100%"/></a>
 
 ## Milestones:
   * [Milestone 1 - Initialization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-1)
@@ -19,7 +21,7 @@
   * **Deliverables:**
     * [Read.me](https://github.com/bounswe/bounswe2018group7/blob/master/README.md)
     * [wiki Home page](https://github.com/bounswe/bounswe2018group7/wiki)
-    * [Personal Wiki Pages](https://github.com/bounswe/bounswe2018group7/wiki)
+    * [Personal Wiki Pages](https://github.com/bounswe/bounswe2018group7/wiki/Team)
     * [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
   
 #### Milestone 2
@@ -48,15 +50,16 @@
   * **Design:**
     * Creating Personas, User Stories and Acceptance Criteria.
     * Creating Web & Android Mock-ups according to the scenarios.
-    * Creating Use Case, Class and Sequence Diagrams.
+    * Creating Use Case, Class, Activity and Sequence Diagrams.
 
   * **Deliverables:**
     * [User Stories & Personas](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)
     * [Web Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
     * [Android Mock-ups](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
-    * [Use Case Diagrams]()
-    * [Class Diagrams]()
-    * [Sequence Diagrams]()
+    * [Use Case Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
+    * [Class Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
+    * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
+    * [Activity Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
 
   #### Milestone 5
   * **Deadline:** 22.12.2018
@@ -66,9 +69,9 @@
     * Review the implemented code.
 
   * **Deliverables:**
-    * [Code Design]()
-    * [Web Service]()
-    * [Android Application]()
+    * [Code Design](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
+    * [Web Service](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
+    * [Android Application](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
 
   #### Milestone 6
   * **Deadline:** 05.01.2019
@@ -77,5 +80,5 @@
     * Getting experiences and feedbacks from the customers.
 
   * **Deliverables:**
-    * [Unit Tests]()
-    * [Customer Reviews]()
+    * [Unit Tests](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
+    * [Customer Reviews](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
