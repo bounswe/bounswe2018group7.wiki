@@ -10,6 +10,7 @@
 Stay tuned!
 
 ## :desktop_computer: Project
+  * See the **[Project Description](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/LivingHistoryProjectDescription.pdf)**.
   * Reach the project's **[Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)** (version 1.0).
   * Follow the **[Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)**.
   * Take a look at the notes of **[Customer Meeting 1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)**.
