@@ -59,7 +59,7 @@ She is not satisfied with just the most recent posts. And she wants to see if th
 
 
 <p align="center">
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_guest_settings.png"  width="300" height="569">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/guest_menu_2.png"  width="300" height="569">
 </p>
 
 She likes the app a lot, so she decides to sign up. She is first navigated to the signup page. 
