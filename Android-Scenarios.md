@@ -44,13 +44,13 @@ Natalya Siminova,27, has used hiStory as a guest before. And she enjoys checking
 She is welcomed by the impressive welcome page of hiStory app
 
 <p align="center">
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/anroid_new_welcome_page.png"  width="300" height="569">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_welcome_page.png"  width="300" height="569">
 </p>
 
 She skips it as she doesn't like sharing information about her much. hiStory lets her see the most recent posts without logging in, but encourages that she gets an account. 
 
 <p align="center">
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_welcome_page.png"  width="300" height="569">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_guest_page.png"  width="300" height="569">
 </p>
 
 
