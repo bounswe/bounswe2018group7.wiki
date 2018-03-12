@@ -32,8 +32,7 @@ As he scrolling through the page, he suddenly caught the attention of a post whi
 This story captures his attention and now he thinks of the times that he had delicious fish in Karaköy. He decides to appreciate this post by commenting "awesome"
 
 <p align="center">
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/anroid_new_user_comment
-.png"  width="300" height="569">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/anroid_new_user_comment.png"  width="300" height="569">
 </p>
 
 ***
@@ -51,7 +50,7 @@ She is welcomed by the impressive welcome page of hiStory app
 She skips it as she doesn't like sharing information about her much. hiStory lets her see the most recent posts without logging in, but encourages that she gets an account. 
 
 <p align="center">
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_guest_page.png"  width="300" height="569">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_welcome_page.png"  width="300" height="569">
 </p>
 
 
@@ -62,3 +61,19 @@ She is not satisfied with just the most recent posts. And she wants to see if th
 <p align="center">
 <img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_guest_settings.png"  width="300" height="569">
 </p>
+
+She likes the app a lot, so she decides to sign up. She is first navigated to the signup page. 
+
+
+<p align="center">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_login.png"  width="300" height="569">
+</p>
+
+
+
+Then since she doesn't have an account yet, she clicks "register".
+
+<p align="center">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/anroid_new_register_page.png"  width="300" height="569">
+</p>
+
