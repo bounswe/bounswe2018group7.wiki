@@ -43,11 +43,11 @@ Since he has a lot of free time, he likes to spend a lot of time online, or outs
 
 ### User Stories
 
-* As an old man who has lots of memories and photos about the past years of Istanbul and Sivas, `he can share his old photos and their stories in a memory post and tag them into the map in his profile`, so that he can share the world he grew up once with other people, especially younger like his grandkids and their friends. 
+* As a user, he wants to share his old photos and their stories in a memory post and tag them into the map in his profile, so that he can share the world he grew up once with other people, especially younger like his grandkids and their friends.
 
-* As a man who loves to share the things that remind him his young ages, `he can search for the past tags of the places and events he has been to when he was younger, with names and tags`. So, he can enjoy re-living his memories through hiStory app.
+* As a user, he wants to search for the past tags of the places and events he has been to when he was younger, with names and tags. So, he can enjoy re-living his memories through hiStory app.
 
-* As a man who likes to wander around and explore new places, `he can see his recommended places on the map` and make a daily exploring route so that he can see hidden new places and the things which might be better for his interests.
+* As a user, he wants to see his recommended places on the map` and make a daily exploring route so that he can see hidden new places and the things which might be better for his interests.
 
 ### Acceptance Criteria
 
@@ -77,9 +77,9 @@ She searches for different historical places in the platform everyday.
 
 ### User Stories
 
-- Natalya can see the main map in the main page.
-- Natalya can see the selected memory posts in the main page.
-- Natalya can sign up and become a registered user so that she will be able to share and like posts, make comments and create her own profile.
+- As a guest, she wants to have an idea about memory posts posted near her, so that she can see the main map.
+- As a guest, she wants to have an idea about what the memory posts look like, so that she can the selected memory posts in the main page.
+- As a guest, she can sign up and become a registered user so that she will be able to share and like posts, make comments and create her own profile.
 
 ### Acceptance Criteria
 
