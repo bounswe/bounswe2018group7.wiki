@@ -18,7 +18,7 @@ Muzaffer really like to post that wandered. The job that gives pleasure to him.
 
 
 <p align="center">
-<img src="  "  width="300" height="569">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/user_add_post.png"  width="300" height="569">
 </p>
 
 
