@@ -71,7 +71,7 @@ She likes the app a lot, so she decides to sign up. She is first navigated to th
 
 
 
-Then since she doesn't have an account yet, she clicks "register".
+Then since she doesn't have an account yet, she clicks "Don't you have an account yet!".
 
 <p align="center">
 <img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/anroid_new_register_page.png"  width="300" height="569">
