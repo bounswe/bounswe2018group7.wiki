@@ -6,7 +6,7 @@ One day, While Muzaffer was having breakfast with his grandchildren, Elif, his y
 After logging into the HiStory application from his mobile phone,
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/mock_up/user_scenario/user_step_1.png"  width="300" height="569">
+<img src=""  width="300" height="569">
 </p>
 
 He opens the Create Memory Post screen, He writes briefly about his impressions of the Doğancılar.
