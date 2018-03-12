@@ -8,7 +8,7 @@ One day, While Muzaffer was having breakfast with his grandchildren, Elif, his y
 After logging into the HiStory application from his mobile phone,
 
 <p align="center">
-<img src=" https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_login.png"  width="300" height="569">
+<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/android_new_login.png"  width="300" height="569">
 </p>
 
 He opens the Create Memory Post screen, He writes briefly about his impressions of the Doğancılar.
@@ -76,4 +76,3 @@ Then since she doesn't have an account yet, she clicks "register".
 <p align="center">
 <img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/mock_up/user_scenario/anroid_new_register_page.png"  width="300" height="569">
 </p>
-
