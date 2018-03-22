@@ -19,6 +19,9 @@
 * [User Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Mock-Ups) (with Mock-ups)
   * [Web Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
   * [Android Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
+* [Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/Diagrams)
+  * [Class Diagram](https://github.com/bounswe/bounswe2018group7/wiki/Class-Diagram)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/Sequence-Diagrams)
 
 ## [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (09.02.18)
