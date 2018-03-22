@@ -11,7 +11,7 @@
 
 ## :busts_in_silhouette: Contribution
 
-<img src="https://gph.is/1LjlEFE" alt="online meeting" border="0" width = "50%" align="right">
+<img src="https://media.giphy.com/media/wpoLqr5FT1sY0/giphy.gif" alt="Meeting #1 Photo" border="0" width = "40%" align="right">
 
  #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
