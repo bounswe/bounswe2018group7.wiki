@@ -13,8 +13,9 @@ Stay tuned!
   * See the **[Project Description](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/LivingHistoryProjectDescription.pdf)**.
   * Reach the project's **[Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)** (version 1.0).
   * Follow the **[Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)**.
-  * Take a look at the notes of **[Customer Meeting 1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)**.
+  * Take a look at the notes of **[Customer Meeting](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)**.
   * Find about the **[User Stories](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)** and see the related **[Mock-Ups](https://github.com/bounswe/bounswe2018group7/wiki/Mock-Ups)**
+  * See the **[Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/Diagrams)**.
 
 ## :memo: Workflow
   * View our **[Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)**.
