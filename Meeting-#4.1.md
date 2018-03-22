@@ -40,8 +40,8 @@
 | :---:      | :---:       | :---:           |
 | Cemal Burak Aygün | Create mock-up page templates for Web | Mar 3rd (Saturday) 22:00 |
 | Dilruba Reyyan Kılıç | Create mock-up page templates for Android | Mar 3rd (Saturday) 22:00 |
-| Ramazan Arslan | Create a User scenario and related mock-ups for Android | Mar 4rd (Sunday) 23:59 |
-| Ferhat Melih Dal | Create an Admin scenario and related mock-ups for Web | Mar 4rd (Sunday) 23:59 |
-| Cemal Burak Aygün | Create a Guest scenario and related mock-ups for Web | Mar 4rd (Sunday) 23:59 |
-| Neval Tüllük & Cemal Burak Aygün | Revise draft of Project Plan | Mar 4rd (Sunday) 23:59 |
+| Ramazan Arslan | Create a User scenario and related mock-ups for Android | Mar 4th (Sunday) 23:59 |
+| Ferhat Melih Dal | Create an Admin scenario and related mock-ups for Web | Mar 4rth (Sunday) 23:59 |
+| Cemal Burak Aygün | Create a Guest scenario and related mock-ups for Web | Mar 4th (Sunday) 23:59 |
+| Neval Tüllük & Cemal Burak Aygün | Revise draft of Project Plan | Mar 4th (Sunday) 23:59 |
 | Serdar Ada | Organize files in 'docs' directory  | Feb 25th (Sunday) 23:59 |
