@@ -16,7 +16,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
 * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
 * [User Stories](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)
-* [User Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Mock-Ups) (with Mock-ups)
+* [User Scenarios (Mock-ups)](https://github.com/bounswe/bounswe2018group7/wiki/Mock-Ups)
   * [Web Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
   * [Android Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
 * [Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/Diagrams)
