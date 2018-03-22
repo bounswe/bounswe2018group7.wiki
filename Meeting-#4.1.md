@@ -11,6 +11,8 @@
 
 ## :busts_in_silhouette: Contribution
 
+<img src="https://media.giphy.com/media/wpoLqr5FT1sY0/giphy.gif" alt="Meeting #1 Photo" border="0" width = "40%" align="right">
+
  #### Attended: :thumbsup:
   * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
   * [Cemal Burak Aygün](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
