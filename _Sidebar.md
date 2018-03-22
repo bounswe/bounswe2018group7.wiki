@@ -28,7 +28,9 @@
 * [Meeting #4](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234) (26.02.18)
   * [Meeting #4.1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%234.1) (02.03.18)
 * [Meeting #5](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%235) (05.03.18)
-* [Meeting #6](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%236) (12.03.18)
+* [Meeting #6](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%236) (13.03.18)
+  * [Meeting #6.1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%236.1) (15.03.18)
+* [Meeting #7](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%237) (19.03.18)
 
 ***
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231) (15.02.18)
