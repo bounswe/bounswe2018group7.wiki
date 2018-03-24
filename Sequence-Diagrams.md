@@ -81,7 +81,7 @@
 
 **Sequence Diagram:**
 
-<a href = "https:"><img src="https://camo.githubusercontent.com/98060ee14673054b181a0211c3d9b3ffe924fb44/687474703a2f2f65617379776562706c616e732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30322f6d617872657364656661756c742e6a7067" alt="In Progress" border="0" width = "100%" height = "100%" align="left" /></a>
+<a href><img src="https://user-images.githubusercontent.com/14983171/37868018-759a1baa-2fb1-11e8-9878-9e1548e5ab8e.png"/></a>
 
 
 # Annotate
@@ -183,4 +183,4 @@
 
 **Sequence Diagram:**
 
-<a href = "https:"><img src="https://camo.githubusercontent.com/98060ee14673054b181a0211c3d9b3ffe924fb44/687474703a2f2f65617379776562706c616e732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30322f6d617872657364656661756c742e6a7067" alt="In Progress" border="0" width = "100%" height = "100%" align="left" /></a>
+<a href><img src="https://user-images.githubusercontent.com/14983171/37868019-75d265aa-2fb1-11e8-98de-36f6c03abd6a.png" /></a>
