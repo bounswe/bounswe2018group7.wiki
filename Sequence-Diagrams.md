@@ -45,12 +45,12 @@
 
 # #9 Sign In
 
-<a href = "https:"><img src="https://camo.githubusercontent.com/98060ee14673054b181a0211c3d9b3ffe924fb44/687474703a2f2f65617379776562706c616e732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30322f6d617872657364656661756c742e6a7067" alt="In Progress" border="0" width = "100%" height = "100%" align="left" /></a>
+<a href = "https:"><img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/diagrams/sign_in.png" border="0" width = "100%" height = "100%" align="left" /></a>
 
 
 # #10 Sign Up
 
-<a href = "https:"><img src="https://camo.githubusercontent.com/98060ee14673054b181a0211c3d9b3ffe924fb44/687474703a2f2f65617379776562706c616e732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30322f6d617872657364656661756c742e6a7067" alt="In Progress" border="0" width = "100%" height = "100%" align="left" /></a>
+<a href = "https:"><img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/diagrams/sign_up.png" border="0" width = "100%" height = "100%" align="left" /></a>
 
 
 
