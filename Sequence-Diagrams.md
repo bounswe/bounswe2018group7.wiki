@@ -29,12 +29,12 @@
 
 # #6 Annotate
 
-<a href = "https:"><img src="https://camo.githubusercontent.com/98060ee14673054b181a0211c3d9b3ffe924fb44/687474703a2f2f65617379776562706c616e732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30322f6d617872657364656661756c742e6a7067" alt="In Progress" border="0" width = "100%" height = "100%" align="left" /></a>
+<a href = "https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.xml#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1VTzNU7t7_1Pb5zM4Ww09bEMVJXlns9aC%26export%3Ddownload"><img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/diagrams/annotation.png" border="0" width = "100%" height = "100%" align="left" /></a>
 
 
 # #7 Like a Memory Post
 
-<a href = "https:"><img src="https://camo.githubusercontent.com/98060ee14673054b181a0211c3d9b3ffe924fb44/687474703a2f2f65617379776562706c616e732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30322f6d617872657364656661756c742e6a7067" alt="In Progress" border="0" width = "100%" height = "100%" align="left" /></a>
+<a href = "https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.xml#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1VTzNU7t7_1Pb5zM4Ww09bEMVJXlns9aC%26export%3Ddownload" ><img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/diagrams/like_a_post.png" border="0" width = "100%" height = "100%" align="left" /></a>
 
 
 # #8 Ban a User
