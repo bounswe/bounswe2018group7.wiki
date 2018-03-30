@@ -24,6 +24,7 @@
   * [Use Cases](https://github.com/bounswe/bounswe2018group7/wiki/Use-Cases)
   * [Use Case Diagram](https://github.com/bounswe/bounswe2018group7/wiki/Use-Case-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/Sequence-Diagrams)
+* [Test Cases](https://github.com/bounswe/bounswe2018group7/wiki/Test-Cases)
  
 ## [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (09.02.18)
