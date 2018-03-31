@@ -41,7 +41,7 @@
 | STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | Guest presses Sign-Up button | - | Sign-Up form appears | ? | ? |
-| 2 | Guest fills the form with appropriate information | Melih Dal, crazy_cmpeboy_1863, melih.dal@boun.edu.tr | - | ? | ? |
+| 2 | Guest fills the form with appropriate information | Melih Dal, crazy_cmpeboy_1863, email: melih.dal@boun.edu.tr, pswrd: ACollectionOfHistorySince_1966_ToThe_PresentDay#  | - | ? | ? |
 | 3 | Guest adds a profile picture | - | Picture is accepted. | ? | ? |
 | 4 | Guest presses the Sign_Up button | - | Guest is now a registered user. She is navigated to Homepage. | ? | ? |
 
@@ -71,7 +71,7 @@
 | STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | Guest presses Sign-Up button | - | Sign-Up form appears | ? | ? |
-| 2 | Guest fills the form with appropriate information | Melih Dal, crazy_cmpeboy_1863, melih.dal@boun.edu.tr, password: ACollectionOfHistorySince_1966_ToThe_PresentDay# | - | ? | ? |
+| 2 | Guest fills the form with appropriate information | Melih Dal, crazy_cmpeboy_1863, melih.dal@boun.edu.tr, pswrd: ACollectionOfHistorySince_1966_ToThe_PresentDay# | - | ? | ? |
 | 3 | Guest adds a profile picture | - | Picture is accepted. | ? | ? |
 | 4 | Guest presses the Sign_Up button | - | There is an error message saying "You are already a member. Forgot you password?" | ? | ? |
 | 5 | Guest presses types her email address | melih.dal@boun.edu.tr | - | ? | ? |
