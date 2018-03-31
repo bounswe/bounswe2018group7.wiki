@@ -12,9 +12,9 @@
 
 | STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | - | - | - | - | - |
-| 2 | - | - | - | - | - |
-| 3 | - | - | - | - | - |
+| 1 | - | - | - | ? | ? |
+| 2 | - | - | - | ? | ? |
+| 3 | - | - | - | ? | ? |
 
 
 **Post-Conditions:**
