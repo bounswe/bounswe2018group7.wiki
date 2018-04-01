@@ -1,34 +1,11 @@
-**Test ID:** #
-**Title:** Memory Post Creation without Memory Title and Memory Time
-**Designed By:** Cemal Burak Aygün
-**Related Requirements:** 1.1.4.2, 1.3.9.7
-**Pre-Conditions:**
-1. User is signed-in to the system.
-2. User is currently on homepage.
+**Test ID:** 1
 
-| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Click "New Memory Post" button on homepage header. | - | Memory Post creation page is displayed. | ? | ? |
-| 2 | Write a story in "Memory Story" text input. | According to a legend, an emperor has the tower built and places his daughter there to prevent a prophecy which tells that she will be killed by a venomous snake on her 18th birthday. On the 18th birthday, the emperor brings a basket of exotic fruits to his daughter. An asp which hides among the fruits bits the princess and kills her. | - | ? | ? |
-| 3 | Find and select the location of The Maiden's Tower in map. | - | - | ? | ? |
-| 4 | Choose an image file from computer. | maidens_tower.png | - | ? | ? |
-| 5 | Write comma separated tags in "Tags" text input. | maidens,tower,uskudar | - | ? | ? |
-| 6 | Click "Create Memory Post" button. | - | An error message (saying that the title cannot be empty) is displayed. | ? | ? |
-| 7 | Write a title in "Memory Title" text input. | The Maiden's Tower | - | ? | ? |
-| 8 | Click "Create Memory Post" button. | - | A success message is displayed and user is redirected to the newly created Memory Post page. | ? | ? |
-
-**Post-Conditions:**
-1. "maidens", "tower" and "uskudar" tags are saved to database.
-2. Memory Location is saved to database.
-3. Memory Media is saved to database.
-4. Memory Post is saved to database.
-
-***
-
-**Test ID:** #
 **Title:** Memory Post Creation
+
 **Designed By:** Cemal Burak Aygün
+
 **Related Requirements:** 1.1.4.2
+
 **Pre-Conditions:**
 1. User is signed-in to the system.
 2. User is currently on homepage.
@@ -53,10 +30,183 @@
 
 ***
 
-**Test ID:** #
+**Test ID:** 2
+
+**Title:** Memory Post Creation without Memory Title and Memory Time
+
+**Designed By:** Cemal Burak Aygün
+
+**Related Requirements:** 1.1.4.2, 1.3.9.7
+
+**Pre-Conditions:**
+1. User is signed-in to the system.
+2. User is currently on homepage.
+
+| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | Click "New Memory Post" button on homepage header. | - | Memory Post creation page is displayed. | ? | ? |
+| 2 | Write a story in "Memory Story" text input. | According to a legend, an emperor has the tower built and places his daughter there to prevent a prophecy which tells that she will be killed by a venomous snake on her 18th birthday. On the 18th birthday, the emperor brings a basket of exotic fruits to his daughter. An asp which hides among the fruits bits the princess and kills her. | - | ? | ? |
+| 3 | Find and select the location of The Maiden's Tower in map. | - | - | ? | ? |
+| 4 | Choose an image file from computer. | maidens_tower.png | - | ? | ? |
+| 5 | Write comma separated tags in "Tags" text input. | maidens,tower,uskudar | - | ? | ? |
+| 6 | Click "Create Memory Post" button. | - | An error message (saying that the title cannot be empty) is displayed. | ? | ? |
+| 7 | Write a title in "Memory Title" text input. | The Maiden's Tower | - | ? | ? |
+| 8 | Click "Create Memory Post" button. | - | A success message is displayed and user is redirected to the newly created Memory Post page. | ? | ? |
+
+**Post-Conditions:**
+1. "maidens", "tower" and "uskudar" tags are saved to database.
+2. Memory Location is saved to database.
+3. Memory Media is saved to database.
+4. Memory Post is saved to database.
+
+***
+
+**Test ID:** 3
+
+**Title:** Comment Creation
+
+**Designed By:** Cemal Burak Aygün
+
+**Related Requirements:** 1.1.5.1, 1.3.15.1, 1.3.15.2
+
+**Pre-Conditions:**
+1. User is signed-in to the system.
+2. User is currently on a Memory Post page.
+
+| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | Click "Add Comment" button on comment section. | - | An error message (saying that comment cannot be empty) is displayed. | ? | ? |
+| 2 | Write a comment in "Comment" text input. | I miss the old days. You can see photos from old days of İstanbul here: https://in.pinterest.com/marisacm/istanbul-old-days | - | ? | ? |
+| 3 | Click "Add Comment" button on comment section. | - | Comment appears at the top of the comment section. Link "https://in.pinterest.com/marisacm/istanbul-old-days" is clickable. | ? | ? |
+
+**Post-Conditions:**
+1. Comment is saved to database.
+2. "Comment Count" information on Memory Post page is updated (increased by 1).
+
+***
+
+**Test ID:** 4
+
+**Title:** Search memory posts with tag
+
+**Designed by:** Serdar Ada
+
+**Related Requirements:** 1.1.7.1.2 , 1.3.17.2
+
+**Pre-Conditions:**
+1. User is signed-in to the system.
+2. User is currently on homepage.
+
+| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | Write a tag in "Search Bar" | #Üsküdar | - | ? | ? |
+| 2 | Click "Search" button on homepage header. | - | Search page will be displayed. Memory posts which have the specified tag will be shown at that page| ? | ? |
+
+
+
+**Post-Conditions:**
+
+***
+
+**Test ID:** 5
+
+**Title:** Search memory posts with keyword
+
+**Designed by:** Serdar Ada
+
+**Related Requirements:** 1.1.7.1.1 , 1.3.17.1
+
+**Pre-Conditions:**
+1. User is signed-in to the system.
+2. User is currently on homepage.
+
+| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | Write keywords in "Search Bar" | Maiden's Tower | - | ? | ? |
+| 2 | Click "Search" button on homepage header. | - | Search page will be displayed. Memory posts which contan the specified keywords at their `title` or `story` will be shown at that page| ? | ? |
+
+
+**Post-Conditions:**
+
+***
+
+**Test ID:** 6
+
+**Title:** Search users
+
+**Designed by:** Serdar Ada
+
+**Related Requirements:** 1.1.7.3 , 1.3.17.3
+
+**Pre-Conditions:**
+1. User is signed-in to the system.
+2. User is currently on homepage.
+
+| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | Write keywords in "Search Bar" | @muzafferyılmaz | - | ? | ? |
+| 2 | Click "Search" button on homepage header. | - | Search page will be displayed. User profile which contain the specified keywords at their `username` or `real name` will be shown at that page| ? | ? |
+
+**Post-Conditions:**
+-
+
+***
+
+**Test ID:** 7
+
+**Title:** Ban A User scenario (Successful)
+
+**Designed by:** Enes Koşar
+
+**Related Requirements:** 1.1.8.2.1
+
+**Pre-Conditions:**
+1. A user who has behaved inappropriately.
+
+| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | Click the username of the user to go to profile of the user. | - | The profile of the user must be displayed. | The profile of the user is displayed. | - |
+| 2 | Click the "Three-Dot" button to see the options. | - | The options list must be listed. | The options list is listed. | - |
+| 3 | Click the "Ban User" button. | - | A pop-up message must have been shown informing that the user is banned successfully. | A pop-up message has been shown. | The user has been banned successfully. |
+
+
+**Post-Conditions:**
+1. "isBanned" field of the user has been changed to TRUE in the database.
+2. After being banned, the user cannot log in the system.
+
+***
+
+**Test ID:** 8
+
+**Title:** Ban A User scenario (Fail)
+
+**Designed by:** Enes Koşar
+
+**Related Requirements:** 1.1.8.2.1, 1.1.3.3
+
+**Pre-Conditions:**
+1. A user who has behaved inappropriately.
+
+| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | Click the username of the user to go to profile of the user. | - | The profile of the user must be displayed. | An error message saying that the user is not found.  | Failed due to the fact that the user has deleted his/her own profile. |
+| 2 | Click the "Three-Dot" button to see the options. | - | The options list must be listed. | The options list is listed. | - |
+| 3 | Click the "Ban User" button. | - | A pop-up message must have been shown informing that the user is banned successfully. | An error message saying that there has been an error while accessing the database. | Failed due to the fact that the admin cannot access to the database at that moment. |
+
+
+**Post-Conditions:**
+1. No changes in the system due to some inconsistencies.
+
+***
+
+**Test ID:** 9
+
 **Title:** Delete a Comment
+
 **Designed By:** Dilruba Reyyan Kılıç
-**Related Requirements:** 1.1.5.2
+
+**Related Requirements:** 1.1.5.2 , 1.3.9.5
+
 **Pre-Conditions:**
 1. User is signed-in to the system.
 2. User is currently on a Memory Post page.
@@ -68,13 +218,18 @@
 
 **Post-Conditions:**
 1. Comment is removed from the Database.
+2. Memory Post's comment count is be decreased by 1.
 
 ***
 
-**Test ID:** #
+**Test ID:** 10
+
 **Title:** Edit Post (Successful)
+
 **Designed By:** Dilruba Reyyan Kılıç
+
 **Related Requirements:** 1.1.4.3.1
+
 **Pre-Conditions:**
 1. User is signed-in to the system.
 2. User is currently on a Memory Post.
@@ -91,10 +246,14 @@
 
 *** 
 
-**Test ID:** #
+**Test ID:** 11
+
 **Title:** Edit Post (Failed)
+
 **Designed By:** Dilruba Reyyan Kılıç
-**Related Requirements:** 1.1.4.3.1
+
+**Related Requirements:** 1.1.4.3.1 , 1.3.9.7
+
 **Pre-Conditions:**
 1. User is signed-in to the system.
 2. User is currently on a Memory Post.
@@ -111,11 +270,16 @@
 
 ***
 
-**Test ID:** #
+**Test ID:** 12
+
 **Title:** Sign-Up (Success)
+
 **Designed By:** Ferhat Melih Dal
+
 **Related Requirements:** 1.2.1
+
 **Scenario:** Guest wants to sign-up
+
 **Pre-Conditions:**
 1. This is a guest user.
 2. The user has not signed-up before.
@@ -133,12 +297,16 @@
 
 ***
 
-**Test ID:** #
+**Test ID:** 13
 
 **Title:** Sign-Up (FAIL)
+
 **Designed By:** Ferhat Melih Dal
+
 **Related Requirements:** 1.2.1
+
 **Scenario:** A member wants to sign-up
+
 **Pre-Conditions:**
 1. This is a guest user.
 2. The user has an account before, but still tries to sign-up 
@@ -157,11 +325,14 @@
 
 ***
 
-**Test ID:** #
+**Test ID:** 14
 
 **Title:** Sign-In
-**Designed By:** Name Surname
+
+**Designed By:** Ferhat Melih Dal
+
 **Related Requirements:** 1.1.1
+
 **Pre-Conditions:**
 1. User is registered.
 2. User has not sign-in yet
@@ -176,4 +347,3 @@
 1. User specific content is retrieved to homepage
 
 ***
-
