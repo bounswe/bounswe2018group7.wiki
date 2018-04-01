@@ -1,4 +1,5 @@
-**Test ID:** 1
+# Test Case 1
+**Test ID:** 1.1
 
 **Title:** Memory Post Creation
 
@@ -30,7 +31,7 @@
 
 ***
 
-**Test ID:** 2
+**Test ID:** 1.2
 
 **Title:** Memory Post Creation without Memory Title and Memory Time
 
@@ -59,9 +60,8 @@
 3. Memory Media is saved to database.
 4. Memory Post is saved to database.
 
-***
-
-**Test ID:** 3
+# Test Case 2
+**Test ID:** 2
 
 **Title:** Comment Creation
 
@@ -83,9 +83,9 @@
 1. Comment is saved to database.
 2. "Comment Count" information on Memory Post page is updated (increased by 1).
 
-***
+# Test Case 3
 
-**Test ID:** 4
+**Test ID:** 3.1
 
 **Title:** Search memory posts with tag
 
@@ -108,7 +108,7 @@
 
 ***
 
-**Test ID:** 5
+**Test ID:** 3.2
 
 **Title:** Search memory posts with keyword
 
@@ -130,7 +130,7 @@
 
 ***
 
-**Test ID:** 6
+**Test ID:** 3.3
 
 **Title:** Search users
 
@@ -148,11 +148,12 @@
 | 2 | Click "Search" button on homepage header. | - | Search page will be displayed. User profile which contain the specified keywords at their `username` or `real name` will be shown at that page| ? | ? |
 
 **Post-Conditions:**
+
 -
 
-***
+# Test Case 4
 
-**Test ID:** 7
+**Test ID:** 4.1
 
 **Title:** Ban A User scenario (Successful)
 
@@ -176,7 +177,7 @@
 
 ***
 
-**Test ID:** 8
+**Test ID:** 4.2
 
 **Title:** Ban A User scenario (Fail)
 
@@ -197,9 +198,9 @@
 **Post-Conditions:**
 1. No changes in the system due to some inconsistencies.
 
-***
+# Test Case 5
 
-**Test ID:** 9
+**Test ID:** 5
 
 **Title:** Delete a Comment
 
@@ -220,9 +221,9 @@
 1. Comment is removed from the Database.
 2. Memory Post's comment count is be decreased by 1.
 
-***
+# Test Case 6
 
-**Test ID:** 10
+**Test ID:** 6.1
 
 **Title:** Edit Post (Successful)
 
@@ -246,7 +247,7 @@
 
 *** 
 
-**Test ID:** 11
+**Test ID:** 6.2
 
 **Title:** Edit Post (Failed)
 
@@ -268,9 +269,9 @@
 **Post-Conditions:**
 1. Memory Post is not changed.
 
-***
+# Test Case 7
 
-**Test ID:** 12
+**Test ID:** 7.1
 
 **Title:** Sign-Up (Success)
 
@@ -297,7 +298,7 @@
 
 ***
 
-**Test ID:** 13
+**Test ID:** 7.2
 
 **Title:** Sign-Up (FAIL)
 
@@ -323,9 +324,9 @@
 **Post-Conditions:**
 1. An e-mail is sent to "melih.dal@boun.edu.tr", containing email address and reset password instructions
 
-***
+# Test Case 8
 
-**Test ID:** 14
+**Test ID:** 8
 
 **Title:** Sign-In
 
@@ -345,5 +346,3 @@
 
 **Post-Conditions:**
 1. User specific content is retrieved to homepage
-
-***
