@@ -177,7 +177,7 @@
 
 ***
 
-**Test ID:** 4.2
+**Test ID:** 4.2.1
 
 **Title:** Ban A User Scenario (Fail)
 
@@ -199,7 +199,7 @@
 
 ***
 
-**Test ID:** 4.2
+**Test ID:** 4.2.2
 
 **Title:** Ban A User Scenario (Fail)
 
