@@ -95,16 +95,6 @@
 **Actions:**
   * Clicks the `Like` button on a memory post.
 
-# #8 Ban a User
-
-**Actor:** Admin
-
-**Preconditions:** 
-  * The user is assigned as an Admin.
-
-**Actions:**
-  * Clicks on the User to be banned.
-  * Selects `Actions` button and selects `Ban this User`.
 
 <a href = "https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.xml#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1VTzNU7t7_1Pb5zM4Ww09bEMVJXlns9aC%26export%3Ddownload" ><img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/diagrams/like_a_post.png" border="0" width = "100%" height = "100%" align="left" /></a>
 
