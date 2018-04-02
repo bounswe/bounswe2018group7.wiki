@@ -155,7 +155,7 @@
 
 **Test ID:** 4.1
 
-**Title:** Ban A User scenario (Successful)
+**Title:** Ban A User Scenario (Successful)
 
 **Designed by:** Enes Koşar
 
@@ -166,9 +166,9 @@
 
 | STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Click the username of the user to go to profile of the user. | - | The profile of the user must be displayed. | The profile of the user is displayed. | - |
-| 2 | Click the "Three-Dot" button to see the options. | - | The options list must be listed. | The options list is listed. | - |
-| 3 | Click the "Ban User" button. | - | A pop-up message must have been shown informing that the user is banned successfully. | A pop-up message has been shown. | The user has been banned successfully. |
+| 1 | Click the username of the user to go to profile of the user. | - | The profile of the user must be displayed. | ? | ? |
+| 2 | Click the "Three-Dot" button to see the options. | - | The options list must be listed. | ? | ? |
+| 3 | Click the "Ban User" button. | - | A pop-up message must have been shown informing that the user is banned successfully. | ? | ? |
 
 
 **Post-Conditions:**
@@ -179,7 +179,7 @@
 
 **Test ID:** 4.2
 
-**Title:** Ban A User scenario (Fail)
+**Title:** Ban A User Scenario (Fail)
 
 **Designed by:** Enes Koşar
 
@@ -187,12 +187,35 @@
 
 **Pre-Conditions:**
 1. A user who has behaved inappropriately.
+2. The user has deleted his/her profile immediately.
 
 | STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Click the username of the user to go to profile of the user. | - | The profile of the user must be displayed. | An error message saying that the user is not found.  | Failed due to the fact that the user has deleted his/her own profile. |
-| 2 | Click the "Three-Dot" button to see the options. | - | The options list must be listed. | The options list is listed. | - |
-| 3 | Click the "Ban User" button. | - | A pop-up message must have been shown informing that the user is banned successfully. | An error message saying that there has been an error while accessing the database. | Failed due to the fact that the admin cannot access to the database at that moment. |
+| 1 | Click the username of the user to go to profile of the user. | - | An error message saying that the user is not found. | ? | ? |
+
+
+**Post-Conditions:**
+1. No changes in the system due to some inconsistencies.
+
+***
+
+**Test ID:** 4.2
+
+**Title:** Ban A User Scenario (Fail)
+
+**Designed by:** Enes Koşar
+
+**Related Requirements:** 1.1.8.2.1, 1.1.3.3
+
+**Pre-Conditions:**
+1. A user who has behaved inappropriately.
+2. The user database has been halted for an unknown reason.
+
+| STEPS | ACTIONS | INPUT DATA | EXPECTED OUTPUT | ACTUAL OUTPUT | RESULT |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | Click the username of the user to go to profile of the user. | - | The profile of the user must be displayed. | ?  | ? |
+| 2 | Click the "Three-Dot" button to see the options. | - | The options list must be listed. | ? | ? |
+| 3 | Click the "Ban User" button. | - | An error message saying that there has been an error while accessing the database.  | ? | ? |
 
 
 **Post-Conditions:**
