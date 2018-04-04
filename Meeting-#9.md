@@ -33,8 +33,9 @@
 | Cemal Burak Aygün | Creating new tweets (API) |  |
 | Serdar Ada | Searching for tweets (API) |  |
 | Enes Koşar | Retrieving all the tweets (API)  |  |
-| Ramazan Arslan | Creating new tweets (UI) |  |
+| ? | Creating new tweets (UI) |  |
 | ? | Searching for tweets (UI) |  |
 | ? | Displaying all the tweets (UI) |  |
+| Ramazan Arslan | Create basic Django project with initial configurations | April 4th (Wednesday) 23:59 |
 | Serdar Ada | Create an account on Twitter | April 4th (Wednesday) 23:59 |
 | Cemal Burak Aygün | Create Wiki page for Meeting #9 | April 4th (Wednesday) 23:59 |
