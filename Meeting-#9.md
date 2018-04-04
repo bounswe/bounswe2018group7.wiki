@@ -35,6 +35,6 @@
 | Enes Koşar | Retrieving all the tweets (API)  |  |
 | Ramazan Arslan | Creating new tweets (UI) |  |
 | ? | Searching for tweets (UI) |  |
-| ? | Retrieving all the tweets (UI) |  |
+| ? | Displaying all the tweets (UI) |  |
 | Serdar Ada | Create an account on Twitter | April 4th (Wednesday) 23:59 |
 | Cemal Burak Aygün | Create Wiki page for Meeting #9 | April 4th (Wednesday) 23:59 |
