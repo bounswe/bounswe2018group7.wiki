@@ -29,13 +29,13 @@
 
 | Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
 | :---:      | :---:       | :---:           |
-| Ferhat Melih Dal | Setup Amazon Web Service |  |
-| Cemal Burak Aygün | Creating new tweets (API) |  |
-| Serdar Ada | Searching for tweets (API) |  |
-| Enes Koşar | Retrieving all the tweets (API)  |  |
-| ? | Creating new tweets (UI) |  |
-| ? | Searching for tweets (UI) |  |
-| ? | Displaying all the tweets (UI) |  |
-| Ramazan Arslan | Create basic Django project with initial configurations | April 4th (Wednesday) 23:59 |
+| Ferhat Melih Dal | Setup Amazon Web Service | April 11th (Wednesday) 23:59 |
+| Cemal Burak Aygün | Creating new tweets (API) | April 11th (Wednesday) 23:59 |
+| Serdar Ada | Searching for tweets (API) | April 11th (Wednesday) 23:59 |
+| Enes Koşar | Retrieving all the tweets (API)  | April 11th (Wednesday) 23:59 |
+| ? | Creating new tweets (UI) | April 11th (Wednesday) 23:59 |
+| ? | Searching for tweets (UI) | April 11th (Wednesday) 23:59 |
+| ? | Displaying all the tweets (UI) | April 11th (Wednesday) 23:59 |
+| Ramazan Arslan | Create basic Django project with initial configurations | April 6th (Friday) 23:59 |
 | Serdar Ada | Create an account on Twitter | April 4th (Wednesday) 23:59 |
 | Cemal Burak Aygün | Create Wiki page for Meeting #9 | April 4th (Wednesday) 23:59 |
