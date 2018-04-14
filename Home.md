@@ -10,7 +10,7 @@
 Stay tuned!
 
 ## :desktop_computer: Practice Application
-* **[hiStory Platform on Twitter](https://github.com/bounswe/bounswe2018group7/wiki/Practice-Application)**
+* **[hiStory Platform on Twitter](https://github.com/bounswe/bounswe2018group7/wiki/Twitter-Practice-Application)**
 
 ## :desktop_computer: Project
   * See the **[Project Description](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/LivingHistoryProjectDescription.pdf)**.
