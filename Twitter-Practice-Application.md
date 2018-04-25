@@ -1,6 +1,6 @@
 In this `practice application`, we aimed to maintain a `hiStory` platform living on Twitter. People can write (mini) stories with a nickname (username) to be published on our Twitter account, [@hiStory_g7](https://twitter.com/history_g7).
 
-You can reach our application on [here](http://34.209.155.12:8000).
+You can reach our application on [here](http://ec2-34-209-155-12.us-west-2.compute.amazonaws.com:8000).
 
 ## What can People do on This Application?
 * See all the posts (tweets) published on @hiStory_g7.
