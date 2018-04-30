@@ -36,6 +36,6 @@
 | Cemal Burak Aygün | Creating new tweets (UI) | April 11th (Wednesday) 23:59 |
 | Ferhat Melih Dal | Searching for tweets (UI) | April 11th (Wednesday) 23:59 |
 | Dilruba Reyyan | Displaying all the tweets (UI) | April 11th (Wednesday) 23:59 |
-| Ramazan Arslan | Create basic Django project with initial configurations | April 6th (Friday) 23:59 |
+| Ramazan Arslan | Create basic Django project with initial configurations and Post Including Only Urls(API,UI) | April 6th (Friday) 23:59 |
 | Serdar Ada | Create an account on Twitter | April 4th (Wednesday) 23:59 |
 | Cemal Burak Aygün | Create Wiki page for Meeting #9 | April 4th (Wednesday) 23:59 |
