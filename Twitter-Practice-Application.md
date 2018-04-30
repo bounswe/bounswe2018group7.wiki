@@ -89,3 +89,22 @@ Body of the response will be a JSON in the form:
   ...
 }
 ```
+
+
+
+## :black_nib: Assignments
+
+| Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark:  |
+| :---:      | :---:       |
+| Ferhat Melih Dal | Setup Amazon Web Service | 
+| Ferhat Melih Dal | Searching for tweets (UI) | 
+| Cemal Burak Aygün | Creating new tweets (API) | 
+| Serdar Ada | Searching for tweets (API) |
+| Enes Koşar | Retrieving all the tweets (API)  |
+| Cemal Burak Aygün | Creating new tweets (UI) |
+| Dilruba Reyyan | Displaying all the tweets (UI) |
+| Ramazan Arslan | Create basic Django project with initial configurations |
+| Ramazan Arslan | Post Including Only Urls(API,UI) |
+| Neval Tüllük | Create Main Index Page (UI) |
+| Serdar Ada | Create an account on Twitter |
+| Cemal Burak Aygün | Create Wiki page for Meeting #9 | 
