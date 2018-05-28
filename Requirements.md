@@ -184,15 +184,15 @@
       * **1.3.10.2.5** Memory Locations should support `geolocation names`.
       
     * **1.3.10.3 Memory Time**
-      * **1.3.8.3.1** Memory Times should be selected from a calendar.
-      * **1.3.8.3.2** Memory Times should support basic temporal units.
-        * **1.3.8.3.2.1** Basic temporal units should support `month` format.
-        * **1.3.8.3.2.2** Basic temporal units should support `year` format.
-        * **1.3.8.3.2.3** Basic temporal units should support `decade` format.
-        * **1.3.8.3.2.4** Basic temporal units should support `day and month` format.
-        * **1.3.8.3.2.5** Basic temporal units should support `month and year` format.
-        * **1.3.8.3.2.6** Basic temporal units should support `day, month and year` format.
-      * **1.3.8.3.3** Memory Times should support time intervals between basic time units.
+      * **1.3.10.3.1** Memory Times should be selected from a calendar.
+      * **1.3.10.3.2** Memory Times should support basic temporal units.
+        * **1.10.8.3.2.1** Basic temporal units should support `month` format.
+        * **1.10.8.3.2.2** Basic temporal units should support `year` format.
+        * **1.10.8.3.2.3** Basic temporal units should support `decade` format.
+        * **1.10.8.3.2.4** Basic temporal units should support `day and month` format.
+        * **1.10.8.3.2.5** Basic temporal units should support `month and year` format.
+        * **1.10.8.3.2.6** Basic temporal units should support `day, month and year` format.
+      * **1.3.10.3.3** Memory Times should support time intervals between basic time units.
 
     * **1.3.10.4 Memory Story**
       * **1.3.10.4.1** Memory Stories shall contain plain text only.
