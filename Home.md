@@ -19,6 +19,7 @@ Stay tuned!
   * Take a look at the notes of **[Customer Meeting](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)**.
   * Find about the **[User Stories](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)** and see the related **[Mock-Ups](https://github.com/bounswe/bounswe2018group7/wiki/Mock-Ups)**
   * See the **[Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/Diagrams)**.
+  * [Milestone Report](https://github.com/bounswe/bounswe2018group7/docs/MilestoneReportG7.pdf)
 
 ## :memo: Workflow
   * View our **[Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)**.
