@@ -1,8 +1,6 @@
 Hello there.
 
-I'm Cemal Burak Aygün, a Computer Engineering student at [Boğaziçi University](https://boun.edu.tr) (7th semester).
-
-I was a software development intern at [HotelRunner](http://hotelrunner.com) between `June 2017` - `August 2017` and currently working there as a software developer (part-time).
+I'm Cemal Burak Aygün, a Computer Engineering student at [Boğaziçi University](https://boun.edu.tr) (8th semester).
 
 ### Programming Languages
 I have some experience with the following programming languages:
