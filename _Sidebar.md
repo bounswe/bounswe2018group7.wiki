@@ -4,11 +4,12 @@
 * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
 * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
 * [Cemal Burak Aygün](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
-* [Ferhat Melih Dal](https://github.com/bounswe/bounswe2018group7/wiki/Ferhat-Melih-Dal)
 * [Faik Emre Derin](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
 * [Dilruba Reyyan Kılıç](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç) (Communicator)
 * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
-* [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
+* [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2018group7/wiki)
+* [Bekir Burak Aslan](https://github.com/bounswe/bounswe2018group7/wiki)
+
 
 ## [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
 
