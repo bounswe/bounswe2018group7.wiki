@@ -3,11 +3,12 @@
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
   * [Ramazan Arslan](https://github.com/bounswe/bounswe2018group7/wiki/Ramazan-Arslan)
   * [Cemal Burak Aygün](https://github.com/bounswe/bounswe2018group7/wiki/Cemal-Burak-Aygün)
-  * [Ferhat Melih Dal](https://github.com/bounswe/bounswe2018group7/wiki/Ferhat-Melih-Dal)
   * [Faik Emre Derin](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
   * [Dilruba Reyyan Kılıç](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç) (Communicator)
   * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
-  * [Neval Tüllük](https://github.com/bounswe/bounswe2018group7/wiki/Neval-Tüllük)
+  * [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
+  * [Bekir Burak Aslan](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
+
 * ### Customers
   * [Suzan Üsküdarlı](https://github.com/uskudarli)
   * [Can Tunca](https://github.com/cantunca)
@@ -20,7 +21,7 @@
 
 | Meeting Type | Purpose / Message | Audience | Where | Delivery Frequency | Delivery Method |
 | :---:      | :---:       | :---:           | :---:  |  :---:           | :---:  |
-|Weekly Meeting	|Planning the tasks of the week	|All Team Members	|Lounge|	Once a week, Monday 3pm-4pm|	Face to Face|
+|Weekly Meeting	|Planning the tasks of the week	|All Team Members	|Lounge|	Once a week, Wednesday 6pm-7pm|	Face to Face|
 | General | Everything | All Team Members | Slack | Anytime | Mobile/PC |
 | Project | Issue creation and tracking | All Team Members |	GitHub |	Anytime |	Mobile/PC  |
 | Project |Overall progress of the project | All Team Members + Customers | GitHub | Several times in a week |Mobile/PC |
