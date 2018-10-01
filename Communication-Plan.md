@@ -11,7 +11,7 @@
 
 * ### Customers
   * [Suzan Üsküdarlı](https://github.com/uskudarli)
-  * [Can Tunca](https://github.com/cantunca)
+  * [Mert Tiftikçi](https://github.com/kerata)
 
 ## :speech_balloon: Communication Platforms
 | :black_small_square:GitHub | :black_small_square:Slack | :black_small_square:Piazza | :black_small_square:**Whatsapp** | :black_small_square:**Skype** | :black_small_square:**BM Lounge** |
