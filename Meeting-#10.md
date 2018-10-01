@@ -1,7 +1,7 @@
 ## :book: Details
 
 | Location | Date | Time |
-| ---     a | ---       | ---           |
+| ---      | ---       | ---           |
 | BM - B5 | september 25th 2018 | 15:00 - 15:45 |
 
 ## :calendar: Agenda
@@ -11,8 +11,6 @@
 - [x] Select new Weekly Meeting date.
 
 ## :busts_in_silhouette: Contribution
-
-<img src="https://github.com/bounswe/bounswe2018group7/blob/master/docs/meeting/meeting_7.jpeg" alt="Meeting #1 Photo" border="0" width = "50%" align="right">
 
  #### Attended: :thumbsup:
   * [Serdar Ada](https://github.com/bounswe/bounswe2018group7/wiki/Serdar-Ada)
