@@ -32,7 +32,8 @@
 ## :black_nib: Assignments
 
 | Assignee  :busts_in_silhouette: | Assignment :heavy_check_mark: | Deadline   :skull: |
-| Everyone | Fill in the Doodle | October 2nd (Tuesday) 00:00 |
 | :---:      | :---:       | :---:           |
-| Dilruba Reyyan Kılıç | Fill Meeting #10 Notes & Update Site| October 2nd (Tuesday) 00:00 |
-| Bekir Burak Aslan & Muhammed Fatih Balın | Create Personal Wiki Pages | October 2nd (Tuesday) 00:00 |
+| **All Members** | Fill in the Doodle | October 2nd (Tuesday) 00:00 |
+|   :zap:    |    :zap:  |    :zap:     |
+| Dilruba Reyyan Kılıç | Fill Meeting 10 Notes + Update Site | October 2nd (Tuesday) 00:00 |
+| Bekir Burak Aslan + Muhammed Fatih Balın | Create Personal Wiki Pages | October 2nd (Tuesday) 00:00 |
