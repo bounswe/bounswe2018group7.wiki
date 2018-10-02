@@ -7,7 +7,7 @@
 * [Faik Emre Derin](https://github.com/bounswe/bounswe2018group7/wiki/Faik-Emre-Derin)
 * [Dilruba Reyyan Kılıç](https://github.com/bounswe/bounswe2018group7/wiki/Dilruba-Reyyan-Kılıç) (Communicator)
 * [Enes Koşar](https://github.com/bounswe/bounswe2018group7/wiki/Enes-Koşar)
-* [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2018group7/wiki)
+* [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2018group7/wiki/Muhammed-Fatih-Bal%C4%B1n)
 * [Bekir Burak Aslan](https://github.com/bounswe/bounswe2018group7/wiki)
 
 
