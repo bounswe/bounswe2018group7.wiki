@@ -28,6 +28,8 @@
 * [Test Cases](https://github.com/bounswe/bounswe2018group7/wiki/Test-Cases)
 * [Twitter API](https://github.com/bounswe/bounswe2018group7/wiki/Twitter-Practice-Application)
 * [Milestone Report](https://github.com/bounswe/bounswe2018group7/blob/master/docs/MilestoneReportG7.pdf)
+***
+* [API Endpoints](../API-Endpoints)
  
 ## [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (09.02.18)
