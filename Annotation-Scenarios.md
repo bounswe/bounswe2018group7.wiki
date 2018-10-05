@@ -23,4 +23,6 @@ He selects the section of the image. He then annotates.
 > In our region, this dish is called "içli köfte". In this meal "içli köfte" is like liquefied "Analı kızlı"
 he says.  
 
-##### Eid example (Fatih)??
+##### Nice little information
+
+~[](https://pbs.twimg.com/media/Dfvle2CWkAAw-Td.jpg:large)
