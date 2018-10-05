@@ -1,13 +1,16 @@
 ## Annotation Scenarios
 
-##### Adding the Missing Information
+#### Adding the Missing Information
 
 ***
 
-##### Information Correction
+#### Information Correction
+
 Turgut Aras is a retired bank clerk. He was born in 1964 in Fatih, İstanbul. Turgut has been living in Istanbul since he was born. He has witnessed the change of life sytle in Istanbul from his childhood days to today. So, he has lots of memories about this city, especially about Fatih.
 
 One day, Turgut comes accross hiStory application on the web. After he reads memories of other people on the platform, he decides to share his own memories. After he sign-ups to the system, he creates a Memory Post in which he writes about the general life style in Istanbul during 1980s. He shares some photos he has taken throughout his life of these old days and writes his memories related to the items and events depicted in those photos.
+
+<img align="right" width="300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG_uSAbV7uJxziy5XG69n4_YhloZsAvpwY-lBUQ7SyvXEiOAEb">
 
 Turgut shares a photo in which a trolleybus is seen and he writes those sentences:
 > Back in these days, trolleybuses were very common in Istanbul. I was used to going to the school with trolleybuses when I was a student. I remember that these vehicles often stopped working because of power cuts. They were present on the roads of Istanbul until 1990.
@@ -16,14 +19,16 @@ Hüseyin Yılmaz, another member of hiStory, sees the Memory Post Turgut has pub
 
 ***
 
-##### Information Diversity
+#### Information Diversity
+
 This is Fatma Arslan, Fatma makes very good food. He does not want the local dishes to be forgotten. Hence, he is searching for a platform where he can share his meals with people. When he sees the hiStory application, he thinks he will provide the need for this application.
 
 Fatma, who opens the History application, first takes a picture of the meal she has made and adds it to the system.
 
-![](http://i.milliyet.com.tr/YeniAnaResim/2016/03/23/fft99_mf6774670.Jpeg) 
-
 After that, 
+
+<img align="right" width="300" src="http://i.milliyet.com.tr/YeniAnaResim/2016/03/23/fft99_mf6774670.Jpeg">
+
 > In this region, this meal is called Analı Kızlı. Every holiday is made in this meal and is served to the guests. This meal is very popular around Malatya.
 
 he writes a statement.
@@ -33,8 +38,8 @@ He selects the section of the image. He then annotates.
 > In our region, this dish is called "içli köfte". In this meal "içli köfte" is like liquefied "Analı kızlı"
 he says.  
 
-##### Adding to the memories
-![](https://pbs.twimg.com/media/Dfvle2CWkAAw-Td.jpg:large)
+#### Adding to the Memories
+<img align="left" width="300" src="https://pbs.twimg.com/media/Dfvle2CWkAAw-Td.jpg">
 
 The person with the black dress is Alice. She lives in Canada and celebrates the Eid with Canadian Muslims every year. However there is one very special year for her, the year 2005. On that year, there was a very big Eid celebration where so many people gathered together. This sight made her very happy and filled her with joy. That's why she decides to post this picture along with her memory.
 
