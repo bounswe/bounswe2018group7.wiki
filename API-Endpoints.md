@@ -36,7 +36,6 @@ Response Body on Success:
   'username': <a String of username>,
   'email': <a String of valid email address>,
   'full_name': <a String of full name
-  'auth_token': <a String of authentication token>
 }
 ```
 #### Sign-In
