@@ -25,4 +25,4 @@ he says.
 
 ##### Nice little information
 
-~[](https://pbs.twimg.com/media/Dfvle2CWkAAw-Td.jpg:large)
+![](https://pbs.twimg.com/media/Dfvle2CWkAAw-Td.jpg:large)
