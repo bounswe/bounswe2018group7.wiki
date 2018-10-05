@@ -2,7 +2,17 @@
 
 ##### Adding the Missing Information
 
-##### Correction
+***
+
+##### Information Correction
+Turgut Aras is a retired bank clerk. He was born in 1964 in Fatih, İstanbul. Turgut has been living in Istanbul since he was born. He has witnessed the change of life sytle in Istanbul from his childhood days to today. So, he has lots of memories about this city, especially about Fatih.
+
+One day, Turgut comes accross hiStory application on the web. After he reads memories of other people on the platform, he decides to share his own memories. After he sign-ups to the system, he creates a Memory Post in which he writes about the general life style in Istanbul during 1980s. He shares some photos he has taken throughout his life of these old days and writes his memories related to the items and events depicted in those photos.
+
+Turgut shares a photo in which a trolleybus is seen and he writes those sentences:
+> Back in these days, trolleybuses were very common in Istanbul. I was used to going to the school with trolleybuses when I was a student. I remember that these vehicles often stopped working because of power cuts. They were present on the roads of Istanbul until 1990.
+
+Hüseyin Yılmaz, another member of hiStory, sees the Memory Post Turgut has published. Hüseyin is also retired. He worked at IETT for long years. He started his worklife at IETT as a trolleybus driver. While reading about the memories of Turgut, Hüseyin realizes that some information Turgut provided about trolleybuses is wrong. Then, he attaches an annotation to the trolleybus seen in the photo and states that trolleybuses were taken off the roads in Istanbul at 1984.
 
 ***
 
