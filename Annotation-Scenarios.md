@@ -38,7 +38,10 @@ He selects the section of the image. He then annotates.
 > In our region, this dish is called "içli köfte". In this meal "içli köfte" is like liquefied "Analı kızlı"
 he says.  
 
+***
+
 #### Adding to the Memories
+
 <img align="left" width="300" src="https://pbs.twimg.com/media/Dfvle2CWkAAw-Td.jpg">
 
 The person with the black dress is Alice. She lives in Canada and celebrates the Eid with Canadian Muslims every year. However there is one very special year for her, the year 2005. On that year, there was a very big Eid celebration where so many people gathered together. This sight made her very happy and filled her with joy. That's why she decides to post this picture along with her memory.
