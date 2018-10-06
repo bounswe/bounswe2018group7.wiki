@@ -28,7 +28,7 @@ Request Parameters:
   'email': <a String of valid email address>,
   'password': <a String of password>,
   'password_confirmation': <a String of password_confirmation>,
-  'full_name': <a String of full name
+  'full_name': <a String of full name>
 }
 
 Response Body on Success:
