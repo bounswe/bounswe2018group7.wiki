@@ -21,7 +21,7 @@ Hüseyin Yılmaz, another member of hiStory, sees the Memory Post Turgut has pub
 
 #### Information Diversity
 
-This is Fatma Arslan, Fatma makes very good food. He does not want the local dishes to be forgotten. Hence, he is searching for a platform where he can share his meals with people. When he sees the hiStory application, he thinks he will provide the need for this application.
+This is Fatma Arslan, Fatma makes very good food. She does not want the local dishes to be forgotten. Hence, She is searching for a platform where She can share his meals with people. When she finds the hiStory application, She thought that this application would be the solution for sharing meals.
 
 Fatma, who opens the History application, first takes a picture of the meal she has made and adds it to the system.
 
