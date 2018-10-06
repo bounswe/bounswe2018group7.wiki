@@ -27,7 +27,7 @@ Request Parameters:
   'username': <a String of username>,
   'email': <a String of valid email address>,
   'password': <a String of password>,
-  'password_confirmation': <a String of password_confirmation>,
+  'password_confirmation': <a String of password confirmation>,
   'full_name': <a String of full name>
 }
 
@@ -35,7 +35,7 @@ Response Body on Success:
 {
   'username': <a String of username>,
   'email': <a String of valid email address>,
-  'full_name': <a String of full name
+  'full_name': <a String of full name>
 }
 ```
 #### Sign-In
