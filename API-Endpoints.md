@@ -55,7 +55,9 @@ Response Body on Success:
 {
   'username': <a String of username>,
   'email': <a String of valid email address>,
-  'full_name': <a String of full name
+  'full_name': <a String of full name>,
+  'admin': <a Boolean which indicates whether the user has admin priviliges or not>,
+  'banned': <a Boolean which indicates whether the user has been banned from the system or not>,
   'auth_token': <a String of authentication token>
 }
 ```
