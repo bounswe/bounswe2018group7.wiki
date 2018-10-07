@@ -20,7 +20,7 @@ For an unsuccessful request, it is a `JSON` which contains a single key named `e
 ### AUTHENTICATION
 #### Sign-Up
 ```
-POST /api/v1/signup
+POST /api/v1/signup/
 
 Request Parameters:
 {
@@ -40,7 +40,7 @@ Response Body on Success:
 ```
 #### Sign-In
 ```
-POST /api/v1/signin
+POST /api/v1/signin/
 
 Request Parameters:
 {
