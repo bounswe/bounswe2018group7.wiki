@@ -22,9 +22,9 @@
 ## :speech_balloon: Discussions & Outcomes
 
 * Determined the teams as:
-  * Backend: Enes Koşar - Cemal Burak Aygün - Fatih Balın
-  * Frontend: Ramazan Arslan - Bekir Burak Aslan
-  * Android: Dilruba Kılıç - Serdar Ada - Faik Emre Derin
+  * **Backend:** Enes Koşar - Cemal Burak Aygün - Fatih Balın
+  * **Frontend:** Ramazan Arslan - Bekir Burak Aslan
+  * **Android:** Dilruba Kılıç - Serdar Ada - Faik Emre Derin
 * Created the first milestone of the semester as, 
   * Initializing the project
   * Creating the features:
