@@ -20,6 +20,7 @@
 * [User Scenarios (Mock-ups)](https://github.com/bounswe/bounswe2018group7/wiki/Mock-Ups)
   * [Web Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Web-Scenarios)
   * [Android Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Android-Scenarios)
+  * [Annotation Scenarios](https://github.com/bounswe/bounswe2018group7/wiki/Annotation-Scenarios)
 * [Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/Diagrams)
   * [Class Diagram](https://github.com/bounswe/bounswe2018group7/wiki/Class-Diagram)
   * [Use Cases](https://github.com/bounswe/bounswe2018group7/wiki/Use-Cases)
@@ -45,8 +46,8 @@
 * [Meeting #8](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%238) (30.03.18)
 * [Meeting #9](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%239) (04.04.18)
 --------
-* #### [Meeting 10](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%2310) (25.09.18)
-* #### [Meeting 11](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%2311) (02.10.18)
+* [Meeting 10](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%2310) (25.09.18)
+* [Meeting 11](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%2311) (02.10.18)
 
 
 ***
