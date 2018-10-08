@@ -1,10 +1,23 @@
-## Annotation Scenarios
+# Annotation Scenarios
 
-#### Adding the Missing Information
+### Adding the Missing Information
+
+Akif loves to travel and he always takes photos and notes about the places he went. He wanted to share some information about a iron & steel factory he visited in Sivas but he could not remember the name of the first operators name. So he writes a memory post about the factory and he leaves a question indicating that he could'nt remember nor found the first managers name.
+
+<img align="right" width="300" src="https://static.panoramio.com.storage.googleapis.com/photos/large/25691099.jpg">
+
+> The  iron factory ERMADEN started to work at 1938. (Couldn't remember the first managers name?) There is a huge train station passing near the factory so that the materaials can be transferred.
+
+After that, 
+Ali, who lives in Sivas/Divriği founds this memory post which is pinned to the location near he lives. It attracts his interest so he clicks and sees the information that Akif is missing. Ofcourse Ali knows the answers so he adds an annotation to Akif's question.
+
+> It is first operated by ETIBANK.
+
+So the missing information is added.
 
 ***
 
-#### Information Correction
+### Information Correction
 
 Turgut Aras is a retired bank clerk. He was born in 1964 in Fatih, İstanbul. Turgut has been living in Istanbul since he was born. He has witnessed the change of life sytle in Istanbul from his childhood days to today. So, he has lots of memories about this city, especially about Fatih.
 
@@ -19,7 +32,7 @@ Hüseyin Yılmaz, another member of hiStory, sees the Memory Post Turgut has pub
 
 ***
 
-#### Information Diversity
+### Information Diversity
 
 This is Fatma Arslan, Fatma makes very good food. She does not want the local dishes to be forgotten. Hence, She is searching for a platform where She can share his meals with people. When she finds the hiStory application, She thought that this application would be the solution for sharing meals.
 
@@ -40,7 +53,7 @@ he says.
 
 ***
 
-#### Adding to the Memories
+### Adding to the Memories
 
 <img align="left" width="300" src="https://pbs.twimg.com/media/Dfvle2CWkAAw-Td.jpg">
 
