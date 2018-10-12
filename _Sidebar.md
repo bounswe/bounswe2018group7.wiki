@@ -48,6 +48,8 @@
 --------
 * [Meeting 10](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%2310) (25.09.18)
 * [Meeting 11](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%2311) (02.10.18)
+* [Meeting 12](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%2312) (09.10.18)
+  * [Meeting 12.1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%2312.1) (11.10.18)
 
 
 ***
