@@ -15,6 +15,7 @@
   * **Memory-Story:** A plain text which contains some information and/or experience about a _memory_.
   * **Memory-Time:** The time during which a _memory_ took place or to which a _memory_ are related. It can consists of any combinations of `point`s and `interval`s (`day`, `month`, `year`, `decade`, etc.). A _memory_ can have multiple times.
   * **Memory-Title:** A plain text which contains a brief description about a _memory_.
+  * **Memory-Tag:** An alphanumeric keyword that categorizes a _memory-post_.
 * **Memory-Map:** A map which displays the _memory-locations_ in a _memory-post_.
 * **Memory-Post:** A post that contains the _memory-items_ of some _memories_, a _memory-map_, a _comment section_ and _tags_. Only reqiured part is the _memory-title_.
 * **Password:** A secret word of at least 8 characters a member has to provide for signing in.
@@ -23,7 +24,6 @@
 * **Signing Up:** Creating a unique _account_ on the _system_ for sign-in.
 * **Search Bar:** A text input which allows _users_ to search for _memory-posts_ or _accounts_ in the _system_.
 * **System:** The application on which people can create, view, search, comment, like, dislike and annotate _memory-posts_.
-* **Tag:** An alphanumeric keyword that categorizes a _memory-post_.
 * **Username:** A sequence of at least 2, at most 32 alphanumeric characters that uniquely identifies an _account_ of the _system_.
 * **Visitor:** A human being or a computer bot/program that visits the _system_ (is online on the _system_).
   * **Guest:** A _visitor_ who is not signed-in to the _system_.
