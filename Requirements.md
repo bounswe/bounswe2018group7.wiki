@@ -82,7 +82,7 @@
     * Memory-Story
     * Memory-Time
     * Memory-Location
-    * Tags
+    * Memory-Tag
   * **1.1.6.2** Users shall be able to search for annotations via search bar.
   * **1.1.6.3** Users shall be able to search for memory-posts on main-map.
   * **1.1.6.4** Users shall be able to search for any combinations of the following items of accounts via search bar:
