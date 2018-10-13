@@ -47,12 +47,12 @@
     * All account information except password
     * Created memory-posts
     * Liked memory-posts
-  * **1.1.2.3** Users shall be able to update their account on their profile.
-    * **1.1.2.3.1** Users shall be able to update their username on their profile.
-    * **1.1.2.3.2** Users shall be able to update their real name on their profile.
-    * **1.1.2.3.3** Users shall be able to update their profile picture on their profile.
-    * **1.1.2.3.4** Users shall be able to update their email address on their profile.
-    * **1.1.2.3.5** Users shall be able to update their password on their profile.
+  * **1.1.2.3** Users shall be able to update the followings on their profile.
+    * Username
+    * Real name
+    * Profile picture
+    * E-mail address
+    * Password
   * **1.1.2.4** Users shall be able to delete their account on their profile.
 
 * **1.1.3 Memory-Post**
