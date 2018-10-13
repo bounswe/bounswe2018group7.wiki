@@ -44,8 +44,7 @@ POST /api/v1/signin/
 
 Request Parameters:
 {
-  'username': <a String of username>,
-  'email': <a String of valid email address>,
+  'name': <a String of username or a String of valid email address> ,
   'password': <a String of password>
 }
 
