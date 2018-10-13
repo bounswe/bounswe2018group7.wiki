@@ -51,7 +51,7 @@
     * Username
     * Real name
     * Profile picture
-    * E-mail address
+    * Email address
     * Password
   * **1.1.2.4** Users shall be able to delete their account on their profile.
 
