@@ -58,13 +58,7 @@
 * **1.1.3 Memory-Post**
   * **1.1.3.1** Users shall be able to view any memory-posts.
   * **1.1.3.2** Users shall be able to create memory-posts.
-  * **1.1.3.3** Users shall be able to update the following items of their memory-posts:
-    * Memory-Title
-    * Memory-Location
-    * Memory-Time
-    * Memory-Story
-    * Memory-Media
-    * Tags
+  * **1.1.3.3** Users shall be able to update any one of the memory items of their memory-posts.
   * **1.1.3.4** Users shall be able to delete their memory-posts.
   * **1.1.3.5** Users shall be able to like or dislike any memory-posts.
 
