@@ -17,7 +17,7 @@
   * **Memory-Title:** A plain text which contains a brief description about a _memory_.
   * **Memory-Tag:** An alphanumeric keyword that categorizes a _memory-post_.
 * **Memory-Map:** A map which displays the _memory-locations_ in a _memory-post_.
-* **Memory-Post:** A post that contains the _memory-items_ of some _memories_, a _memory-map_, a _comment section_ and _tags_. Only reqiured part is the _memory-title_.
+* **Memory-Post:** A post that contains the _memory-items_ of some _memories_, a _memory-map_ and a _comment section_. Only required part is the _memory-title_.
 * **Password:** A secret word of at least 8 characters a member has to provide for signing in.
 * **Profile:** A member specific page which contains _account_ information of a _member_ as well as the _memory-posts_ the member has created or liked.
 * **Recommendation:** Displaying some _memory-posts_, to a _user_ on _homepage_, based on the tags the user has created.
