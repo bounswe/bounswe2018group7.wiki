@@ -48,8 +48,6 @@ Request Parameters:
   'password': <a String of password>
 }
 
-NOTE: Either `username` or `email` should be provided. If both are present, `email` will be discarded.
-
 Response Body on Success:
 {
   'username': <a String of username>,
