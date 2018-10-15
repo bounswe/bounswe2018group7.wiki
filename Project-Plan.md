@@ -4,7 +4,7 @@
 
 ## Implementation Milestones:
   * [Milestone 1 - Validation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-1)
-  * [Milestone 2 - Initialization of the projects and Implementation of Authorization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-2)
+  * [Milestone 2 - Authorization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-2)
   * [Milestone 3 - Implementation of Memory Post & Tag](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-3)
   * [Milestone 4 - Implementation of Comment & Like & Dislike & Homepage & Profile & Map & Recommendatiton](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-4)
   * [Milestone 5 - Implementation of Annotation & Search](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-5)
@@ -20,6 +20,17 @@
     * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
     * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
   
+#### Implementation Milestone 2
+  * **Deadline:** 23.10.2018
+  * **Authorization:**
+    * Initialize android-web and back-end projects
+    * Implement register
+    * Implement login
+
+  * **Deliverables:**
+    * [Register](https://github.com/bounswe/bounswe2018group7)
+    * [Login](https://github.com/bounswe/bounswe2018group7)
+
 
 ## Design Milestones:
   * [Milestone 1 - Initialization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#design-milestone-1)
