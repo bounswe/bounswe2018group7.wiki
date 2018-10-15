@@ -2,15 +2,21 @@
 
 <a href = "https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter="><img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/project_plan_ss.jpg" alt="banner" border="0" width = "100%" height = "100%"/></a>
 
-## Milestones:
-  * [Milestone 1 - Initialization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-1)
-  * [Milestone 2 - Analysis](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-2)
-  * [Milestone 3 - Planning](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-3)
-  * [Milestone 4 - Design](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-4)
-  * [Milestone 5 - Implementation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-5)
-  * [Milestone 6 - Testing](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-6)
+## Implementation Milestones:
+  * [Milestone 1 - Validation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-1)
+  * [Milestone 2 - Initialization of the projects and Implementation of Authorization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-2)
+  * [Milestone 3 - Implementation of Memory Post & Tag](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-3)
+  * [Milestone 4 - Implementation of Comment & Like & Dislike & Homepage & Profile & Map & Recommendatiton](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-4)
+  * [Milestone 5 - Implementation of Annotation & Search](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-5)
   
-#### Milestone 1
+
+## Design Milestones:
+  * [Milestone 1 - Initialization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#design-milestone-1)
+  * [Milestone 2 - Analysis](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#design-milestone-2)
+  * [Milestone 3 - Planning](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#design-milestone-3)
+  * [Milestone 4 - Design](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#design-milestone-4)
+   
+#### Design Milestone 1
   * **Deadline:** 11.02.2018
   * **Initialization:**
     * Meet up and get to know each other. Find a team name.
@@ -24,7 +30,7 @@
     * [Personal Wiki Pages](https://github.com/bounswe/bounswe2018group7/wiki/Team)
     * [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
   
-#### Milestone 2
+#### Design Milestone 2
   * **Deadline:** 05.03.2018
   * **Analysis:**
     * Examine the project description and elicitate Requirements.
@@ -35,7 +41,7 @@
     * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
     * [Customer Meeting 1](https://github.com/bounswe/bounswe2018group7/wiki/Customer-Meeting-%231)
 
-  #### Milestone 3
+  #### Design Milestone 3
   * **Deadline:** 11.03.2018
   * **Planning:**
     * Define a Communication Plan in order to introduce the contributors and indicate the outlines of the team plan.
@@ -45,7 +51,7 @@
     * [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
     * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
 
-  #### Milestone 4
+  #### Design Milestone 4
   * **Deadline:** 23.03.2018
   * **Design:**
     * Creating Personas, User Stories and Acceptance Criteria.
@@ -60,25 +66,3 @@
     * [Class Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
     * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
     * [Activity Diagrams](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
-
-  #### Milestone 5
-  * **Deadline:** 22.12.2018
-  * **Implementation:**
-    * Create the Code Design of database and API.
-    * The full-stack (back-end front-end) code implementation.
-    * Review the implemented code.
-
-  * **Deliverables:**
-    * [Code Design](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
-    * [Web Service](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
-    * [Android Application](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
-
-  #### Milestone 6
-  * **Deadline:** 05.01.2019
-  * **Testing:**
-    * Testing the implemented code.
-    * Getting experiences and feedbacks from the customers.
-
-  * **Deliverables:**
-    * [Unit Tests](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
-    * [Customer Reviews](https://github.com/bounswe/bounswe2018group7/wiki/In-Progress)
