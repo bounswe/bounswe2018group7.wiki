@@ -5,9 +5,9 @@
 ## Implementation Milestones:
   * [Milestone 1 - Validation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-1)
   * [Milestone 2 - Authorization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-2)
-  * [Milestone 3 - Implementation of Memory Post & Tag](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-3)
-  * [Milestone 4 - Implementation of Comment & Like & Dislike & Homepage & Profile & Map & Recommendatiton](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-4)
-  * [Milestone 5 - Implementation of Annotation & Search](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-5)
+  * [Milestone 3 - Memory Post](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-3)
+  * [Milestone 4 - Comment , Homepage and Map](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-4)
+  * [Milestone 5 - Annotation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-5)
   
 #### Implementation Milestone 1
   * **Deadline:** 16.10.2018
@@ -23,13 +23,52 @@
 #### Implementation Milestone 2
   * **Deadline:** 23.10.2018
   * **Authorization:**
-    * Initialize android-web and back-end projects
+    * Initialize android , web and back-end projects
     * Implement register
     * Implement login
 
   * **Deliverables:**
     * [Register](https://github.com/bounswe/bounswe2018group7)
     * [Login](https://github.com/bounswe/bounswe2018group7)
+
+#### Implementation Milestone 3
+  * **Deadline:** 13.11.2018
+  * **Memory Post:**
+    * Create and view memory post
+    * Create tag
+
+  * **Deliverables:**
+    * [Memory Post](https://github.com/bounswe/bounswe2018group7)
+    * [Tag](https://github.com/bounswe/bounswe2018group7)
+
+#### Implementation Milestone 4
+  * **Deadline:** 04.12.2018
+  * **Comment & Like/Dislike & Homepage & Profile & Map & Recommendation:**
+    * Create and view comments
+    * Like/dislike a memory post
+    * Homepage design
+    * Profile page
+    * Map
+    * Recommendation
+
+  * **Deliverables:**
+    * [Comments](https://github.com/bounswe/bounswe2018group7)
+    * [Like/Dislikes](https://github.com/bounswe/bounswe2018group7)
+    * [Homepage](https://github.com/bounswe/bounswe2018group7)
+    * [Profile Page](https://github.com/bounswe/bounswe2018group7)
+    * [Map](https://github.com/bounswe/bounswe2018group7)
+
+#### Implementation Milestone 5
+  * **Deadline:** 18.12.2018
+  * **Annotation:**
+    * Create and view annotations
+    * Search
+
+  * **Deliverables:**
+    * [Annotations](https://github.com/bounswe/bounswe2018group7)
+    * [Search](https://github.com/bounswe/bounswe2018group7)
+
+
 
 
 ## Design Milestones:
