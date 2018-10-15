@@ -3,11 +3,22 @@
 <a href = "https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter="><img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/project_plan_ss.jpg" alt="banner" border="0" width = "100%" height = "100%"/></a>
 
 ## Implementation Milestones:
-  * [Milestone 1 - Validation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-1)
+  * [Milestone 1 - Validation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-1)
   * [Milestone 2 - Initialization of the projects and Implementation of Authorization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-2)
   * [Milestone 3 - Implementation of Memory Post & Tag](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-3)
   * [Milestone 4 - Implementation of Comment & Like & Dislike & Homepage & Profile & Map & Recommendatiton](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-4)
   * [Milestone 5 - Implementation of Annotation & Search](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#milestone-5)
+  
+#### Implementation Milestone 1
+  * **Deadline:** 16.10.2018
+  * **Validation:**
+    * Re-analyze requirements
+    * Re-analyze project plan
+    * Talk to customer and validate them
+
+  * **Deliverables:**
+    * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
+    * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
   
 
 ## Design Milestones:
