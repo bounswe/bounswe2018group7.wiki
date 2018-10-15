@@ -23,50 +23,51 @@
 #### Implementation Milestone 2
   * **Deadline:** 23.10.2018
   * **Authorization:**
-    * Initialize android , web and back-end projects
+    * Initialize Android, Backend and Frontend (web) projects
     * Implement register
     * Implement login
 
   * **Deliverables:**
-    * [Register](https://github.com/bounswe/bounswe2018group7)
-    * [Login](https://github.com/bounswe/bounswe2018group7)
+    * [Full Register Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Full Login Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Logout Functionality](https://github.com/bounswe/bounswe2018group7)
 
 #### Implementation Milestone 3
   * **Deadline:** 13.11.2018
   * **Memory Post:**
-    * Create and view memory post
-    * Create tag
+    * Create, view, update and delete memory-post
+    * Create, view and delete tag
 
   * **Deliverables:**
-    * [Memory Post](https://github.com/bounswe/bounswe2018group7)
-    * [Tag](https://github.com/bounswe/bounswe2018group7)
+    * [Memory Post Functionalities (except memory-map)](https://github.com/bounswe/bounswe2018group7)
+    * [Full Tag Functionalities](https://github.com/bounswe/bounswe2018group7)
 
 #### Implementation Milestone 4
   * **Deadline:** 04.12.2018
   * **Comment & Like/Dislike & Homepage & Profile & Map & Recommendation:**
-    * Create and view comments
-    * Like/dislike a memory post
-    * Homepage design
-    * Profile page
-    * Map
-    * Recommendation
+    * Create, view and delete comments
+    * Like/dislike a memory-post
+    * Implement Homepage
+    * Implement profile paga
+    * Implement main-map and memory-map
+    * Implement Recommendation system
 
   * **Deliverables:**
-    * [Comments](https://github.com/bounswe/bounswe2018group7)
-    * [Like/Dislikes](https://github.com/bounswe/bounswe2018group7)
-    * [Homepage](https://github.com/bounswe/bounswe2018group7)
-    * [Profile Page](https://github.com/bounswe/bounswe2018group7)
-    * [Map](https://github.com/bounswe/bounswe2018group7)
+    * [Full Comment Functionalities](https://github.com/bounswe/bounswe2018group7)
+    * [Full Like/Dislike Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Fully Functional Homepage](https://github.com/bounswe/bounswe2018group7)
+    * [Fully Functional Profile Page](https://github.com/bounswe/bounswe2018group7)
+    * [Fully Functional Main-Map & Memory-Map](https://github.com/bounswe/bounswe2018group7)
 
 #### Implementation Milestone 5
   * **Deadline:** 18.12.2018
   * **Annotation:**
-    * Create and view annotations
-    * Search
+    * Create, view and update annotations
+    * Implement Search System
 
   * **Deliverables:**
-    * [Annotations](https://github.com/bounswe/bounswe2018group7)
-    * [Search](https://github.com/bounswe/bounswe2018group7)
+    * [Fully Functional Annotations](https://github.com/bounswe/bounswe2018group7)
+    * [Fully Functional Search System](https://github.com/bounswe/bounswe2018group7)
 
 
 
