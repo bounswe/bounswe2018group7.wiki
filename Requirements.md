@@ -112,7 +112,7 @@
    * **1.3.3.2** Guests shall be able to view all parts of a memory-post.
 
 * **1.3.4 Annotation**
-  * **1.3.4.1** Guests shall be able to view all the annotations of a memory-post..
+  * **1.3.4.1** Guests shall be able to view all the annotations of a memory-post.
 
 ### 1.4 System Requirements
   * **1.4.1 Sign-Up**
