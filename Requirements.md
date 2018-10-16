@@ -20,7 +20,7 @@
 * **Memory-Post:** A post that contains the _memory-items_ of some _memories_, a _memory-map_ and a _comment section_. Only required part is the _memory-title_.
 * **Password:** A secret word of at least 8 characters a member has to provide for signing in.
 * **Profile:** A member specific page which contains _account_ information of a _member_ as well as the _memory-posts_ the member has created or liked.
-* **Recommendation:** Displaying some _memory-posts_, to a _user_ on _homepage_, based on the _memory-tags_ the user has created.
+* **Recommendation:** Displaying some _memory-posts_, to a _user_ on _homepage_, based on the _memory-tags_ that are same as or similar (e.g. `robot` -> `technology`) to the ones the user has created.
 * **Signing Up:** Creating a unique _account_ on the _system_ for sign-in.
 * **Search Bar:** A text input which allows _users_ to search for _memory-posts_ or _accounts_ in the _system_.
 * **System:** The application on which people can create, view, search, comment, like, dislike and annotate _memory-posts_.
