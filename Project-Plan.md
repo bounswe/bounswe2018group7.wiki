@@ -58,6 +58,7 @@
     * [Fully Functional Homepage](https://github.com/bounswe/bounswe2018group7)
     * [Fully Functional Profile Page](https://github.com/bounswe/bounswe2018group7)
     * [Fully Functional Main-Map & Memory-Map](https://github.com/bounswe/bounswe2018group7)
+    * [Fully Functional Recommendation System](https://github.com/bounswe/bounswe2018group7)
 
 #### Implementation Milestone 5
   * **Deadline:** 18.12.2018
