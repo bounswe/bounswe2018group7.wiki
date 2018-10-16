@@ -13,9 +13,9 @@
   * **Memory-Location:** The location where a _memory_ took place or to which a _memory_ is related. It can consists of any combinations of `point`s, `region`s, and `path`s. A _memory_ can have multiple locations.
   * **Memory-Media:** A collection of images, videos and audios that are attached to a _memory_.
   * **Memory-Story:** A plain text which contains some information and/or experience about a _memory_.
+  * **Memory-Tag:** An alphanumeric keyword that categorizes a _memory-post_.
   * **Memory-Time:** The time during which a _memory_ took place or to which a _memory_ are related. It can consists of any combinations of `point`s and `interval`s (`day`, `month`, `year`, `decade`, etc.). A _memory_ can have multiple times.
   * **Memory-Title:** A plain text which contains a brief description about a _memory_.
-  * **Memory-Tag:** An alphanumeric keyword that categorizes a _memory-post_.
 * **Memory-Map:** A map which displays the _memory-locations_ in a _memory-post_.
 * **Memory-Post:** A post that contains the _memory-items_ of some _memories_, a _memory-map_ and a _comment section_. Only required part is the _memory-title_.
 * **Password:** A secret word of at least 8 characters a member has to provide for signing in.
@@ -58,7 +58,7 @@
 * **1.1.3 Memory-Post**
   * **1.1.3.1** Users shall be able to view any memory-posts.
   * **1.1.3.2** Users shall be able to create memory-posts.
-  * **1.1.3.3** Users shall be able to update all the memory items of their memory-posts.
+  * **1.1.3.3** Users shall be able to update all the memory-items of their memory-posts.
   * **1.1.3.4** Users shall be able to delete their memory-posts.
   * **1.1.3.5** Users shall be able to like or dislike any memory-posts.
 
@@ -68,7 +68,7 @@
 
 * **1.1.5 Annotation**
   * **1.1.5.1** Users shall be able to view any annotations.
-  * **1.1.5.2** Users shall be able to create annotations for the following items:
+  * **1.1.5.2** Users shall be able to create annotations for the rectangular parts of the following items: (For text, "rectangular part" means the selection of some words next to each other)
     * Memory-Title
     * Memory-Story
     * Memory-Media (images only)
@@ -103,25 +103,26 @@
   * **1.3.1.1** Guests shall be able to sign in (if they have an account) with one of the following combinations:
     * Username and password.
     * Email address and password.
-  * **1.3.1.2** Guests should be able to sign in via their Facebook account.
 
 * **1.3.2 Sign-Up**
-  * **1.3.2.1** Guests shall be able to sign up on the system.
-  * **1.3.2.2** Guests should be able to sign up via their Facebook account.
+  * **1.3.2.1** Guests shall be able to sign up to the system by providing username, email, password (with confirmation) and real name (optional).
 
  * **1.3.3 Memory-Post**
    * **1.3.3.1** Guests shall be able to view only 10 most recently created memory-posts.
    * **1.3.3.2** Guests shall be able to view all parts of a memory-post.
 
 * **1.3.4 Annotation**
-  * **1.3.4.1** Guests shall be able to view all the annotations of a memory-post.
+  * **1.3.4.1** Guests shall be able to view all the annotations of a memory-post..
 
 ### 1.4 System Requirements
-  * **1.4.1 Password**
-    * **1.4.1.1** The system shall provide users with a password recovery mechanism.
+  * **1.4.1 Sign-Up**
+    * **1.4.1.1** The system shall require email confirmation on signup.
 
-  * **1.4.2 Recommendation**
-    * **1.4.2.1** The system shall recommend memory-posts to users.
+  * **1.4.2 Password**
+    * **1.4.2.1** The system shall provide users with a password recovery mechanism.
+
+  * **1.4.3 Recommendation**
+    * **1.4.3.1** The system shall recommend memory-posts to users.
 
 ## 2. Non-functional Requirements
 
@@ -130,9 +131,7 @@
 
 ### 2.2 Availability
 * **2.2.1** The system shall have a web application.
-    * **2.2.1.1** 3 most recent main versions of Mozilla Firefox shall be supported.
-    * **2.2.1.2** 3 most recent main versions of Google Chrome shall be supported.
-    * **2.2.1.3** 3 most recent main versions of Opera shall be supported.
+    * **2.2.1.1** 3 most recent main versions of Google Chrome shall be supported.
 * **2.2.2** The system shall have an Android application.
     * **2.2.2.1** 3 most recent main versions of Android shall be supported.
 
