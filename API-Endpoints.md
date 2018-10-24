@@ -5,10 +5,9 @@ For a successful request, it is `200`.
 
 For an unsuccessful request:
 * If the request method is not supported, `405` (Method Not Allowed)
-* If the request format is malformed (e.g. missing request parameters), `400` (Bad Request)
+* If the request format is malformed (e.g. missing request parameters) or the request parameters are not valid, `400` (Bad Request)
 * If the user is not logged-in or does not have the authorization to perform the request, `401` (Unauthorized).
 * If the resource related to the request is not found, `404` (Not Found)
-* If the resource related to the request cannot be processed (e.g. update), `422` (Unprocessable Entity)
 
 
 ### Response Body
@@ -39,7 +38,9 @@ Response Body on Success:
   'email': <a String of valid email address>,
   'first_name': <a String of first name>,
   'last_name': <a String of last name>,
-  'confirmed': false
+  'admin': false,
+  'confirmed': false,
+  'banned': false
 }
 
 NOTE: A confirmation email will be sent to the provided `email` address.
@@ -61,10 +62,10 @@ Response Body on Success:
   'email': <a String of valid email address>,
   'first_name': <a String of first name>,
   'last_name': <a String of last name>,
-  'confirmed': <a Boolean which indicates whether the user has confirmed his/her email address or not>,
   'admin': <a Boolean which indicates whether the user has admin privileges or not>,
+  'confirmed': <a Boolean which indicates whether the user has confirmed his/her email address or not>,
   'banned': <a Boolean which indicates whether the user has been banned from the system or not>,
-  'auth_token': <a String of authentication token>
+  'auth_token': <a String of authentication token if the user is confirmed and not banned, else null>
 }
 ```
 
