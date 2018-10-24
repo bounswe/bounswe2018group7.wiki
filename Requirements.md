@@ -24,7 +24,7 @@
 * **Signing Up:** Creating a unique _account_ on the _system_ for sign-in.
 * **Search Bar:** A text input which allows _users_ to search for _memory-posts_ or _accounts_ in the _system_.
 * **System:** The application on which people can create, view, search, comment, like, dislike and annotate _memory-posts_.
-* **Username:** A sequence of at least 2, at most 32 alphanumeric characters that uniquely identifies an _account_ of the _system_.
+* **Username:** A sequence of at least 2, at most 32 characters that uniquely identifies an _account_ of the _system_.
 * **Visitor:** A human being or a computer bot/program that visits the _system_ (is online on the _system_).
   * **Guest:** A _visitor_ who is not signed-in to the _system_.
   * **User:** A _visitor_ who is signed-in to the _system_.
