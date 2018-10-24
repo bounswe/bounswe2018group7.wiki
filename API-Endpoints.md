@@ -4,10 +4,10 @@
 For a successful request, it is `200`.
 
 For an unsuccessful request:
-* If the request method is not supported, `405` (Method Not Allowed)
 * If the request format is malformed (e.g. missing request parameters) or the request parameters are not valid, `400` (Bad Request)
 * If the user is not logged-in or does not have the authorization to perform the request, `401` (Unauthorized).
 * If the resource related to the request is not found, `404` (Not Found)
+* If the request method is not supported, `405` (Method Not Allowed)
 
 
 ### Response Body
