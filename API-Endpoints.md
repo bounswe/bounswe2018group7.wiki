@@ -20,6 +20,11 @@ For an unsuccessful request, it is a `JSON` which contains a single key named `e
 ### Authentication
 For requests that require a User, `Authorization` header must be provided with the value `Token <token>`. `<token>` is the `auth_token` returned in `Signin` response.
 
+
+### Endpoints
+* [AUTHENTICATION](#authentication-1)
+* [MEMORY-POSTS](#memory-posts)
+
 ***
 
 ### AUTHENTICATION
@@ -143,7 +148,7 @@ Response Body on Success:
 
 ***
 
-### MEMORY-POST
+### MEMORY-POSTS
 #### Get/List
 ```
 GET /api/v1/memory_posts/<id>/
