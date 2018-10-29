@@ -1,11 +1,12 @@
 ## V1
 
 ### HTTP Status Code
-For a successful request, it is `200`.
+For a successful request, it is `200` (if not specified).
 
 For an unsuccessful request:
 * If the request format is malformed (e.g. missing request parameters) or the request parameters are not valid, `400` (Bad Request)
-* If the user is not logged-in or does not have the authorization to perform the request, `401` (Unauthorized).
+* If the user is not logged-in, `401` (Unauthorized)
+* If the user does not have the authorization to perform the request, `403` (Forbidden)
 * If the resource related to the request is not found, `404` (Not Found)
 * If the request method is not supported, `405` (Method Not Allowed)
 
@@ -13,7 +14,11 @@ For an unsuccessful request:
 ### Response Body
 For a successful request, it is a `JSON` which contains directly the attributes of the resource related to the request.
 
-For an unsuccessful request, it is a `JSON` which contains a single key named `errors`. This key is an array of strings which are descriptive error messages.
+For an unsuccessful request, it is a `JSON` which contains a single key named `errors`. This key is an Array of Strings which are descriptive error messages.
+
+
+### Authentication
+For requests that require a User, `Authorization` header must be provided with the value `Token <token>`. `<token>` is the `auth_token` returned in `Signin` response.
 
 ***
 
@@ -137,3 +142,110 @@ Response Body on Success:
 ```
 
 ***
+
+### MEMORY-POST
+#### Get/List
+```
+GET /api/v1/memory_posts/<id>/
+
+Request Parameters:
+None.
+
+Response Body on Success:
+If '<id>' is provided, only the details of that Memory-Post will be returned (as in the 'Create' response).
+Else:
+{
+  "count": <An Integer which is the number of total Memory-Posts on the system>,
+  "next": <A String of URL which points to the next page of results>
+  "previous": <A String of URL which points to the previous page of results>
+  "results": <An Array of Memory-Posts, each Memory-Post will be represented as in the response of 'Create'>
+}
+
+NOTES:
+* Each page of results contain 10 Memory-Posts.
+* Guests cannot request specific Memory-Posts.
+* Guests can only get last 10 Memory-Posts.
+```
+
+#### Create
+```
+POST /api/v1/memory_posts/
+
+Request Parameters:
+{
+  'title': <a String of Memory-Title>,
+  'time': <a JSON-Array (plain or as a String), elements of which represent Memory-Time items>,
+  'location': <A JSON-Array (plain or as a String), elements of which represent Memory-Location items>,
+  'story[0]': <a String or File which is a part of Memory-Story>,
+  'story[1]': <a String or File which is a part of Memory-Story>,
+  'story[<index>]': <a String or File which is a part of Memory-Story>,
+  ...
+}
+
+Response Body on Success (HTTP `201` will be returned):
+{
+  'id': <An Integer which is the ID of the Memory-Post in the system>,
+  'username': <a String of username of the owner of the Memory-Post>,
+  'title': <a String of Memory-Title>,
+  'time': <a JSON-Array elements of which represent a Memory-Time>,
+  'location': <a JSON-Array elements of which represent a Memory-Location>,
+  'story': <a JSON-Array elements of which represent a Memory-Story item>,
+  'created': <a String in the format 'dd-mm-YYYY HH:MM:SS'>,
+  'updated': <a String in the format 'dd-mm-YYYY HH:MM:SS'>
+}
+```
+
+#### Example for Memory-Post Creation
+Request:
+```
+{
+  'title': "My MemoryPost Title",
+  'time': "[{'type': 'year', 'data': '2018'}, {'type': 'duration', 'data': '1990s'}]",
+  'location': "[{'type': 'path', 'points': [['lat1', 'lng1'], ['lat2', 'lng2']]}, {'type': 'region', 'name': 'Istanbul'}]",
+  'story[0]': "My Story Text 1",
+  'story[1]': <ImageFile:my_image.png>,
+  'story[2]': <AudioFile:my_audio.mp3>,
+  'story[3]': "My Story Text 2"
+}
+```
+
+Response:
+```
+{
+  'id': 3,
+  'username': "hiStory",
+  'title': "My MemoryPost Title",
+  'time': [{'type': 'year', 'data': '2018'}, {'type': 'duration', 'data': '1990s'}],
+  'location': [{'type': 'path', 'points': [['lat1', 'lng1'], ['lat2', 'lng2']]}, {'type': 'region', 'name': 'Istanbul'}],
+  'story': [{'type': 'text', 'payload': 'My Story Text 1'}, {'type':'image/png', 'payload': 'mysite.com/media/my_image.png'}, {'type':'audio/mp3', 'payload': 'mysite.com/media/my_audio.mp3'}, {'type': 'text', 'payload': 'My Story Text 2'}],
+  'created': '28-10-2018 21:08:06',
+  'updated': '28-10-2018 21:08:06'
+}
+```
+Note that in the response, "time", "location" and "story" are not Strings. They are Arrays.
+
+#### Update
+```
+PUT /api/v1/memory_posts/<id>/
+
+Request Parameters:
+Same as in `Create`.
+
+Response Body on Success:
+Same as in `Create`.
+
+NOTE: Partial update is not supported. The Memory-Post with given <id> will be replaced completely with the one built from provided request data.
+```
+
+#### Delete
+```
+DELETE /api/v1/memory_posts/<id>/
+
+Request Parameters:
+None
+
+Response Body on Success (HTTP `204` will be returned):
+None
+
+NOTE: Admins can delete any Memory-Posts.
+```
