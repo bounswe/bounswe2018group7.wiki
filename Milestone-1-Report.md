@@ -153,17 +153,17 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 
 | Task | Start | Due | Assigned |
 |:---:|:---:|:---:|:---:|
-| Requirements | 25.09.2018 | 15.10.2018 | Everyone |
-| Project Plan | 25.09.2018 | 15.10.2018 | Everyone |
-| **Milestone 1** | **16.10.2018** | **16.10.2018** | **Everyone** |
+| Requirements Review | 25.09.2018 | 15.10.2018 | Everyone |
+| Project Plan Review | 25.09.2018 | 15.10.2018 | Everyone |
+| **Milestone 1: Requirements and Project Plan** | **16.10.2018** | **16.10.2018** | **Everyone** |
 | Initialization of the projects and User/Authorization Android | 02.10.2018 | 22.10.2018 | Android Team |
 | Initialization of the projects and User/Authorization Backend | 02.10.2018 | 22.10.2018 | Backend Team |
 | Initialization of the projects and User/Authorization Frontend | 02.10.2018 | 22.10.2018 | Frontend Team |
-| **Milestone 2** | **23.10.2018** | **23.10.2018** | **Everyone** |
+| **Milestone 2: Initialization and User/Authorization** | **23.10.2018** | **23.10.2018** | **Everyone** |
 | Memory Post and Tag Android | 24.10.2018 | 12.11.2018 | Android Team |
 | Memory Post and Tag Backend | 24.10.2018 | 12.11.2018 | Backend Team |
 | Memory Post and Tag Frontend | 24.10.2018 | 12.11.2018 | Frontend Team |
-| **Milestone 3** | **13.11.2018** | **13.11.2018** | **Everyone** |
+| **Milestone 3: Memory Post** | **13.11.2018** | **13.11.2018** | **Everyone** |
 | Comment and Like/Dislike Android | 13.11.2018 | 20.11.2018 | Android Team |
 | Comment and Like/Dislike Backend | 13.11.2018 | 20.11.2018 | Backend Team |
 | Comment and Like/Dislike Frontend | 13.11.2018 | 20.11.2018 | Frontend Team |
@@ -171,4 +171,10 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 | HomePage and Profile and Map Backend | 20.11.2018 | 27.11.2018 | Backend Team |
 | HomePage and Profile and Map Frontend | 20.11.2018 | 27.11.2018 | Frontend Team |
 | Recommendation Android | 27.11.2018 | 04.12.2018 | Android Team |
-| Recommendation Android | 27.11.2018 | 04.12.2018 | Android Team |
+| Recommendation Backend | 27.11.2018 | 04.12.2018 | Backend Team |
+| Recommendation Frontend | 27.11.2018 | 04.12.2018 | Frontend Team |
+| **Milestone 4: Comment, Map and Recommendation** | **04.12.2018** | **04.12.2018** | **Everyone** |
+| Annotation and Search Android | 05.12.2018 | 19.12.2018 | Android Team |
+| Annotation and Search Backend | 05.12.2018 | 19.12.2018 | Backend Team |
+| Annotation and Search Frontend | 05.12.2018 | 19.12.2018 | Frontend Team |
+| **Milestone 5: Annotation** | **19.12.2018** | **19.12.2018** | **Everyone** |
