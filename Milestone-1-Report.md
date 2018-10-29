@@ -8,5 +8,167 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 * The latest one is the customer milestone. In this milestone we need to implement basic memory post to present in the lecture. 
 
 ## List and Status of the Deliverables
-|   |   |
-|   |   |
+| Deliverable | Backend Status | Frontend Status | Android Status |
+|:---:|:---:|:---:|:---:|
+| [Requirements v2](https://github.com/bounswe/bounswe2018group7/wiki/Requirements) | Not Applicable, But Completed |Not Applicable, But Completed | Not Applicable, But Completed |
+| [Project Plan v2](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan) | Not Applicable, But Completed | Not Applicable, But Completed | Not Applicable, But Completed |
+| Signup Functionality | Completed |
+| Signin Functionality | Completed |
+| Signout Functionality | Completed |
+| Basic Memory Post | Completed |
+
+## Coding Work
+| Member | Subteam | Work Done |
+|:---:|:---:|:---:|
+| Serdar Ada | Android |
+| Ramazan Arslan | Frontend |
+| Cemal Burak Aygün | Backend |
+| Faik Emre Derin | Android |
+| Dilruba Reyyan Kılıç | Android |
+| Enes Koşar | Backend | Signup Functionality |
+| Muhammed Fatih Balın | Backend |
+| Bekir Burak Aslan | Frontend |
+
+## Requirements
+
+### 1. Functional Requirements
+
+#### 1.1 User Requirements  
+* **1.1.1 Sign-Out**
+  * **1.1.1.1** Users shall be able to sign out from the system.
+
+* **1.1.2 Profile**
+  * **1.1.2.1** Users shall be able to view the followings on the profile of other members.
+    * Real name
+    * Username
+    * Profile picture
+    * Created memory-posts
+  * **1.1.2.2** Users shall be able to view the followings on their own profile:
+    * All account information except password
+    * Created memory-posts
+    * Liked memory-posts
+  * **1.1.2.3** Users shall be able to update the followings on their profile.
+    * Username
+    * Real name
+    * Profile picture
+    * Email address
+    * Password
+  * **1.1.2.4** Users shall be able to delete their account on their profile.
+
+* **1.1.3 Memory-Post**
+  * **1.1.3.1** Users shall be able to view any memory-posts.
+  * **1.1.3.2** Users shall be able to create memory-posts.
+  * **1.1.3.3** Users shall be able to update all the memory-items of their memory-posts.
+  * **1.1.3.4** Users shall be able to delete their memory-posts.
+  * **1.1.3.5** Users shall be able to like or dislike any memory-posts.
+
+* **1.1.4 Comment**
+  * **1.1.4.1** Users shall be able to add comments to the comment section of any memory-posts.
+  * **1.1.4.2** Users shall be able to delete their comments.
+
+* **1.1.5 Annotation**
+  * **1.1.5.1** Users shall be able to view any annotations.
+  * **1.1.5.2** Users shall be able to create annotations for the rectangular parts of the following items: (For text, "rectangular part" means the selection of some consecutive words)
+    * Memory-Title
+    * Memory-Story
+    * Memory-Media (images only)
+    * Comments
+  * **1.1.5.3** Users shall be able to update their annotations.
+  * **1.1.5.4** Users shall be able to delete their annotations.
+
+* **1.1.6 Search**
+  * **1.1.6.1** Users shall be able to search for any combinations of the following items of memory-posts via search bar:
+    * Memory-Title
+    * Memory-Story
+    * Memory-Time
+    * Memory-Location
+    * Memory-Tag
+  * **1.1.6.2** Users shall be able to search for annotations via search bar.
+  * **1.1.6.3** Users shall be able to search for memory-posts on main-map.
+  * **1.1.6.4** Users shall be able to search for any combinations of the following items of accounts via search bar:
+    * Username
+    * Real name
+
+#### 1.2 Admin Requirements
+* **1.2.1** Admins shall have all the abilities users have.
+* **1.2.2** Admins shall be able to ban any accounts in the system.
+* **1.2.3** Admins shall be able to delete any of the followings from the system:
+  * Accounts
+  * Memory-Posts
+  * Annotations
+  * Comments
+
+#### 1.3 Guest Requirements
+* **1.3.1 Sign-In**
+  * **1.3.1.1** Guests shall be able to sign in (if they have an account) with one of the following combinations:
+    * Username and password.
+    * Email address and password.
+
+* **1.3.2 Sign-Up**
+  * **1.3.2.1** Guests shall be able to sign up to the system by providing username, email, password (with confirmation) and real name (optional).
+
+ * **1.3.3 Memory-Post**
+   * **1.3.3.1** Guests shall be able to view only 10 most recently created memory-posts.
+   * **1.3.3.2** Guests shall be able to view all parts of a memory-post.
+
+* **1.3.4 Annotation**
+  * **1.3.4.1** Guests shall be able to view all the annotations of a memory-post.
+
+#### 1.4 System Requirements
+  * **1.4.1 Sign-Up**
+    * **1.4.1.1** The system shall require email confirmation on signup.
+
+  * **1.4.2 Password**
+    * **1.4.2.1** The system shall provide users with a password recovery mechanism.
+
+  * **1.4.3 Recommendation**
+    * **1.4.3.1** The system shall recommend memory-posts to users.
+
+### 2. Non-functional Requirements
+
+#### 2.1 Accessibility
+* **2.1.1** The language of the system shall be English.
+
+#### 2.2 Availability
+* **2.2.1** The system shall have a web application.
+    * **2.2.1.1** 3 most recent main versions of Google Chrome shall be supported.
+* **2.2.2** The system shall have an Android application.
+    * **2.2.2.1** 3 most recent main versions of Android shall be supported.
+
+#### 2.3 Security
+* **2.3.1** Passwords shall be kept encrypted in the database.
+* **2.3.2** Members' email addresses should be hidden to other members.
+
+#### 2.4 Annotation
+* **2.4.1** The annotations shall be compliant with The W3C Web Annotation Data Model.
+
+#### 2.5 Map
+* **2.5.1** Google Maps services shall be used for main-map and memory-maps.
+
+## Project Plan
+
+**Android Team:** Dilruba Reyyan, Serdar, Faik Emre
+**Backend Team:** Cemal Burak, Muhammed Fatih, Enes
+**Frontend Team:** Ramazan, Bekir Burak
+
+| Task | Start | Due | Assigned |
+|:---:|:---:|:---:|:---:|
+| Requirements | 25.09.2018 | 15.10.2018 | Everyone |
+| Project Plan | 25.09.2018 | 15.10.2018 | Everyone |
+| **Milestone 1** | **16.10.2018** | **16.10.2018** | **Everyone** |
+| Initialization of the projects and User/Authorization Android | 02.10.2018 | 22.10.2018 | Android Team |
+| Initialization of the projects and User/Authorization Backend | 02.10.2018 | 22.10.2018 | Backend Team |
+| Initialization of the projects and User/Authorization Frontend | 02.10.2018 | 22.10.2018 | Frontend Team |
+| **Milestone 2** | **23.10.2018** | **23.10.2018** | **Everyone** |
+| Memory Post and Tag Android | 24.10.2018 | 12.11.2018 | Android Team |
+| Memory Post and Tag Backend | 24.10.2018 | 12.11.2018 | Backend Team |
+| Memory Post and Tag Frontend | 24.10.2018 | 12.11.2018 | Frontend Team |
+| **Milestone 3** | **13.11.2018** | **13.11.2018** | **Everyone** |
+| Comment and Like/Dislike Android | 13.11.2018 | 20.11.2018 | Android Team |
+| Comment and Like/Dislike Backend | 13.11.2018 | 20.11.2018 | Backend Team |
+| Comment and Like/Dislike Frontend | 13.11.2018 | 20.11.2018 | Frontend Team |
+| HomePage and Profile and Map Android | 20.11.2018 | 27.11.2018 | Android Team |
+| HomePage and Profile and Map Backend | 20.11.2018 | 27.11.2018 | Backend Team |
+| HomePage and Profile and Map Frontend | 20.11.2018 | 27.11.2018 | Frontend Team |
+| Recommendation Android | 27.11.2018 | 04.12.2018 | Android Team |
+| Recommendation Android | 27.11.2018 | 04.12.2018 | Android Team |
