@@ -1,13 +1,15 @@
-## Reach the [Project Plan](https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=)
+`version: 2`
 
-<a href = "https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter="><img src="https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/project_plan_ss.jpg" alt="banner" border="0" width = "100%" height = "100%"/></a>
+You can reach the Project Plan [here](https://prod.teamgantt.com/gantt/schedule/?ids=1083186&public_keys=bounSWE2018group7&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=).
 
-## Implementation Milestones:
-  * [Milestone 1 - Validation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-1)
-  * [Milestone 2 - Authorization](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-2)
-  * [Milestone 3 - Memory Post](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-3)
-  * [Milestone 4 - Comment , Homepage and Map](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-4)
-  * [Milestone 5 - Annotation](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan#implementation-milestone-5)
+## Implementation/Customer Milestones:
+  * [Milestone 1: Validation](#implementation-milestone-1)
+  * [Milestone 2: User/Authorization](#implementation-milestone-2)
+  * [Customer Milestone 1: Milestone 1, Milestone 2 and Basic Memory-Post](#customer-milestone-1)
+  * [Milestone 3: Memory-Post and Memory-Tag](#implementation-milestone-3)
+  * [Milestone 4: Comment, Homepage, Map and Annotation](#implementation-milestone-4)
+  * [Customer Milestone 2: Milestone 1, Milestone 2, Milestone 3 and Milestone 4](#customer-milestone-2)
+  * [Milestone 5: Like/Dislike, Profile, Search and Recommendation](#implementation-milestone-5)
   
 #### Implementation Milestone 1
   * **Deadline:** 16.10.2018
@@ -17,59 +19,77 @@
     * Talk to customer and validate them
 
   * **Deliverables:**
-    * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
-    * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
+    * [Requirements v2](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
+    * [Project Plan v2](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
   
 #### Implementation Milestone 2
   * **Deadline:** 23.10.2018
-  * **Authorization:**
+  * **User/Authorization:**
     * Initialize Android, Backend and Frontend (web) projects
-    * Implement register
-    * Implement login
+    * Signup, Signin and Signout Implementation
+    * Email Confirmation Implementation
+    * Password Reset Implementation
 
   * **Deliverables:**
-    * [Full Register Functionality](https://github.com/bounswe/bounswe2018group7)
-    * [Full Login Functionality](https://github.com/bounswe/bounswe2018group7)
-    * [Logout Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Signup Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Signin Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Signout Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Email Confirmation Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Password Reset Functionality](https://github.com/bounswe/bounswe2018group7)
+
+#### Customer Milestone 1
+  * **Deadline:** 30.10.2018
+
+  * **Deliverables:**
+    * [Milestone 1](#implementation-milestone-1)
+    * [Milestone 2](#implementation-milestone-2)
+    * [Basic Memory-Post (without Tag, basic Memory-Time and Memory-Location)](#implementation-milestone-3)
 
 #### Implementation Milestone 3
   * **Deadline:** 13.11.2018
-  * **Memory Post:**
+  * **Memory-Post & Memory-Tag:**
     * Create, view, update and delete memory-post
     * Create, view and delete tag
 
   * **Deliverables:**
-    * [Memory Post Functionalities (except memory-map)](https://github.com/bounswe/bounswe2018group7)
+    * [Memory-Post Functionalities (except memory-map)](https://github.com/bounswe/bounswe2018group7)
     * [Full Tag Functionalities](https://github.com/bounswe/bounswe2018group7)
 
 #### Implementation Milestone 4
   * **Deadline:** 04.12.2018
-  * **Comment & Like/Dislike & Homepage & Profile & Map & Recommendation:**
+  * **Comment & Homepage & Map & Annotation:**
     * Create, view and delete comments
-    * Like/dislike a memory-post
-    * Implement Homepage
-    * Implement profile paga
-    * Implement main-map and memory-map
-    * Implement Recommendation system
+    * Homepage Implementation
+    * Main-Map and Memory-Map Implementation
+    * Create, view and update annotations
 
   * **Deliverables:**
     * [Full Comment Functionalities](https://github.com/bounswe/bounswe2018group7)
-    * [Full Like/Dislike Functionality](https://github.com/bounswe/bounswe2018group7)
     * [Fully Functional Homepage](https://github.com/bounswe/bounswe2018group7)
-    * [Fully Functional Profile Page](https://github.com/bounswe/bounswe2018group7)
     * [Fully Functional Main-Map & Memory-Map](https://github.com/bounswe/bounswe2018group7)
-    * [Fully Functional Recommendation System](https://github.com/bounswe/bounswe2018group7)
+    * [Fully Functional Annotation](https://github.com/bounswe/bounswe2018group7)
+
+#### Customer Milestone 2
+  * **Deadline:** 04.12.2018
+
+  * **Deliverables:**
+    * [Milestone 1](#implementation-milestone-1)
+    * [Milestone 2](#implementation-milestone-2)
+    * [Milestone 3](#implementation-milestone-3)
+    * [Milestone 4](#implementation-milestone-4)
 
 #### Implementation Milestone 5
   * **Deadline:** 18.12.2018
-  * **Annotation:**
-    * Create, view and update annotations
-    * Implement Search System
+  * **Like/Dislike & Profile & Search & Recommendation:**
+    * Profile page Implementation
+    * Search System Implementation
+    * Recommendation System Implementation
 
   * **Deliverables:**
-    * [Fully Functional Annotations](https://github.com/bounswe/bounswe2018group7)
+    * [Full Like/Dislike Functionality](https://github.com/bounswe/bounswe2018group7)
+    * [Fully Functional Profile Page](https://github.com/bounswe/bounswe2018group7)
     * [Fully Functional Search System](https://github.com/bounswe/bounswe2018group7)
-
+    * [Fully Functional Recommendation System](https://github.com/bounswe/bounswe2018group7)
 
 
 
