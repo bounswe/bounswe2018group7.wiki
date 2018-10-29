@@ -147,8 +147,8 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 
 ## Project Plan
 
-**Android Team:** Dilruba Reyyan, Serdar, Faik Emre
-**Backend Team:** Cemal Burak, Muhammed Fatih, Enes
+**Android Team:** Dilruba Reyyan, Serdar, Faik Emre  
+**Backend Team:** Cemal Burak, Muhammed Fatih, Enes  
 **Frontend Team:** Ramazan, Bekir Burak
 
 | Task | Start | Due | Assigned |
