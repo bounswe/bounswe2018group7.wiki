@@ -10,21 +10,21 @@
   * **Admin:** A _member_ who has the full control of the _system_.
 * **Memory:** Something that is remembered from the past.
 * **Memory-Item:** A material that is related to a _memory_.
-  * **Memory-Location:** The location where a _memory_ took place or to which a _memory_ is related. It can consists of any combinations of `point`s, `region`s, and `path`s. A _memory_ can have multiple locations.
+  * **Memory-Location:** The location where a _memory_ took place or to which a _memory_ is related. It can consist of any combinations of `point`s, `region`s, and `path`s. A _memory_ can have multiple locations.
   * **Memory-Media:** A collection of images, videos and audios that are attached to a _memory_.
-  * **Memory-Story:** A plain text which contains some information and/or experience about a _memory_.
+  * **Memory-Story:** A combination of plain texts and _memory-medias_ which contain some information and/or experience about a _memory_.
   * **Memory-Tag:** An alphanumeric keyword that categorizes a _memory-post_.
-  * **Memory-Time:** The time during which a _memory_ took place or to which a _memory_ are related. It can consists of any combinations of `point`s and `interval`s (`day`, `month`, `year`, `decade`, etc.). A _memory_ can have multiple times.
+  * **Memory-Time:** The time during which a _memory_ took place or to which a _memory_ is related. It can consist of any combinations of `point`s and `interval`s (`day`, `month`, `year`, `decade`, etc.). A _memory_ can have multiple times.
   * **Memory-Title:** A plain text which contains a brief description about a _memory_.
-* **Memory-Map:** A map which displays the _memory-locations_ in a _memory-post_.
-* **Memory-Post:** A post that contains the _memory-items_ of some _memories_, a _memory-map_ and a _comment section_. Only required part is the _memory-title_.
+* **Memory-Map:** A map which stores indicators for the _memory-locations_ in a _memory-post_.
+* **Memory-Post:** A post that contains the _memory-items_ of some _memories_, a _memory-map_ and a _comment section_. Only required part are the _memory-title_ and _memory-story_.
 * **Password:** A secret word of at least 8 characters a member has to provide for signing in.
 * **Profile:** A member specific page which contains _account_ information of a _member_ as well as the _memory-posts_ the member has created or liked.
 * **Recommendation:** Displaying some _memory-posts_, to a _user_ on _homepage_, based on the _memory-tags_ that are same as or similar (e.g. `robot` -> `technology`) to the ones the user has created.
 * **Signing Up:** Creating a unique _account_ on the _system_ for sign-in.
 * **Search Bar:** A text input which allows _users_ to search for _memory-posts_ or _accounts_ in the _system_.
 * **System:** The application on which people can create, view, search, comment, like, dislike and annotate _memory-posts_.
-* **Username:** A sequence of at least 2, at most 32 characters that uniquely identifies an _account_ of the _system_.
+* **Username:** A sequence of at most 150 characters that uniquely identifies an _account_ of the _system_.
 * **Visitor:** A human being or a computer bot/program that visits the _system_ (is online on the _system_).
   * **Guest:** A _visitor_ who is not signed-in to the _system_.
   * **User:** A _visitor_ who is signed-in to the _system_.
@@ -68,7 +68,7 @@
 
 * **1.1.5 Annotation**
   * **1.1.5.1** Users shall be able to view any annotations.
-  * **1.1.5.2** Users shall be able to create annotations for the rectangular parts of the following items: (For text, "rectangular part" means the selection of some words next to each other)
+  * **1.1.5.2** Users shall be able to create annotations for the rectangular parts of the following items: (For text, "rectangular part" means the selection of some consecutive words)
     * Memory-Title
     * Memory-Story
     * Memory-Media (images only)
