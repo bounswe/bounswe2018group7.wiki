@@ -161,7 +161,7 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 | Milestone 1 <br>Milestone 2 <br>Basic Memory-Post Functionalities | 23.10.2018 | 30.10.2018 | Every Team |
 | **Customer Milestone 1** | **30.10.2018** | **30.10.2018** | **Everyone** |
 | Full Memory-Post Functionalities <br>Memory-Tag Functionalities | 23.10.2018 | 13.11.2018 | Every Team |
-| **Milestone 3** | **13.11.2018** | **13.11.2018** | **Everyone** |
+| **Milestone 3: Memory-Post & Memory-Tag** | **13.11.2018** | **13.11.2018** | **Everyone** |
 | Comment Functionalities <br>Homepage Implementation <br>Main-Map and Memory-Map Implementation <br>Annotation Functionalities | 13.11.2018 | 04.12.2018 | Every Team |
 | **Milestone 4: Comment & Homepage & Map & Annotation** | **04.12.2018** | **04.12.2018** | **Everyone** |
 | Milestone 1 <br>Milestone 2 <br>Milestone 3 <br>Milestone 4 | 30.10.2018 | 04.12.2018 | Every Team |
