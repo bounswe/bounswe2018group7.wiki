@@ -12,9 +12,9 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 |:---:|:---:|:---:|:---:|
 | [Requirements v2](https://github.com/bounswe/bounswe2018group7/wiki/Requirements) | Not Applicable, But Completed |Not Applicable, But Completed | Not Applicable, But Completed |
 | [Project Plan v2](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan) | Not Applicable, But Completed | Not Applicable, But Completed | Not Applicable, But Completed |
-| Signup Functionality | Completed | | Completed
-| Signin Functionality | Completed | | Completed
-| Signout Functionality | Completed | | Completed
+| Signup Functionality | Completed |Completed | Completed
+| Signin Functionality | Completed | Completed | Completed
+| Signout Functionality | Completed |  Completed | Completed
 | Email Confirmation Functionality | Completed | | Completed
 | Password Reset Functionality | Completed | | Completed
 | Basic Memory Post | Completed | | In Progress
@@ -23,13 +23,13 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 | Member | Subteam | Work Done |
 |:---:|:---:|:---:|
 | Serdar Ada | Android | Sign-in, Sign-out and Listing Memory Posts on Homepage |
-| Ramazan Arslan | Frontend |
+| Ramazan Arslan | Frontend | Sign-in - Memory Post Listing on Homepage | Annotation to Image
 | Cemal Burak Aygün | Backend | <ul><li>**Authentication/User:** Signout, Email Confirmation, Password Reset</li><li>**Memory-Post:** List, Update, Delete Functionalities</li></ul> |
 | Faik Emre Derin | Android |
 | Dilruba Reyyan Kılıç | Android |
 | Enes Koşar | Backend | <ul><li>**Authentication/User:** Signup Functionality</li></ul> |
 | Muhammed Fatih Balın | Backend | <ul><li>**Authentication/User:** Signin Functionality</li><li>**Memory-Post:** Create Functionality</li></ul> |
-| Bekir Burak Aslan | Frontend |
+| Bekir Burak Aslan | Frontend | Sing-up | Memory Post Listing on Homepage | Maps
 
 ## Requirements
 
