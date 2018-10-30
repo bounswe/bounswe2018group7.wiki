@@ -153,28 +153,18 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 
 | Task | Start | Due | Assigned |
 |:---:|:---:|:---:|:---:|
-| Requirements Review | 25.09.2018 | 15.10.2018 | Everyone |
-| Project Plan Review | 25.09.2018 | 15.10.2018 | Everyone |
-| **Milestone 1: Requirements and Project Plan** | **16.10.2018** | **16.10.2018** | **Everyone** |
-| Initialization of the projects and User/Authorization Android | 02.10.2018 | 22.10.2018 | Android Team |
-| Initialization of the projects and User/Authorization Backend | 02.10.2018 | 22.10.2018 | Backend Team |
-| Initialization of the projects and User/Authorization Frontend | 02.10.2018 | 22.10.2018 | Frontend Team |
-| **Milestone 2: Initialization and User/Authorization** | **23.10.2018** | **23.10.2018** | **Everyone** |
-| Memory Post and Tag Android | 24.10.2018 | 12.11.2018 | Android Team |
-| Memory Post and Tag Backend | 24.10.2018 | 12.11.2018 | Backend Team |
-| Memory Post and Tag Frontend | 24.10.2018 | 12.11.2018 | Frontend Team |
-| **Milestone 3: Memory Post** | **13.11.2018** | **13.11.2018** | **Everyone** |
-| Comment and Like/Dislike Android | 13.11.2018 | 20.11.2018 | Android Team |
-| Comment and Like/Dislike Backend | 13.11.2018 | 20.11.2018 | Backend Team |
-| Comment and Like/Dislike Frontend | 13.11.2018 | 20.11.2018 | Frontend Team |
-| HomePage and Profile and Map Android | 20.11.2018 | 27.11.2018 | Android Team |
-| HomePage and Profile and Map Backend | 20.11.2018 | 27.11.2018 | Backend Team |
-| HomePage and Profile and Map Frontend | 20.11.2018 | 27.11.2018 | Frontend Team |
-| Recommendation Android | 27.11.2018 | 04.12.2018 | Android Team |
-| Recommendation Backend | 27.11.2018 | 04.12.2018 | Backend Team |
-| Recommendation Frontend | 27.11.2018 | 04.12.2018 | Frontend Team |
-| **Milestone 4: Comment, Map and Recommendation** | **04.12.2018** | **04.12.2018** | **Everyone** |
-| Annotation and Search Android | 05.12.2018 | 19.12.2018 | Android Team |
-| Annotation and Search Backend | 05.12.2018 | 19.12.2018 | Backend Team |
-| Annotation and Search Frontend | 05.12.2018 | 19.12.2018 | Frontend Team |
-| **Milestone 5: Annotation** | **19.12.2018** | **19.12.2018** | **Everyone** |
+| Requirements Review | 25.09.2018 | 16.10.2018 | Everyone |
+| Project Plan Review | 25.09.2018 | 16.10.2018 | Everyone |
+| **Milestone 1: Requirements v2 & Project Plan v2** | **16.10.2018** | **16.10.2018** | **Everyone** |
+| Initialization of the projects <br>Signup, Signin & Signout Implementation <br> Email Confirmation Implementation <br> Password Reset Implementation | 16.10.2018 | 22.10.2018 | Every Team |
+| **Milestone 2: Initialization & User/Authorization** | **23.10.2018** | **23.10.2018** | **Everyone** |
+| Milestone 1 <br>Milestone 2 <br>Basic Memory-Post Functionalities | 23.10.2018 | 30.10.2018 | Every Team |
+| **Customer Milestone 1** | **30.10.2018** | **30.10.2018** | **Everyone** |
+| Full Memory-Post Functionalities <br>Memory-Tag Functionalities | 23.10.2018 | 13.11.2018 | Every Team |
+| **Milestone 3** | **13.11.2018** | **13.11.2018** | **Everyone** |
+| Comment Functionalities <br>Homepage Implementation <br>Main-Map and Memory-Map Implementation <br>Annotation Functionalities | 13.11.2018 | 04.12.2018 | Every Team |
+| **Milestone 4: Comment & Homepage & Map & Annotation** | **04.12.2018** | **04.12.2018** | **Everyone** |
+| Milestone 1 <br>Milestone 2 <br>Milestone 3 <br>Milestone 4 | 30.10.2018 | 04.12.2018 | Every Team |
+| **Customer Milestone 2** | **04.12.2018** | **04.12.2018** | **Everyone** |
+| Like/Dislike Functionality <br>Profile Page Implementation <br>Search System Implementation <br>Recommendation System Implementation | 04.12.2018 | 18.12.2018 | Every Team |
+| **Milestone 5: Like/Dislike & Profile & Search & Recommendation** | **18.12.2018** | **18.12.2018** | **Everyone** |
