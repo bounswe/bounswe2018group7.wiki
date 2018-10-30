@@ -12,15 +12,15 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 |:---:|:---:|:---:|:---:|
 | [Requirements v2](https://github.com/bounswe/bounswe2018group7/wiki/Requirements) | Not Applicable, But Completed |Not Applicable, But Completed | Not Applicable, But Completed |
 | [Project Plan v2](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan) | Not Applicable, But Completed | Not Applicable, But Completed | Not Applicable, But Completed |
-| Signup Functionality | Completed |
-| Signin Functionality | Completed |
-| Signout Functionality | Completed |
-| Basic Memory Post | Completed |
+| Signup Functionality | Completed | | Completed
+| Signin Functionality | Completed | | Completed
+| Signout Functionality | Completed | | Completed
+| Basic Memory Post | Completed | | In Progress
 
 ## Coding Work
 | Member | Subteam | Work Done |
 |:---:|:---:|:---:|
-| Serdar Ada | Android |
+| Serdar Ada | Android | Sign-in, Sign-out and Listing Memory Post on Homepage
 | Ramazan Arslan | Frontend |
 | Cemal Burak Aygün | Backend |
 | Faik Emre Derin | Android |
