@@ -7,7 +7,7 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 * The next one was initializing the projects and implementing some user authorization functions. It has been completed successfully.
 * The latest one is the customer milestone. In this milestone we need to implement basic memory post to present in the lecture. 
 
-## List and Status of the Deliverables
+## List and Status of the Deliverables (upto Customer Milestone 1)
 | Deliverable | Backend Status | Frontend Status | Android Status |
 |:---:|:---:|:---:|:---:|
 | [Requirements v2](https://github.com/bounswe/bounswe2018group7/wiki/Requirements) | Not Applicable, But Completed |Not Applicable, But Completed | Not Applicable, But Completed |
@@ -15,6 +15,8 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 | Signup Functionality | Completed | | Completed
 | Signin Functionality | Completed | | Completed
 | Signout Functionality | Completed | | Completed
+| Email Confirmation Functionality | Completed | | Completed
+| Password Reset Functionality | Completed | | Completed
 | Basic Memory Post | Completed | | In Progress
 
 ## Coding Work
