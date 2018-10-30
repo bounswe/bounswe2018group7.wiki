@@ -81,7 +81,8 @@ You can reach the Project Plan [here](https://prod.teamgantt.com/gantt/schedule/
 #### Implementation Milestone 5
   * **Deadline:** 18.12.2018
   * **Like/Dislike & Profile & Search & Recommendation:**
-    * Profile page Implementation
+    * Like/Dislike Implementation
+    * Profile Page Implementation
     * Search System Implementation
     * Recommendation System Implementation
 
