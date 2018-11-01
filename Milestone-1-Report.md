@@ -22,7 +22,7 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 ## Coding Work
 | Member | Subteam | Work Done |
 |:---:|:---:|:---:|
-| Serdar Ada | Android | Sign-in, Sign-out and Listing Memory Posts on Homepage |
+| Serdar Ada | Android | Sign-in, Sign-out |
 | Ramazan Arslan | Frontend | Sign-in, Memory Post Listing on Homepage, Annotation to Image
 | Cemal Burak Aygün | Backend | <ul><li>**Authentication/User:** Signout, Email Confirmation, Password Reset</li><li>**Memory-Post:** List, Update, Delete Functionalities</li></ul> |
 | Faik Emre Derin | Android |
