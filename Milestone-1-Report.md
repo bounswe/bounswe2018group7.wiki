@@ -191,15 +191,15 @@ For now, we haven't merged anything to the master. The reason is every team is w
 
 - **Android Studio:**
 
-- **React** We used React for Web development.
+- **React:** We used React for Web development.
 
-- **Redux** To fetch data from the API, we used react redux libraries. It helps you write applications that behave consistently, run in different environments (client, server, and native), and are easy to test.
+- **Redux:** To fetch data from the API, we used react redux libraries. It helps you write applications that behave consistently, run in different environments (client, server, and native), and are easy to test.
 
-- **Google Maps** It is for map
+- **Google Maps:** It is for map
 
-- **Vscode**  We think is the best text editor. So we used it.
+- **Vscode:**  We think is the best text editor. So we used it.
 
-- **Heroku** We deployed our react code there to serve.
+- **Heroku:** We deployed our react code there to serve.
 
-- **MaterialUi** This is React components that implement Google's Material Design. 
+- **MaterialUi:** This is React components that implement Google's Material Design. 
 
