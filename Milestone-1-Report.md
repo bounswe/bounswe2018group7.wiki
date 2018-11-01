@@ -15,9 +15,9 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 | Signup Functionality | Completed |Completed | Completed
 | Signin Functionality | Completed | Completed | Completed
 | Signout Functionality | Completed |  Completed | Completed
-| Email Confirmation Functionality | Completed | | Completed
-| Password Reset Functionality | Completed | | Completed
-| Basic Memory Post | Completed | | In Progress
+| Email Confirmation Functionality | Completed | In Progress| Completed
+| Password Reset Functionality | Completed |In Progress | Completed
+| Basic Memory Post | Completed | In Progress | In Progress
 
 ## Coding Work
 | Member | Subteam | Work Done |
