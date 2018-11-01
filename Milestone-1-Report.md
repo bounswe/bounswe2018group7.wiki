@@ -189,7 +189,7 @@ For now, we haven't merged anything to the master. The reason is every team is w
 
 - **Postman:** Probably, the best API development application in the market. Easy to use and maintain.
 
-- **Android Studio:**
+- **Android Studio:** We used Android Studio to development for Android with Java. We also used Retrofit framework to connect to the API.
 
 - **React:** We used React for Web development.
 
