@@ -147,6 +147,10 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 #### 2.5 Map
 * **2.5.1** Google Maps services shall be used for main-map and memory-maps.
 
+## Design
+
+
+
 ## Project Plan
 
 **Android Team:** Dilruba Reyyan, Serdar, Faik Emre  
@@ -170,3 +174,20 @@ As a group, we are following [**our milestones**](https://github.com/bounswe/bou
 | **Customer Milestone 2** | **04.12.2018** | **04.12.2018** | **Everyone** |
 | Like/Dislike Functionality <br>Profile Page Implementation <br>Search System Implementation <br>Recommendation System Implementation | 04.12.2018 | 18.12.2018 | Every Team |
 | **Milestone 5: Like/Dislike & Profile & Search & Recommendation** | **18.12.2018** | **18.12.2018** | **Everyone** |
+
+## Code Structure and Group Process
+
+For now, we haven't merged anything to the master. The reason is every team is working on their own branches. The branch `backend` is the master of backend team. Whenever any task is assigned or needs review, the assignee creates a subbranch and works on it. After the assignee is done with it totally, creates a pull request and waits for the review of at least one team member. This mechanism applies to both `android` and `frontend`, too.
+
+## Evaluation of Tools and Managing the Project
+
+### Communication Tools
+- **Slack:** In CMPE352, we were not able to use Slack as effectively as this year. This year, we have lots of coding stuff, need to be organized and flexible to highlight the codes within the messages. For this purposes, we have used Slack within the team and subteams.
+
+### Implementation and Control Tools
+- **Django for API:** We have decided to use Django last year and used it for implementation of API. It has strong capabilities for web development with the Python.
+
+- **Postman:** Probably, the best API development application in the market. Easy to use and maintain.
+
+- **Android Studio:**
+
