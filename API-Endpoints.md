@@ -233,7 +233,7 @@ Note that in the response, "time", "location" and "story" are not Strings. They 
 
 #### Update
 ```
-PUT /api/v1/memory_posts/<id>/
+PATCH /api/v1/memory_posts/<id>/
 
 Request Parameters:
 Same as in `Create`.
@@ -241,7 +241,7 @@ Same as in `Create`.
 Response Body on Success:
 Same as in `Create`.
 
-NOTE: Partial update is not supported. The Memory-Post with given <id> will be replaced completely with the one built from provided request data.
+NOTE: Partial update is supported. To update only the `story` part of a Memory-Post, you should send all the parts (story[0], story[1], story[2], ...) of `story` in the request parameters even if only one (or several) of them is changed by the user.
 ```
 
 #### Delete
