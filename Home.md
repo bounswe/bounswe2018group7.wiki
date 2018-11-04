@@ -9,8 +9,8 @@
 > We are here to serve our best as team **se7en**. 
 Stay tuned!
 
-## :desktop_computer: Practice Application
-* **[hiStory Platform on Twitter](https://github.com/bounswe/bounswe2018group7/wiki/Twitter-Practice-Application)**
+## :desktop_computer: Progress
+* **[API Endpoints](https://github.com/bounswe/bounswe2018group7/wiki/API-Endpoints)**
 
 ## :desktop_computer: Project
   * See the **[Project Description](https://raw.githubusercontent.com/bounswe/bounswe2018group7/master/docs/LivingHistoryProjectDescription.pdf)**.
