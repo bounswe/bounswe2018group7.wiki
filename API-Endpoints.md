@@ -195,7 +195,7 @@ Response Body on Success (HTTP `201` will be returned):
   "id": <An Integer which is the ID of the Memory-Post in the system>,
   "username": <a String of username of the owner of the Memory-Post>,
   "title": <a String of Memory-Title>,
-  "time": <a JSON object which represents a Memory-Time>,
+  "time": <a JSON object which represents a Memory-Time> or null (if there is no Memory-Time),
   "location": <a JSON-Array elements of which represent Memory-Locations>,
   "story": <a JSON-Array elements of which represent a Memory-Story item>,
   "tags": <A JSON-Array of Strings>,
