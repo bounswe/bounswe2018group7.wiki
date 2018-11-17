@@ -36,7 +36,7 @@ For requests that require a User, `Authorization` header must be provided with t
   * [Update](#update-memory-post)
   * [Delete](#delete-memory-post)
 * [COMMENTS](#comments)
-  * [Get/List](#getlist-comments)
+  * [Get/List](#list-comments)
   * [Create](#create-comment)
   * [Delete](#delete-comment)
 
