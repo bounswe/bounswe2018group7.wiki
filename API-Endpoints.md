@@ -290,7 +290,7 @@ Else, an array of comments that belongs to requesting User will be returned.
 
 NOTES:
 * Each element of the array will be a JSON object as in the response body in `Create` below.
-* Comment will be sorted from oldest to the newest.
+* Comments will be sorted from oldest to the newest.
 ```
 
 #### Create Comment
