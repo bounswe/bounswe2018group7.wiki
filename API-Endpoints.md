@@ -25,7 +25,20 @@ For requests that require a User, `Authorization` header must be provided with t
 
 ### Endpoints
 * [AUTHENTICATION](#authentication-1)
+  * [Sign-Up](#sign-up)
+  * [Sign-In](#sign-in)
+  * [Sign-Out](#sign-out)
+  * [Email Confirmation](#email-confirmation-flow)
+  * [Password Reset](#password-reset-flow)
 * [MEMORY-POSTS](#memory-posts)
+  * [Get/List](#getlist-memory-posts)
+  * [Create](#create-memory-post)
+  * [Update](#update-memory-post)
+  * [Delete](#delete-memory-post)
+* [COMMENTS](#comments)
+  * [Get/List](#getlist-comments)
+  * [Create](#create-comment)
+  * [Delete](#delete-comment)
 
 ***
 
@@ -34,7 +47,7 @@ For requests that require a User, `Authorization` header must be provided with t
 ```
 POST /api/v1/signup/
 
-Request Parameters:
+Request Body:
 {
   "username": <a String of username>,
   "email": <a String of valid email address>,
@@ -62,7 +75,7 @@ NOTE: A confirmation email will be sent to the provided `email` address.
 ```
 POST /api/v1/signin/
 
-Request Parameters:
+Request Body:
 {
   "identity": <a String of username or a valid email address> ,
   "password": <a String of password>
@@ -97,7 +110,7 @@ Client first sends the following request to the server:
 ```
 POST /api/v1/email_confirmation/
 
-Request Parameters:
+Request Body:
 {
   "email": <a String of email address to which a confirmation message will be sent> 
 }
@@ -110,7 +123,7 @@ Then, client sends the following request to the server:
 ```
 POST /api/v1/email_confirmation/
 
-Request Parameters:
+Request Body:
 {
   "token": <token> 
 }
@@ -124,7 +137,7 @@ Client first sends the following request to the server:
 ```
 POST /api/v1/password_reset/
 
-Request Parameters:
+Request Body:
 {
   "email": <a String of email address to which a password reset message will be sent> 
 }
@@ -137,7 +150,7 @@ Then, client sends the following request to the server:
 ```
 POST /api/v1/password_reset/
 
-Request Parameters:
+Request Body:
 {
   "token": <token>
   "password": <a String of new password>,
@@ -151,11 +164,11 @@ Response Body on Success:
 ***
 
 ### MEMORY-POSTS
-#### Get/List
+#### Get/List Memory-Post(s)
 ```
 GET /api/v1/memory_posts/<id>/
 
-Request Parameters:
+Request Body:
 None.
 
 Response Body on Success:
@@ -174,11 +187,11 @@ NOTES:
 * Guests can only get last 10 Memory-Posts.
 ```
 
-#### Create
+#### Create Memory-Post
 ```
 POST /api/v1/memory_posts/
 
-Request Parameters:
+Request Body:
 {
   "title": <a String of Memory-Title>,
   "time": <a JSON object (plain or as a String)>,
@@ -195,7 +208,7 @@ Response Body on Success (HTTP `201` will be returned):
   "id": <An Integer which is the ID of the Memory-Post in the system>,
   "username": <a String of username of the owner of the Memory-Post>,
   "title": <a String of Memory-Title>,
-  "time": <a JSON object which represents a Memory-Time> or null (if there is no Memory-Time),
+  "time": <a JSON object which represents a Memory-Time> or null (if there is no Memory-Time)>,
   "location": <a JSON-Array elements of which represent Memory-Locations>,
   "story": <a JSON-Array elements of which represent a Memory-Story item>,
   "tags": <A JSON-Array of Strings>,
@@ -205,7 +218,7 @@ Response Body on Success (HTTP `201` will be returned):
 ```
 
 #### Example for Memory-Post Creation
-Request:
+Request Body:
 ```
 {
   "title": "My MemoryPost Title",
@@ -219,7 +232,7 @@ Request:
 }
 ```
 
-Response:
+Response Body:
 ```
 {
   "id": 3,
@@ -235,11 +248,11 @@ Response:
 ```
 Note that in the response, "time", "location", "story" and "tags" are not Strings. "time" is a JSON object and the other 3 are Arrays.
 
-#### Update
+#### Update Memory-Post
 ```
 PATCH /api/v1/memory_posts/<id>/
 
-Request Parameters:
+Request Body:
 Same as in `Create`.
 
 Response Body on Success:
@@ -248,15 +261,72 @@ Same as in `Create`.
 NOTE: Partial update is supported. To update only the `story` part of a Memory-Post, you should send all the parts (story[0], story[1], story[2], ...) of `story` in the request parameters even if only one (or several) of them is changed by the user.
 ```
 
-#### Delete
+#### Delete Memory-Post
 ```
 DELETE /api/v1/memory_posts/<id>/
 
-Request Parameters:
+Request Body:
 None
 
 Response Body on Success (HTTP `204` will be returned):
 None
 
 NOTE: Admins can delete any Memory-Posts.
+```
+
+***
+
+### COMMENTS
+#### List Comments
+```
+GET /api/v1/comments/{?memory_post=<memory_post_id>}
+
+Request Body:
+None.
+
+Response Body on Success:
+If "memory_post" query parameter is provided, an array of comments that belongs to that Memory-Post will be returned.
+Else, an array of comments that belongs to requesting User will be returned.
+
+NOTES:
+* Each element of the array will be a JSON object as in the response body in `Create` below.
+* Comment will be sorted from oldest to the newest.
+```
+
+#### Create Comment
+```
+POST /api/v1/comments/
+
+Request Body:
+{
+  "memory_post": <an Integer of Memory-Post ID>,
+  "content": <a String of comment>
+}
+
+Response Body on Success (HTTP `201` will be returned):
+{
+  "id": <an Integer which is the ID of the Comment in the system>,
+  "memory-post": <an Integer which is the ID of the Memory-Post to which this Comment belongs>,
+  "username": <a String of username of the User to whom this Comment belongs>,
+  "content": <a String of Comment>,
+  "created": <a String in the format "dd-mm-YYYY HH:MM:SS">
+}
+```
+
+#### Update Comment
+```
+Comments cannot be updated.
+```
+
+#### Delete Comment
+```
+DELETE /api/v1/comment/<id>/
+
+Request Body:
+None
+
+Response Body on Success (HTTP `204` will be returned):
+None
+
+NOTE: Admins can delete any Comments.
 ```
