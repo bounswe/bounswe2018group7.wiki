@@ -39,6 +39,9 @@ For requests that require a User, `Authorization` header must be provided with t
   * [Get/List](#list-comments)
   * [Create](#create-comment)
   * [Delete](#delete-comment)
+* [REACTIONS (Like/Dislike)](#reactions)
+  * [Create/Update](#create-reaction)
+  * [Delete](#delete-reaction)
 
 ***
 
@@ -213,8 +216,17 @@ Response Body on Success (HTTP `201` will be returned):
   "story": <a JSON-Array elements of which represent a Memory-Story item>,
   "tags": <A JSON-Array of Strings>,
   "created": <a String in the format "dd-mm-YYYY HH:MM:SS">,
-  "updated": <a String in the format "dd-mm-YYYY HH:MM:SS">
+  "updated": <a String in the format "dd-mm-YYYY HH:MM:SS">,
+  "reactions": {
+                 "current_user_liked": null,
+                 "like": 0,
+                 "dislike": 0
+               }
 }
+
+NOTES:
+* "current_user_liked" is a Boolean with 3 states: If the requesting User has liked the related Memory-Post, it will be `true`. If the User has disliked the related Memory-Post, it will be `false`. If the User has not reacted yet, it will be `null`.
+* "like" and "dislike" are the total number of likes and dislikes the Memory-Post has.
 ```
 
 #### Example for Memory-Post Creation
@@ -243,7 +255,12 @@ Response Body:
   "story": [{"type": "text", "payload": "My Story Text 1"}, {"type":"image/png", "payload": "mysite.com/media/my_image.png"}, {"type":"audio/mp3", "payload": "mysite.com/media/my_audio.mp3"}, {"type": "text", "payload": "My Story Text 2"}],
   "tags": ["tag1", "tag2", "tag3"]
   "created": "28-10-2018 21:08:06",
-  "updated": "28-10-2018 21:08:06"
+  "updated": "28-10-2018 21:08:06",
+  "reactions": {
+                 "current_user_liked": null,
+                 "like": 0,
+                 "dislike": 0
+               }
 }
 ```
 Note that in the response, "time", "location", "story" and "tags" are not Strings. "time" is a JSON object and the other 3 are Arrays.
@@ -329,4 +346,42 @@ Response Body on Success (HTTP `204` will be returned):
 None
 
 NOTE: Admins can delete any Comments.
+```
+
+***
+
+### REACTIONS
+
+Also see ["reactions" key of the response body of `Create Memory-Post`.](#create-memory-post)
+
+#### Create/Update Reaction
+```
+POST /api/v1/reactions/
+
+Request Body:
+{
+  "memory_post": <an Integer of Memory-Post ID>,
+  "like": <a Boolean; true for like, false for dislike>
+}
+
+Response Body on Success:
+{
+  "id": <an Integer which is the ID of the Reaction in the system>,
+  "memory_post": <an Integer which is the ID of the Memory-Post to which this Reaction belongs>,
+  "username": <a String of username of the User to whom this Reaction belongs>,
+  "like": <a Boolean; true for like, false for dislike>
+}
+```
+
+#### Delete Reaction
+```
+DELETE /api/v1/reactions/<id>/
+
+Request Body:
+None
+
+Response Body on Success (HTTP `204` will be returned):
+None
+
+NOTE: Admins can delete any Reactions.
 ```
