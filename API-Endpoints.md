@@ -306,7 +306,7 @@ Request Body:
 Response Body on Success (HTTP `201` will be returned):
 {
   "id": <an Integer which is the ID of the Comment in the system>,
-  "memory-post": <an Integer which is the ID of the Memory-Post to which this Comment belongs>,
+  "memory_post": <an Integer which is the ID of the Memory-Post to which this Comment belongs>,
   "username": <a String of username of the User to whom this Comment belongs>,
   "content": <a String of Comment>,
   "created": <a String in the format "dd-mm-YYYY HH:MM:SS">
