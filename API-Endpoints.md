@@ -225,7 +225,10 @@ Response Body on Success (HTTP `201` will be returned):
 }
 
 NOTES:
-* "current_user_liked" is a Boolean with 3 states: If the requesting User has liked the related Memory-Post, it will be `true`. If the User has disliked the related Memory-Post, it will be `false`. If the User has not reacted yet, it will be `null`.
+* "current_user_liked" is a Boolean with 3 states:
+    * If the requesting User has liked the related Memory-Post, it will be `true`.
+    * If the User has disliked the related Memory-Post, it will be `false`.
+    * If the User has not reacted yet, it will be `null`.
 * "like" and "dislike" are the total number of likes and dislikes the Memory-Post has.
 ```
 
