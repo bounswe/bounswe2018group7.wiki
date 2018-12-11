@@ -42,6 +42,12 @@ For requests that require a User, `Authorization` header must be provided with t
 * [REACTIONS (Like/Dislike)](#reactions)
   * [Create/Update](#create-reaction)
   * [Delete](#delete-reaction)
+* [PROFILES](#profiles)
+  * [Get/View](#view-profile)
+  * [Create](#create-profile)
+  * [Update](#update-profile)
+  * [Ban/Unban Profile](#banunban-profile)
+  * [Delete](#delete-reaction)
 
 ***
 
@@ -57,7 +63,8 @@ Request Body:
   "password": <a String of password>,
   "password_confirmation": <a String of password confirmation>,
   "first_name": <a String of first name>,
-  "last_name": <a String of last name>
+  "last_name": <a String of last name>,
+  "profile_picture": <a ImageFile>
 }
 
 Response Body on Success:
@@ -68,7 +75,8 @@ Response Body on Success:
   "last_name": <a String of last name>,
   "admin": false,
   "confirmed": false,
-  "banned": false
+  "banned": false,
+  "profile_picture": <url of profile_picture or null>
 }
 
 NOTE: A confirmation email will be sent to the provided `email` address.
@@ -93,6 +101,7 @@ Response Body on Success:
   "admin": <a Boolean which indicates whether the user has admin privileges or not>,
   "confirmed": <a Boolean which indicates whether the user has confirmed his/her email address or not>,
   "banned": <a Boolean which indicates whether the user has been banned from the system or not>,
+  "profile_picture": <url of profile_picture or null>,
   "auth_token": <a String of authentication token if the user is confirmed and not banned, else null>
 }
 ```
@@ -387,4 +396,77 @@ Response Body on Success (HTTP `204` will be returned):
 None
 
 NOTE: Admins can delete any Reactions.
+```
+
+***
+
+### PROFILES
+
+#### View Profile
+```
+GET /api/v1/profiles/<username>/
+
+Request Body:
+None
+
+Response Body on Success:
+In addition to the response body of Sign-Up, following key(s) will be present:
+* If <username> parameter is provided: (Means current User is viewing another User's Profile)
+  {
+    "created_memory_posts": [ {"id": <id>, "title": <title>}, {"id": <id>, "title": <title>}, ... ]
+  }
+* If <username> parameter is not provided: (Means current User is viewing his/her Profile)
+  {
+    "created_memory_posts": [ {"id": <id>, "title": <title>}, {"id": <id>, "title": <title>}, ... ],
+    "liked_memory_posts": [ {"id": <id>, "title": <title>}, {"id": <id>, "title": <title>}, ... ]
+  }
+
+```
+
+#### Create Profile
+```
+Creating a Profile (Account) is done through Sign-Up.
+```
+
+#### Update Profile
+```
+PATCH /api/v1/profiles/
+
+Request Body:
+Same as in Sign-Up.
+
+Response Body on Success:
+Same as in Sign-Up.
+```
+
+#### Ban/Unban Profile
+```
+PATCH /api/v1/profiles/<username>/
+
+Request Body:
+{
+  "ban": <a Boolean; True if Profile (User) should be banned; False if Profile (User) should be unbanned>
+}
+
+Response Body on Success:
+Same as in Sign-Up.
+
+NOTES:
+* If <username> parameter is not provided, the request will be processed as if *Update Profile*.
+```
+
+#### Delete Profile
+```
+DELETE /api/v1/profiles/<username>/
+
+Request Body:
+None
+
+Response Body on Success (HTTP `204` will be returned):
+None
+
+NOTES:
+* Users can delete only their Profiles.
+* If <username> parameter is not provided, the profile of the requesting User will be deleted.
+* Admins can delete any Profiles.
 ```
