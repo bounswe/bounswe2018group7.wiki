@@ -47,7 +47,7 @@ For requests that require a User, `Authorization` header must be provided with t
   * [Create](#create-profile)
   * [Update](#update-profile)
   * [Ban/Unban Profile](#banunban-profile)
-  * [Delete](#delete-reaction)
+  * [Delete](#delete-profile)
 
 ***
 
