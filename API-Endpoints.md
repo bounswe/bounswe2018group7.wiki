@@ -101,7 +101,7 @@ Response Body on Success:
   "admin": <a Boolean which indicates whether the user has admin privileges or not>,
   "confirmed": <a Boolean which indicates whether the user has confirmed his/her email address or not>,
   "banned": <a Boolean which indicates whether the user has been banned from the system or not>,
-  "profile_picture": <url of profile_picture or null>,
+  "profile_picture": <url of Profile picture or null>,
   "auth_token": <a String of authentication token if the user is confirmed and not banned, else null>
 }
 ```
