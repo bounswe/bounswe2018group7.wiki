@@ -437,6 +437,9 @@ Same as in Sign-Up.
 
 Response Body on Success:
 Same as in Sign-Up.
+
+NOTE:
+If 'email' is updated, a confirmation email will be sent to the new email address and the User will be required to confirm again.
 ```
 
 #### Ban/Unban Profile
