@@ -76,7 +76,7 @@ Response Body on Success:
   "admin": false,
   "confirmed": false,
   "banned": false,
-  "profile_picture": <url of profile_picture or null>
+  "profile_picture": <url of the Profile picture or null>
 }
 
 NOTE: A confirmation email will be sent to the provided `email` address.
