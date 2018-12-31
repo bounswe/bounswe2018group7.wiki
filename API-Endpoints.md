@@ -92,7 +92,7 @@ NOTES:
 * "body" and "target" keys of the request must comply https://github.com/bounswe/bounswe2018group7/wiki/Annotation-Data-Model
 ```
 
-#### Update Memory-Post
+#### Update Annotation
 ```
 PATCH /api/v1/annotations/<id>/
 
@@ -117,7 +117,8 @@ None
 
 NOTE: Admins can delete any Annotations.
 ```
-
+See [HiStory Annotation Data Model](https://github.com/bounswe/bounswe2018group7/wiki/Annotation-Data-Model)
+See [Annotation Media Uplaod](#annotation-media-upload)
 ***
 
 ### AUTHENTICATION
@@ -319,7 +320,8 @@ Response Body on Success:
 ```
 
 Available Media Upload Endpoints:
-* #### Annotation Media Upload: `/api/v1/media_upload/annotation`
+* #### Annotation Media Upload:
+  `/api/v1/media_upload/annotation`
 
 ***
 
