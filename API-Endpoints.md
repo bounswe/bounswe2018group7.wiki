@@ -302,7 +302,8 @@ NOTE: Admins can delete any Comments.
 ***
 
 ### MEDIA UPLOAD
-This sections provides general media upload end-points for HiStory. Only image, video and audio files can be uploaded.
+This section provides general end-point for media upload on HiStory. Only image, video and audio files can be uploaded.
+
 ```
 POST <one of media upload endpoints>
 
@@ -318,7 +319,7 @@ Response Body on Success:
 ```
 
 Available Media Upload Endpoints:
-* /api/v1/media_upload/annotation (Intended for uploading Annotation body files)
+* #### Annotation Media Upload: `/api/v1/media_upload/annotation`
 
 ***
 
