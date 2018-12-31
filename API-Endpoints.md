@@ -117,8 +117,9 @@ None
 
 NOTE: Admins can delete any Annotations.
 ```
-See [HiStory Annotation Data Model](https://github.com/bounswe/bounswe2018group7/wiki/Annotation-Data-Model)
-See [Annotation Media Uplaod](#annotation-media-upload)
+See [HiStory Annotation Data Model](https://github.com/bounswe/bounswe2018group7/wiki/Annotation-Data-Model).
+
+See [Annotation Media Upload](#annotation-media-upload).
 ***
 
 ### AUTHENTICATION
