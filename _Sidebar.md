@@ -14,6 +14,9 @@
 ## [Communication Plan](https://github.com/bounswe/bounswe2018group7/wiki/Communication-Plan)
 
 ## [Project](https://github.com/bounswe/bounswe2018group7/wiki#desktop_computer-project)
+* [API Endpoints](https://github.com/bounswe/bounswe2018group7/wiki/API-Endpoints)
+* [Annotation Data Model](https://github.com/bounswe/bounswe2018group7/wiki/Annotation-Data-Model)
+***
 * [Requirements](https://github.com/bounswe/bounswe2018group7/wiki/Requirements)
 * [Project Plan](https://github.com/bounswe/bounswe2018group7/wiki/Project-Plan)
 * [User Stories](https://github.com/bounswe/bounswe2018group7/wiki/User-Stories)
@@ -29,8 +32,6 @@
 * [Test Cases](https://github.com/bounswe/bounswe2018group7/wiki/Test-Cases)
 * [Twitter API](https://github.com/bounswe/bounswe2018group7/wiki/Twitter-Practice-Application)
 * [Milestone Report](https://github.com/bounswe/bounswe2018group7/blob/master/docs/MilestoneReportG7.pdf)
-***
-* [API Endpoints](https://github.com/bounswe/bounswe2018group7/wiki/API-Endpoints)
  
 ## [Meeting Notes](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-Notes)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group7/wiki/Meeting-%231) (09.02.18)
