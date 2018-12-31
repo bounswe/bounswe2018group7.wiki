@@ -24,30 +24,99 @@ For requests that require a User, `Authorization` header must be provided with t
 
 
 ### Endpoints
+* [ANNOTATIONS](#annotations)
+  * [Get/List](#getlist-annotations)
+  * [Create](#create-annotation)
+  * [Update](#update-annotation)
+  * [Delete](#delete-annotation)
 * [AUTHENTICATION](#authentication-1)
   * [Sign-Up](#sign-up)
   * [Sign-In](#sign-in)
   * [Sign-Out](#sign-out)
   * [Email Confirmation](#email-confirmation-flow)
   * [Password Reset](#password-reset-flow)
+* [COMMENTS](#comments)
+  * [Get/List](#list-comments)
+  * [Create](#create-comment)
+  * [Delete](#delete-comment)
+* [MEDIA-UPLOAD](#media-upload)
+  * [Annotation Media Upload](#annotation-media-upload)
 * [MEMORY-POSTS](#memory-posts)
   * [Get/List](#getlist-memory-posts)
   * [Create](#create-memory-post)
   * [Update](#update-memory-post)
   * [Delete](#delete-memory-post)
-* [COMMENTS](#comments)
-  * [Get/List](#list-comments)
-  * [Create](#create-comment)
-  * [Delete](#delete-comment)
-* [REACTIONS (Like/Dislike)](#reactions)
-  * [Create/Update](#create-reaction)
-  * [Delete](#delete-reaction)
 * [PROFILES](#profiles)
   * [Get/View](#view-profile)
   * [Create](#create-profile)
   * [Update](#update-profile)
   * [Ban/Unban Profile](#banunban-profile)
   * [Delete](#delete-profile)
+* [REACTIONS (Like/Dislike)](#reactions)
+  * [Create/Update](#create-reaction)
+  * [Delete](#delete-reaction)
+
+***
+
+### ANNOTATIONS
+#### Get/List Annotation(s)
+```
+GET /api/v1/annotations/<id>
+GET /api/v1/annotations/?target=<target_source_url>
+
+Request Body:
+None.
+
+Response Body on Success:
+If "<id>" is provided, the details of that Annotation will be returned (as in the "Create" response).
+If <target_source_url> is provided, an Array of Annotations that belong to that target source will be returned. Each member of the Array will be a JSON as in the "Create" response.
+
+NOTES:
+* Guests cannot view Annotations.
+```
+
+#### Create Annotation
+```
+POST /api/v1/annotation/
+
+Request Body:
+{
+  "body": <a JSON object of Annotation body>,
+  "target": <a JSON object of Annotation target>
+}
+
+Response Body on Success (HTTP `201` will be returned):
+See https://github.com/bounswe/bounswe2018group7/wiki/Annotation-Data-Model#general-structure-of-an-annotation
+
+NOTES:
+* "body" and "target" keys of the request must comply https://github.com/bounswe/bounswe2018group7/wiki/Annotation-Data-Model
+```
+
+#### Update Memory-Post
+```
+PATCH /api/v1/annotations/<id>/
+
+Request Body:
+Same as in `Create`.
+
+Response Body on Success:
+Same as in `Create`.
+
+NOTE: Partial update is supported.
+```
+
+#### Delete Annotation
+```
+DELETE /api/v1/annotations/<id>/
+
+Request Body:
+None
+
+Response Body on Success (HTTP `204` will be returned):
+None
+
+NOTE: Admins can delete any Annotations.
+```
 
 ***
 
@@ -172,6 +241,84 @@ Request Body:
 Response Body on Success:
 {}
 ```
+
+***
+
+### COMMENTS
+#### List Comments
+```
+GET /api/v1/comments/{?memory_post=<memory_post_id>}
+
+Request Body:
+None.
+
+Response Body on Success:
+If "memory_post" query parameter is provided, an array of comments that belongs to that Memory-Post will be returned.
+Else, an array of comments that belongs to requesting User will be returned.
+
+NOTES:
+* Each element of the array will be a JSON object as in the response body in `Create` below.
+* Comments will be sorted from oldest to the newest.
+```
+
+#### Create Comment
+```
+POST /api/v1/comments/
+
+Request Body:
+{
+  "memory_post": <an Integer of Memory-Post ID>,
+  "content": <a String of comment>
+}
+
+Response Body on Success (HTTP `201` will be returned):
+{
+  "id": <an Integer which is the ID of the Comment in the system>,
+  "memory_post": <an Integer which is the ID of the Memory-Post to which this Comment belongs>,
+  "username": <a String of username of the User to whom this Comment belongs>,
+  "content": <a String of Comment>,
+  "created": <a String in the format "dd-mm-YYYY HH:MM:SS">
+}
+```
+
+#### Update Comment
+```
+Comments cannot be updated.
+```
+
+#### Delete Comment
+```
+DELETE /api/v1/comment/<id>/
+
+Request Body:
+None
+
+Response Body on Success (HTTP `204` will be returned):
+None
+
+NOTE: Admins can delete any Comments.
+```
+
+***
+
+### MEDIA UPLOAD
+This sections provides general media upload end-points for HiStory. Only image, video and audio files can be uploaded.
+```
+POST <one of media upload endpoints>
+
+Request Body:
+{
+  "file": <A File object>
+}
+
+Response Body on Success:
+{
+  "file_url": <A String of URL for the uploaded file>
+}
+```
+
+Available Media Upload Endpoints:
+* /api/v1/media_upload/annotation (Intended for uploading Annotation body files)
 
 ***
 
@@ -305,101 +452,6 @@ NOTE: Admins can delete any Memory-Posts.
 
 ***
 
-### COMMENTS
-#### List Comments
-```
-GET /api/v1/comments/{?memory_post=<memory_post_id>}
-
-Request Body:
-None.
-
-Response Body on Success:
-If "memory_post" query parameter is provided, an array of comments that belongs to that Memory-Post will be returned.
-Else, an array of comments that belongs to requesting User will be returned.
-
-NOTES:
-* Each element of the array will be a JSON object as in the response body in `Create` below.
-* Comments will be sorted from oldest to the newest.
-```
-
-#### Create Comment
-```
-POST /api/v1/comments/
-
-Request Body:
-{
-  "memory_post": <an Integer of Memory-Post ID>,
-  "content": <a String of comment>
-}
-
-Response Body on Success (HTTP `201` will be returned):
-{
-  "id": <an Integer which is the ID of the Comment in the system>,
-  "memory_post": <an Integer which is the ID of the Memory-Post to which this Comment belongs>,
-  "username": <a String of username of the User to whom this Comment belongs>,
-  "content": <a String of Comment>,
-  "created": <a String in the format "dd-mm-YYYY HH:MM:SS">
-}
-```
-
-#### Update Comment
-```
-Comments cannot be updated.
-```
-
-#### Delete Comment
-```
-DELETE /api/v1/comment/<id>/
-
-Request Body:
-None
-
-Response Body on Success (HTTP `204` will be returned):
-None
-
-NOTE: Admins can delete any Comments.
-```
-
-***
-
-### REACTIONS
-
-Also see ["reactions" key of the response body of `Create Memory-Post`.](#create-memory-post)
-
-#### Create/Update Reaction
-```
-POST /api/v1/reactions/
-
-Request Body:
-{
-  "memory_post": <an Integer of Memory-Post ID>,
-  "like": <a Boolean; true for like, false for dislike>
-}
-
-Response Body on Success:
-{
-  "id": <an Integer which is the ID of the Reaction in the system>,
-  "memory_post": <an Integer which is the ID of the Memory-Post to which this Reaction belongs>,
-  "username": <a String of username of the User to whom this Reaction belongs>,
-  "like": <a Boolean; true for like, false for dislike>
-}
-```
-
-#### Delete Reaction
-```
-DELETE /api/v1/reactions/<id>/
-
-Request Body:
-None
-
-Response Body on Success (HTTP `204` will be returned):
-None
-
-NOTE: Admins can delete any Reactions.
-```
-
-***
-
 ### PROFILES
 
 #### View Profile
@@ -472,4 +524,42 @@ NOTES:
 * Users can delete only their Profiles.
 * If <username> parameter is not provided, the profile of the requesting User will be deleted.
 * Admins can delete any Profiles.
+```
+
+***
+
+### REACTIONS
+
+Also see ["reactions" key of the response body of `Create Memory-Post`.](#create-memory-post)
+
+#### Create/Update Reaction
+```
+POST /api/v1/reactions/
+
+Request Body:
+{
+  "memory_post": <an Integer of Memory-Post ID>,
+  "like": <a Boolean; true for like, false for dislike>
+}
+
+Response Body on Success:
+{
+  "id": <an Integer which is the ID of the Reaction in the system>,
+  "memory_post": <an Integer which is the ID of the Memory-Post to which this Reaction belongs>,
+  "username": <a String of username of the User to whom this Reaction belongs>,
+  "like": <a Boolean; true for like, false for dislike>
+}
+```
+
+#### Delete Reaction
+```
+DELETE /api/v1/reactions/<id>/
+
+Request Body:
+None
+
+Response Body on Success (HTTP `204` will be returned):
+None
+
+NOTE: Admins can delete any Reactions.
 ```
