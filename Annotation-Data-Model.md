@@ -73,7 +73,7 @@ On **HiStory**, each Annotation can have exactly one **body**. **body** can be `
 ***
 
 ### target
-On **HiStory**, each Annotation can have exactly one **target**. **target**s are of type [Specific Resource](https://www.w3.org/TR/annotation-model/#specific-resources). Selectors are supported.
+On **HiStory**, each Annotation can have exactly one **target**. **Target**s are of type [Specific Resource](https://www.w3.org/TR/annotation-model/#specific-resources). Selectors are supported.
 
 ```
 {
