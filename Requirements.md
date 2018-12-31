@@ -69,10 +69,8 @@
 * **1.1.5 Annotation**
   * **1.1.5.1** Users shall be able to view any annotations.
   * **1.1.5.2** Users shall be able to create annotations for the rectangular parts of the following items: (For text, "rectangular part" means the selection of some consecutive words)
-    * Memory-Title
     * Memory-Story
     * Memory-Media (images only)
-    * Comments
   * **1.1.5.3** Users shall be able to update their annotations.
   * **1.1.5.4** Users shall be able to delete their annotations.
 
