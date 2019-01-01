@@ -57,6 +57,8 @@ For requests that require a User, `Authorization` header must be provided with t
   * [Delete](#delete-reaction)
 * [RECOMMENDATIONS](#recommendations)
   * [Get](#get-recommendations)
+* [SEARCH](#search)
+  * [Post](#search_all)
 
 ***
 
@@ -586,4 +588,24 @@ None
 
 Response Body on Success:
 An Array of Memory-Posts. Each Memory-Post will be in the form as in the response body of CREATE MEMORY-POST request.
+```
+
+### SEARCH
+
+User can search whatever he likes. Let text be the text written to the search bar. This method will bring every memory post related to this text. And it will also bring related users. 
+
+#### Search
+```
+POST /api/v1/search/
+
+Request Body:
+{
+    "text" : <String to search>
+}
+
+Response Body on Success:
+{
+    "memory_posts": <Array of memory post ids related to text>,
+    "users": <Array of usernames related to text>
+}
 ```
