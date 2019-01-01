@@ -605,7 +605,7 @@ Request Body:
 
 Response Body on Success:
 {
-    "memory_posts": <Array of memory post ids related to text>,
+    "memory_posts": { "ids" : <Array of memory post ids>, "titles" : <Array of memory post titles> }
     "users": <Array of usernames related to text>
 }
 ```
