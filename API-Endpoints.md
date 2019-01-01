@@ -55,7 +55,7 @@ For requests that require a User, `Authorization` header must be provided with t
 * [REACTIONS (Like/Dislike)](#reactions)
   * [Create/Update](#create-reaction)
   * [Delete](#delete-reaction)
-* [RECOMMENDATION](#recommendations)
+* [RECOMMENDATIONS](#recommendations)
   * [Get](#get-recommendations)
 
 ***
