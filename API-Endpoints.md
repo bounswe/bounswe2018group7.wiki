@@ -575,7 +575,7 @@ NOTE: Admins can delete any Reactions.
 ### RECOMMENDATIONS
 
 Mechanism works as follows:
-Some Memory-Posts of the requesting User and some other Memory-Posts in the system are selected randomly. Then, every selected User Memory-Post is compared with the every other selected Memory-Post from the system based on tag similarity. Finally, a number of Memory-Posts have have the highest similarity scores are returned.
+Some Memory-Posts of the requesting User and some other Memory-Posts in the system are selected randomly. Then, every selected User Memory-Post is compared with the every other selected Memory-Post from the system based on tag similarity. Finally, a number of Memory-Posts that have the highest similarity scores are returned.
 
 #### Get Recommendations
 ```
