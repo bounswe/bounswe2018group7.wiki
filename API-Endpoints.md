@@ -55,6 +55,8 @@ For requests that require a User, `Authorization` header must be provided with t
 * [REACTIONS (Like/Dislike)](#reactions)
   * [Create/Update](#create-reaction)
   * [Delete](#delete-reaction)
+* [RECOMMENDATION](#recommendations)
+  * [Get](#get-recommendations)
 
 ***
 
@@ -566,4 +568,22 @@ Response Body on Success (HTTP `204` will be returned):
 None
 
 NOTE: Admins can delete any Reactions.
+```
+
+***
+
+### RECOMMENDATIONS
+
+Mechanism works as follows:
+Some Memory-Posts of the requesting User and some other Memory-Posts in the system are selected randomly. Then, every selected User Memory-Post is compared with the every other selected Memory-Post from the system based on tag similarity. Finally, a number of Memory-Posts have have the highest similarity scores are returned.
+
+#### Get Recommendations
+```
+GET /api/v1/recommendations/
+
+Request Body:
+None
+
+Response Body on Success:
+An Array of Memory-Posts. Each Memory-Post will be in the form as in the response body of CREATE MEMORY-POST request.
 ```
