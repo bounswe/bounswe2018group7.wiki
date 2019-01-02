@@ -81,7 +81,7 @@ NOTES:
 
 #### Create Annotation
 ```
-POST /api/v1/annotation/
+POST /api/v1/annotations/
 
 Request Body:
 {
