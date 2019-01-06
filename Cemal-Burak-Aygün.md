@@ -6,13 +6,10 @@ I'm Cemal Burak Aygün, a Computer Engineering student at [Boğaziçi University
 I have some experience with the following programming languages:
 * Ruby/Rails
 * Java
-* C++
-* Python
+* C/C++
+* Python/Django
 * Kotlin (Android)
-* Prolog
-* Scheme
-* Smalltalk
 
 ### Contact
 * cemal.aygun@boun.edu.tr
-* [My GitHub Profile](https://github.com/cburakaygun)
+* [GitHub](https://github.com/cburakaygun)
