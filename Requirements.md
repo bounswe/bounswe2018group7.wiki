@@ -14,7 +14,7 @@
   * **Memory-Media:** A collection of images, videos and audios that are attached to a _memory_.
   * **Memory-Story:** A combination of plain texts and _memory-medias_ which contain some information and/or experience about a _memory_.
   * **Memory-Tag:** An alphanumeric keyword that categorizes a _memory-post_.
-  * **Memory-Time:** The time during which a _memory_ took place or to which a _memory_ is related. It can consist of any combinations of `point`s and `interval`s (`day`, `month`, `year`, `decade`, etc.). A _memory_ can have multiple times.
+  * **Memory-Time:** The time during which a _memory_ took place or to which a _memory_ is related. It can consist of any combinations of `point`s and `interval`s (`day`, `month`, `year`, `decade`, etc.).
   * **Memory-Title:** A plain text which contains a brief description about a _memory_.
 * **Memory-Map:** A map which stores indicators for the _memory-locations_ in a _memory-post_.
 * **Memory-Post:** A post that contains the _memory-items_ of some _memories_, a _memory-map_ and a _comment section_. Only required part are the _memory-title_ and _memory-story_.
