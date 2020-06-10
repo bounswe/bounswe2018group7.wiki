@@ -1,7 +1,6 @@
 I'm Faik Emre, Computer Engineering student in Boğaziçi University. 
 
-* Assassin Player
-* Hater (still tryna be nice)
+
 * Competitive
 * Cyber Wannabe
 
